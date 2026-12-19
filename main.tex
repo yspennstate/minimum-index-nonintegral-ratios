@@ -1,0 +1,3760 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in,top=0.89in,bottom=0.91in]{geometry}
+\usepackage{array,longtable}
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}
+\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{producttext}{220F}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}
+\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}
+\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}
+\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{coproducttext}{2210}
+\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}
+\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}
+\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}
+\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{vextendsingle}{007C}
+\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{radicalbig}{221A}
+\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}
+\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{braceleftbigg}{007B}
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{bracketleftbigg}{005B}
+\pdfglyphtounicode{bracketleftBigg}{005B}
+\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{angbracketleftbig}{27E8}
+\pdfglyphtounicode{angbracketleftBig}{27E8}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}
+\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{floorleftbig}{230A}
+\pdfglyphtounicode{floorleftBig}{230A}
+\pdfglyphtounicode{floorleftbigg}{230A}
+\pdfglyphtounicode{floorleftBigg}{230A}
+\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}
+\pdfglyphtounicode{ceilingleftBig}{2308}
+\pdfglyphtounicode{ceilingleftbigg}{2308}
+\pdfglyphtounicode{ceilingleftBigg}{2308}
+\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{hatwide}{005E}
+\pdfglyphtounicode{hatwider}{005E}
+\pdfglyphtounicode{hatwidest}{005E}
+\pdfglyphtounicode{mapsto}{21A6}
+\pdfglyphtounicode{tildewide}{007E}
+\pdfglyphtounicode{tildewider}{007E}
+\pdfglyphtounicode{tildewidest}{007E}
+\pdfgentounicode=1
+\fi
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\Adj}{\mathcal A}
+
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\,#1}}
+\setlength{\emergencystretch}{1.5em}
+\hypersetup{pdftitle={Minimum spectral radius at nonintegral ratios of order to excess},pdfauthor={Yitzchak Shmalo}}
+\title{Minimum spectral radius at nonintegral ratios of order to excess}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}}
+\date{}
+
+\newcommand{\graphink}[1]{%
+  \ifdefined\pdfliteral
+    \pdfliteral{q 1 J 1 j #1 Q}%
+  \else
+    \ifdefined\pdfextension
+      \pdfextension literal {q 1 J 1 j #1 Q}%
+    \else
+      \special{pdf:literal q 1 J 1 j #1 Q}%
+    \fi
+  \fi}
+\newcommand{\graphlabel}[4]{\put(#1,#2){\makebox(0,0)[#3]{\footnotesize #4}}}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{5pt}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Among connected graphs with $n$ vertices and $n+s$ edges, which
+has the smallest adjacency spectral radius? Assume $s>0$, $n>2s$
+and $s\nmid n$. A two-row matrix gives a lower bound, exact at nine
+values of $n/s$ modulo three, including every half-integer. When
+the longer of two path lengths is rare, a bound using distance from
+these paths is stronger and exact at infinitely many further ratios.
+We determine all minimizers in the exact cases. At other fixed
+ratios the gap stays positive as the order grows. We give matching
+estimates for the gap as a ratio approaches an exact case from
+either side, and a two-term expansion of the minimum when long
+paths are rare.
+
+\end{abstract}
+
+\section{The two bounds}\label{sec:bounds}
+\par\noindent\phantomsection\label{nt:graph}
+Write $\rho(G)$ for the largest eigenvalue of the adjacency matrix
+$\Adj$ of a connected simple graph $G$. Fix its order $n$ and its
+size $n+s$. We assume $s>0$, $n>2s$ and $s\nmid n$, and write
+\begin{equation}\label{basic}
+ N=2s,\qquad q=\frac{n+s}{s}=3a+j+\theta,\qquad
+ a\ge1,\quad j\in\{0,1,2\},\quad 0<\theta<1,
+\end{equation}
+where $a$ is integral. A ratio is compatible with $s$ if $s\theta$
+is an integer. We ask how small $\rho(G)$ can be.
+
+\paragraph{A worked example.}
+Take $n=2s+s/15$ with $s=15$ as in Figure~\ref{fig:example}. Start with two vertices joined by
+a path of length two. Give each vertex two children, and each child
+two more. Give these eight grandchildren sixteen children in total.
+Join the sixteen in a cycle. All degrees are two or
+three. Theorem~\ref{th:levels} says that this graph minimizes $\rho$.
+The proof distinguishes the two roots, their children, the grandchildren
+and the vertices of the cycle. Distinguishing just the vertices of
+degrees two and three would put all thirty branch vertices in one class.
+The minimum is between $2.9818742570601$ and $2.9818742570602$
+(see Section~\ref{sec:tests}).
+
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,156)
+\put(0,0){\graphink{
+0 G
+1.2 w
+103 63 m 57 45 l S
+103 63 m 149 45 l S
+57 45 m 34 27 l S
+57 45 m 80 27 l S
+149 45 m 126 27 l S
+149 45 m 172 27 l S
+34 27 m 22.5 9 l S
+34 27 m 45.5 9 l S
+80 27 m 68.5 9 l S
+80 27 m 91.5 9 l S
+126 27 m 114.5 9 l S
+126 27 m 137.5 9 l S
+172 27 m 160.5 9 l S
+172 27 m 183.5 9 l S
+103 93 m 57 111 l S
+103 93 m 149 111 l S
+57 111 m 34 129 l S
+57 111 m 80 129 l S
+149 111 m 126 129 l S
+149 111 m 172 129 l S
+34 129 m 22.5 147 l S
+34 129 m 45.5 147 l S
+80 129 m 68.5 147 l S
+80 129 m 91.5 147 l S
+126 129 m 114.5 147 l S
+126 129 m 137.5 147 l S
+172 129 m 160.5 147 l S
+172 129 m 183.5 147 l S
+0.28 G
+1.65 w
+22.5 9 m 183.5 9 l S
+22.5 147 m 183.5 147 l S
+22.5 9 m 22.5 147 l S
+183.5 9 m 183.5 147 l S
+0.1 G
+2.3 w
+103 63 m 103 93 l S
+0.1 g
+106.9 63 m 106.9 65.15 105.15 66.9 103 66.9 c 100.85 66.9 99.1 65.15 99.1 63 c 99.1 60.85 100.85 59.1 103 59.1 c 105.15 59.1 106.9 60.85 106.9 63 c f
+0 g
+60 45 m 60 46.66 58.66 48 57 48 c 55.34 48 54 46.66 54 45 c 54 43.34 55.34 42 57 42 c 58.66 42 60 43.34 60 45 c f
+152 45 m 152 46.66 150.66 48 149 48 c 147.34 48 146 46.66 146 45 c 146 43.34 147.34 42 149 42 c 150.66 42 152 43.34 152 45 c f
+37 27 m 37 28.66 35.66 30 34 30 c 32.34 30 31 28.66 31 27 c 31 25.34 32.34 24 34 24 c 35.66 24 37 25.34 37 27 c f
+83 27 m 83 28.66 81.66 30 80 30 c 78.34 30 77 28.66 77 27 c 77 25.34 78.34 24 80 24 c 81.66 24 83 25.34 83 27 c f
+129 27 m 129 28.66 127.66 30 126 30 c 124.34 30 123 28.66 123 27 c 123 25.34 124.34 24 126 24 c 127.66 24 129 25.34 129 27 c f
+175 27 m 175 28.66 173.66 30 172 30 c 170.34 30 169 28.66 169 27 c 169 25.34 170.34 24 172 24 c 173.66 24 175 25.34 175 27 c f
+0.28 g
+25.5 9 m 25.5 10.66 24.16 12 22.5 12 c 20.84 12 19.5 10.66 19.5 9 c 19.5 7.34 20.84 6 22.5 6 c 24.16 6 25.5 7.34 25.5 9 c f
+48.5 9 m 48.5 10.66 47.16 12 45.5 12 c 43.84 12 42.5 10.66 42.5 9 c 42.5 7.34 43.84 6 45.5 6 c 47.16 6 48.5 7.34 48.5 9 c f
+71.5 9 m 71.5 10.66 70.16 12 68.5 12 c 66.84 12 65.5 10.66 65.5 9 c 65.5 7.34 66.84 6 68.5 6 c 70.16 6 71.5 7.34 71.5 9 c f
+94.5 9 m 94.5 10.66 93.16 12 91.5 12 c 89.84 12 88.5 10.66 88.5 9 c 88.5 7.34 89.84 6 91.5 6 c 93.16 6 94.5 7.34 94.5 9 c f
+117.5 9 m 117.5 10.66 116.16 12 114.5 12 c 112.84 12 111.5 10.66 111.5 9 c 111.5 7.34 112.84 6 114.5 6 c 116.16 6 117.5 7.34 117.5 9 c f
+140.5 9 m 140.5 10.66 139.16 12 137.5 12 c 135.84 12 134.5 10.66 134.5 9 c 134.5 7.34 135.84 6 137.5 6 c 139.16 6 140.5 7.34 140.5 9 c f
+163.5 9 m 163.5 10.66 162.16 12 160.5 12 c 158.84 12 157.5 10.66 157.5 9 c 157.5 7.34 158.84 6 160.5 6 c 162.16 6 163.5 7.34 163.5 9 c f
+186.5 9 m 186.5 10.66 185.16 12 183.5 12 c 181.84 12 180.5 10.66 180.5 9 c 180.5 7.34 181.84 6 183.5 6 c 185.16 6 186.5 7.34 186.5 9 c f
+0.1 g
+106.9 93 m 106.9 95.15 105.15 96.9 103 96.9 c 100.85 96.9 99.1 95.15 99.1 93 c 99.1 90.85 100.85 89.1 103 89.1 c 105.15 89.1 106.9 90.85 106.9 93 c f
+0 g
+60 111 m 60 112.66 58.66 114 57 114 c 55.34 114 54 112.66 54 111 c 54 109.34 55.34 108 57 108 c 58.66 108 60 109.34 60 111 c f
+152 111 m 152 112.66 150.66 114 149 114 c 147.34 114 146 112.66 146 111 c 146 109.34 147.34 108 149 108 c 150.66 108 152 109.34 152 111 c f
+37 129 m 37 130.66 35.66 132 34 132 c 32.34 132 31 130.66 31 129 c 31 127.34 32.34 126 34 126 c 35.66 126 37 127.34 37 129 c f
+83 129 m 83 130.66 81.66 132 80 132 c 78.34 132 77 130.66 77 129 c 77 127.34 78.34 126 80 126 c 81.66 126 83 127.34 83 129 c f
+129 129 m 129 130.66 127.66 132 126 132 c 124.34 132 123 130.66 123 129 c 123 127.34 124.34 126 126 126 c 127.66 126 129 127.34 129 129 c f
+175 129 m 175 130.66 173.66 132 172 132 c 170.34 132 169 130.66 169 129 c 169 127.34 170.34 126 172 126 c 173.66 126 175 127.34 175 129 c f
+0.28 g
+25.5 147 m 25.5 148.66 24.16 150 22.5 150 c 20.84 150 19.5 148.66 19.5 147 c 19.5 145.34 20.84 144 22.5 144 c 24.16 144 25.5 145.34 25.5 147 c f
+48.5 147 m 48.5 148.66 47.16 150 45.5 150 c 43.84 150 42.5 148.66 42.5 147 c 42.5 145.34 43.84 144 45.5 144 c 47.16 144 48.5 145.34 48.5 147 c f
+71.5 147 m 71.5 148.66 70.16 150 68.5 150 c 66.84 150 65.5 148.66 65.5 147 c 65.5 145.34 66.84 144 68.5 144 c 70.16 144 71.5 145.34 71.5 147 c f
+94.5 147 m 94.5 148.66 93.16 150 91.5 150 c 89.84 150 88.5 148.66 88.5 147 c 88.5 145.34 89.84 144 91.5 144 c 93.16 144 94.5 145.34 94.5 147 c f
+117.5 147 m 117.5 148.66 116.16 150 114.5 150 c 112.84 150 111.5 148.66 111.5 147 c 111.5 145.34 112.84 144 114.5 144 c 116.16 144 117.5 145.34 117.5 147 c f
+140.5 147 m 140.5 148.66 139.16 150 137.5 150 c 135.84 150 134.5 148.66 134.5 147 c 134.5 145.34 135.84 144 137.5 144 c 139.16 144 140.5 145.34 140.5 147 c f
+163.5 147 m 163.5 148.66 162.16 150 160.5 150 c 158.84 150 157.5 148.66 157.5 147 c 157.5 145.34 158.84 144 160.5 144 c 162.16 144 163.5 145.34 163.5 147 c f
+186.5 147 m 186.5 148.66 185.16 150 183.5 150 c 181.84 150 180.5 148.66 180.5 147 c 180.5 145.34 181.84 144 183.5 144 c 185.16 144 186.5 145.34 186.5 147 c f
+1 g
+1.75 w
+106.4 78 m 106.4 79.88 104.88 81.4 103 81.4 c 101.12 81.4 99.6 79.88 99.6 78 c 99.6 76.12 101.12 74.6 103 74.6 c 104.88 74.6 106.4 76.12 106.4 78 c B
+0.67 G
+0.6 w
+233 134 m 400 134 l S
+0.1 g
+257 116 14 6 re f
+0 g
+257 94 28 6 re f
+257 72 56 6 re f
+0.28 g
+257 50 112 6 re f
+233 39 m 400 39 l S
+}}
+\graphlabel{233}{144}{l}{\textbf{Distance from the root}}
+\graphlabel{238}{119}{}{$0$}
+\graphlabel{394}{119}{r}{$2$}
+\graphlabel{238}{97}{}{$1$}
+\graphlabel{394}{97}{r}{$4$}
+\graphlabel{238}{75}{}{$2$}
+\graphlabel{394}{75}{r}{$8$}
+\graphlabel{238}{53}{}{$3$}
+\graphlabel{394}{53}{r}{$16$}
+\graphlabel{233}{25}{l}{$30$ branch vertices, $1$ interior vertex}
+\graphlabel{233}{10}{l}{$46$ edges, $s=15$}
+\end{picture}
+\caption[The minimizing graph on 31 vertices]{The two roots have a common neighbor of degree two.
+The outer cycle joins all sixteen leaves. Its two vertical edges
+close the cycle from one tree to the other.}\label{fig:example}
+\end{figure}
+
+Hong~\cite{Ho93} asked about the degrees in graphs minimizing the
+spectral radius at fixed order and size. See Belardo~\cite{Be19} for
+the sparse case and the path method of Simi\'c. Cioab\u{a}, Gupta
+and Marques~\cite[Lemma~3.2]{CGM24} exclude leaves in minimizers in
+our range. Ben-Shimon, Eisner and Hoory~\cite[Theorems~1.6 and~1.7]{BEH}
+study the sharpness of a two-degree relaxation. Our classes below
+distinguish vertices of the \emph{same} degree by the lengths and
+positions of the paths joining them.
+
+The path bound of~\cite[Theorem~3]{Base} is exact when $s$ divides $n$
+and strict here. At half-integral $n/s$, \cite[Theorem~6]{Base}
+determines the minimum under a degree restriction on the core, and
+without it for $s=2,4,6$. We remove the restriction for all even $s$.
+In every family in which we find the minimum, every minimizer has
+degrees two and three. We leave the minimum at the remaining ratios open.
+
+Sections~\ref{sec:paths}--\ref{sec:levelest} prove the lower bounds.
+Section~\ref{sec:stability} explains why a fractional count forces
+a gap. Sections~\ref{sec:scale} and~\ref{sec:near} estimate its size.
+The \hyperref[tab:notation]{table of notation} links each symbol to
+its definition.
+
+\par\noindent\phantomsection\label{nt:model}
+A \emph{kernel} is the multigraph obtained by deleting leaves repeatedly
+and suppressing the vertices of degree two in what remains, the
+\emph{core}. A kernel edge represents a path, possibly returning to
+its starting vertex. Its length $i$ is the number of edges on the path.
+Count a loop twice at its vertex. A cubic kernel has $N$ vertices.
+Call lengths $a$ and $a+1$ \emph{short} and \emph{long}.
+Figure~\ref{fig:core} shows both operations on a graph with seven
+vertices and nine edges. Each operation removes as many edges as
+vertices, so $s$ stays fixed.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,101)
+\put(0,0){\graphink{
+0.22 G 1.1 w 15 24 m 62 46 l S
+0.22 G 1.1 w 109 24 m 62 46 l S
+0.22 G 1.1 w 62 88 m 62 46 l S
+0.22 G 1.1 w 109 24 m 62 88 l S
+0.22 G 1.1 w 15 24 m 62 24 l S
+0.22 G 1.1 w 62 24 m 109 24 l S
+0.22 G 1.1 w 15 24 m 38.5 56 l S
+0.22 G 1.1 w 38.5 56 m 62 88 l S
+0.22 G 1.1 w 38.5 56 m 12 77 l S
+0.45 G 1.1 w 115 50 m 156 50 l S
+0.45 G 1.1 w 151 52.75 m 156 50 l S
+0.45 G 1.1 w 151 47.25 m 156 50 l S
+0.22 G 1.1 w 163 24 m 210 46 l S
+0.22 G 1.1 w 257 24 m 210 46 l S
+0.22 G 1.1 w 210 88 m 210 46 l S
+0.22 G 1.1 w 257 24 m 210 88 l S
+0.22 G 1.1 w 163 24 m 210 24 l S
+0.22 G 1.1 w 210 24 m 257 24 l S
+0.22 G 1.1 w 163 24 m 186.5 56 l S
+0.22 G 1.1 w 186.5 56 m 210 88 l S
+0.45 G 1.1 w 263 50 m 304 50 l S
+0.45 G 1.1 w 299 52.75 m 304 50 l S
+0.45 G 1.1 w 299 47.25 m 304 50 l S
+0.22 G 1.1 w 311 24 m 358 46 l S
+0.22 G 1.1 w 405 24 m 358 46 l S
+0.22 G 1.1 w 358 88 m 358 46 l S
+0.22 G 1.1 w 405 24 m 358 88 l S
+0 G 1.8 w 311 24 m 405 24 l S
+0 G 1.5 w 358 20 m 358 28 l S
+0 G 1.8 w 311 24 m 358 88 l S
+0 G 1.5 w 337.72 53.63 m 331.28 58.37 l S
+}}
+\put(15,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(109,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(62,88){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(62,46){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(62,24){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(38.5,56){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(12,77){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(163,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(257,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(210,88){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(210,46){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(210,24){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(186.5,56){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(311,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(405,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(358,88){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(358,46){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{62}{7}{}{Original graph}
+\graphlabel{210}{7}{}{Core}
+\graphlabel{358}{7}{}{Kernel}
+\end{picture}
+\caption[Pruning and suppressing vertices]{The pendant edge goes first. Each open vertex left in the
+core lies on a path of two edges. Replacing each of these paths by a
+single marked edge leaves four vertices, each of degree three.}\label{fig:core}
+\end{figure}
+
+A table prescribes three incident ends at each vertex of each class,
+giving the length and the class at the other end. For the bound we
+allow real counts. Opposite counts between two classes balance after
+multiplication by their respective proportions. A graph \emph{realizes}
+a table if it is the simple subdivision specified by the table of a
+connected cubic kernel, with those proportions and counts at every
+vertex and no trees attached.
+\par\noindent\phantomsection\label{nt:root}
+For $t>0$ put $C=\cosh t$, $\xi=\sinh t$. To form a matrix $M(t)$,
+give each class a value. For an end of length $i$ at a class of value
+$x$, with other end of value $y$, add to its row the linear form
+\begin{equation}\label{neighbor}
+ \frac{\sinh((i-1)t)x+\xi y}{\sinh(it)} .
+\end{equation}
+\noindent\phantomsection\label{nt:perron}The number given by the table is $L=2C$ at the unique $t$ for which
+the Perron root of $M(t)$ equals $2C$.
+
+\par\noindent\phantomsection\label{nt:twotable}
+Set $r=\theta/(1-\theta)$. Classes $X,Y$ have proportions
+$1-\theta,\theta$ and $j,j+1$ long ends per vertex, respectively.
+For each length join as many ends across the two classes as possible.
+The numbers of short and long ends going across per vertex are
+\begin{equation}\label{counts}
+ (h,\ell)=\big(\min(3-j,r(2-j)),\ \min(j,r(j+1))\big)
+ \quad\text{on } X,\qquad (b,g)=(h/r,\ell/r)\quad\text{on }Y.
+\end{equation}
+All remaining ends stay within their class.
+
+\begin{theorem}\label{th:two}
+For the two-class table, $\rho(G)\ge L$, with equality precisely for
+its realizations. It has a realization for every compatible $s$ exactly
+in the following cases.
+\[
+\begin{array}{c|c|c|c}
+ j&\theta&(h,\ell)&(b,g)\\ \hline
+ 0&1/3,\ 1/2,\ 3/5&(1,0),\ (2,0),\ (3,0)&(2,0)\\
+ 0&3/4&(3,0)&(1,0)\\
+ 1&1/2&(1,1)&(1,1)\\
+ 2&2/3,\ 1/2,\ 2/5&(0,2)&(0,1),\ (0,2),\ (0,3)\\
+ 2&1/4&(0,1)&(0,3)
+\end{array}
+\]
+\end{theorem}
+Figure~\ref{fig:four} gives the smallest half-integral examples.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,117)
+\put(0,0){\graphink{
+0 G
+1.2 w
+22 28 m 70 104 l S
+22 28 m 118 28 l S
+22 28 m 70 52 l S
+70 104 m 118 28 l S
+70 104 m 70 52 l S
+0.1 G
+2.15 w
+118 28 m 70 52 l S
+1.4 w
+95.39 42.77 m 92.61 37.23 l S
+0 g
+1 G
+0.7 w
+26.2 28 m 26.2 30.32 24.32 32.2 22 32.2 c 19.68 32.2 17.8 30.32 17.8 28 c 17.8 25.68 19.68 23.8 22 23.8 c 24.32 23.8 26.2 25.68 26.2 28 c B
+74.2 104 m 74.2 106.32 72.32 108.2 70 108.2 c 67.68 108.2 65.8 106.32 65.8 104 c 65.8 101.68 67.68 99.8 70 99.8 c 72.32 99.8 74.2 101.68 74.2 104 c B
+1 g
+0.28 G
+1.5 w
+122.2 28 m 122.2 30.32 120.32 32.2 118 32.2 c 115.68 32.2 113.8 30.32 113.8 28 c 113.8 25.68 115.68 23.8 118 23.8 c 120.32 23.8 122.2 25.68 122.2 28 c B
+74.2 52 m 74.2 54.32 72.32 56.2 70 56.2 c 67.68 56.2 65.8 54.32 65.8 52 c 65.8 49.68 67.68 47.8 70 47.8 c 72.32 47.8 74.2 49.68 74.2 52 c B
+0 G
+1.2 w
+162 28 m 210 104 l S
+162 28 m 258 28 l S
+0.1 G
+2.15 w
+162 28 m 210 52 l S
+1.4 w
+187.39 37.23 m 184.61 42.77 l S
+2.15 w
+210 104 m 258 28 l S
+1.4 w
+231.38 64.34 m 236.62 67.66 l S
+0 G
+1.2 w
+210 104 m 210 52 l S
+0.1 G
+2.15 w
+258 28 m 210 52 l S
+1.4 w
+235.39 42.77 m 232.61 37.23 l S
+0 g
+1 G
+0.7 w
+166.2 28 m 166.2 30.32 164.32 32.2 162 32.2 c 159.68 32.2 157.8 30.32 157.8 28 c 157.8 25.68 159.68 23.8 162 23.8 c 164.32 23.8 166.2 25.68 166.2 28 c B
+214.2 104 m 214.2 106.32 212.32 108.2 210 108.2 c 207.68 108.2 205.8 106.32 205.8 104 c 205.8 101.68 207.68 99.8 210 99.8 c 212.32 99.8 214.2 101.68 214.2 104 c B
+1 g
+0.28 G
+1.5 w
+262.2 28 m 262.2 30.32 260.32 32.2 258 32.2 c 255.68 32.2 253.8 30.32 253.8 28 c 253.8 25.68 255.68 23.8 258 23.8 c 260.32 23.8 262.2 25.68 262.2 28 c B
+214.2 52 m 214.2 54.32 212.32 56.2 210 56.2 c 207.68 56.2 205.8 54.32 205.8 52 c 205.8 49.68 207.68 47.8 210 47.8 c 212.32 47.8 214.2 49.68 214.2 52 c B
+0 G
+1.2 w
+302 28 m 350 104 l S
+0.1 G
+2.15 w
+302 28 m 398 28 l S
+1.4 w
+350 24.9 m 350 31.1 l S
+2.15 w
+302 28 m 350 52 l S
+1.4 w
+327.39 37.23 m 324.61 42.77 l S
+2.15 w
+350 104 m 398 28 l S
+1.4 w
+371.38 64.34 m 376.62 67.66 l S
+2.15 w
+350 104 m 350 52 l S
+1.4 w
+346.9 78 m 353.1 78 l S
+2.15 w
+398 28 m 350 52 l S
+1.4 w
+375.39 42.77 m 372.61 37.23 l S
+0 g
+1 G
+0.7 w
+306.2 28 m 306.2 30.32 304.32 32.2 302 32.2 c 299.68 32.2 297.8 30.32 297.8 28 c 297.8 25.68 299.68 23.8 302 23.8 c 304.32 23.8 306.2 25.68 306.2 28 c B
+354.2 104 m 354.2 106.32 352.32 108.2 350 108.2 c 347.68 108.2 345.8 106.32 345.8 104 c 345.8 101.68 347.68 99.8 350 99.8 c 352.32 99.8 354.2 101.68 354.2 104 c B
+1 g
+0.28 G
+1.5 w
+402.2 28 m 402.2 30.32 400.32 32.2 398 32.2 c 395.68 32.2 393.8 30.32 393.8 28 c 393.8 25.68 395.68 23.8 398 23.8 c 400.32 23.8 402.2 25.68 402.2 28 c B
+354.2 52 m 354.2 54.32 352.32 56.2 350 56.2 c 347.68 56.2 345.8 54.32 345.8 52 c 345.8 49.68 347.68 47.8 350 47.8 c 352.32 47.8 354.2 49.68 354.2 52 c B
+}}
+\graphlabel{70}{9}{}{$j=0$}
+\graphlabel{210}{9}{}{$j=1$}
+\graphlabel{350}{9}{}{$j=2$}
+\end{picture}
+\caption[Three colorings of the four-vertex kernel]{The least compatible order at $\theta=1/2$ has $s=2$.
+A filled vertex lies in $X$ and an open vertex in $Y$.
+An edge with a transverse stroke is long. The number of
+long edges increases from one to three to five.}\label{fig:four}
+\end{figure}
+
+\par\noindent\phantomsection\label{nt:levels}
+Suppose now that $j=0$ and $\theta<1/3$. A vertex incident with a long path
+has two short paths left. These can meet at most $2N\theta$
+of the $N(1-\theta)$ vertices without a long end. We split this
+larger class by distance to the smaller one. In this second table $h$ denotes the
+last level. Write $N_i=2^i-1$ and choose $h\ge2$ by
+\[
+ 1/N_{h+1}\le\theta<1/N_h,\qquad
+ \mu_i=2^i\theta\quad(0\le i<h),\qquad \mu_h=1-N_h\theta .
+\]
+Level $i$ has proportion $\mu_i$. The last two levels meet in the
+greatest possible number of edges, giving the parameters
+\[
+ \ell=\frac{2\mu_{h-1}}{\mu_h},\qquad
+ b=\min(2,6/\ell),\qquad p=\min(3,\ell).
+\]
+Each row below gives counts per vertex. Only the end within level
+zero is long. Omit the second row when $h=2$.
+\begin{equation}\label{table}
+\begin{array}{c|ccc}
+ \text{level}&\text{preceding}&\text{same}&\text{next}\\ \hline
+ 0&0&1&2\\
+ 1\le i\le h-2&1&0&2\\
+ h-1&1&2-b&b\\
+ h&p&3-p&0
+\end{array}
+\end{equation}
+\begin{theorem}\label{th:levels}
+For the table~\eqref{table}, $\rho(G)\ge L$, with equality precisely
+for its realizations. The bound is strictly larger than the one in
+Theorem~\ref{th:two}. It is attained at every compatible order exactly
+when
+\[
+ \ell\in\{1,2,3,6\},\qquad
+ \theta=\frac{\ell}{\ell N_h+2^h}.
+\]
+\end{theorem}
+At depth two the four values of $\theta$ are
+$1/7$, $1/5$, $3/13$ and $3/11$. At depth three they are
+$1/15$, $1/11$, $3/29$ and $3/25$. For every $a$ the four infinite
+sequences of ratios $q$ decrease to $3a$.
+Figure~\ref{fig:fractions} locates these four sequences and the nine
+fractions from Theorem~\ref{th:two}.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,132)
+\put(0,0){\graphink{
+0.67 G
+1.25 w
+87 110 m 398 110 l S
+1 g
+0 G
+0.9 w
+89.85 110 m 89.85 111.57 88.57 112.85 87 112.85 c 85.43 112.85 84.15 111.57 84.15 110 c 84.15 108.43 85.43 107.15 87 107.15 c 88.57 107.15 89.85 108.43 89.85 110 c B
+400.85 110 m 400.85 111.57 399.57 112.85 398 112.85 c 396.43 112.85 395.15 111.57 395.15 110 c 395.15 108.43 396.43 107.15 398 107.15 c 399.57 107.15 400.85 108.43 400.85 110 c B
+0 g
+1 G
+0.5 w
+194.17 110 m 194.17 111.93 192.6 113.5 190.67 113.5 c 188.73 113.5 187.17 111.93 187.17 110 c 187.17 108.07 188.73 106.5 190.67 106.5 c 192.6 106.5 194.17 108.07 194.17 110 c B
+246 110 m 246 111.93 244.43 113.5 242.5 113.5 c 240.57 113.5 239 111.93 239 110 c 239 108.07 240.57 106.5 242.5 106.5 c 244.43 106.5 246 108.07 246 110 c B
+277.1 110 m 277.1 111.93 275.53 113.5 273.6 113.5 c 271.67 113.5 270.1 111.93 270.1 110 c 270.1 108.07 271.67 106.5 273.6 106.5 c 275.53 106.5 277.1 108.07 277.1 110 c B
+323.75 110 m 323.75 111.93 322.18 113.5 320.25 113.5 c 318.32 113.5 316.75 111.93 316.75 110 c 316.75 108.07 318.32 106.5 320.25 106.5 c 322.18 106.5 323.75 108.07 323.75 110 c B
+0.67 G
+1.25 w
+87 81 m 398 81 l S
+1 g
+0 G
+0.9 w
+89.85 81 m 89.85 82.57 88.57 83.85 87 83.85 c 85.43 83.85 84.15 82.57 84.15 81 c 84.15 79.43 85.43 78.15 87 78.15 c 88.57 78.15 89.85 79.43 89.85 81 c B
+400.85 81 m 400.85 82.57 399.57 83.85 398 83.85 c 396.43 83.85 395.15 82.57 395.15 81 c 395.15 79.43 396.43 78.15 398 78.15 c 399.57 78.15 400.85 79.43 400.85 81 c B
+0 g
+1 G
+0.5 w
+246 81 m 246 82.93 244.43 84.5 242.5 84.5 c 240.57 84.5 239 82.93 239 81 c 239 79.07 240.57 77.5 242.5 77.5 c 244.43 77.5 246 79.07 246 81 c B
+0.67 G
+1.25 w
+87 52 m 398 52 l S
+1 g
+0 G
+0.9 w
+89.85 52 m 89.85 53.57 88.57 54.85 87 54.85 c 85.43 54.85 84.15 53.57 84.15 52 c 84.15 50.43 85.43 49.15 87 49.15 c 88.57 49.15 89.85 50.43 89.85 52 c B
+400.85 52 m 400.85 53.57 399.57 54.85 398 54.85 c 396.43 54.85 395.15 53.57 395.15 52 c 395.15 50.43 396.43 49.15 398 49.15 c 399.57 49.15 400.85 50.43 400.85 52 c B
+0 g
+1 G
+0.5 w
+168.25 52 m 168.25 53.93 166.68 55.5 164.75 55.5 c 162.82 55.5 161.25 53.93 161.25 52 c 161.25 50.07 162.82 48.5 164.75 48.5 c 166.68 48.5 168.25 50.07 168.25 52 c B
+214.9 52 m 214.9 53.93 213.33 55.5 211.4 55.5 c 209.47 55.5 207.9 53.93 207.9 52 c 207.9 50.07 209.47 48.5 211.4 48.5 c 213.33 48.5 214.9 50.07 214.9 52 c B
+246 52 m 246 53.93 244.43 55.5 242.5 55.5 c 240.57 55.5 239 53.93 239 52 c 239 50.07 240.57 48.5 242.5 48.5 c 244.43 48.5 246 50.07 246 52 c B
+297.83 52 m 297.83 53.93 296.27 55.5 294.33 55.5 c 292.4 55.5 290.83 53.93 290.83 52 c 290.83 50.07 292.4 48.5 294.33 48.5 c 296.27 48.5 297.83 50.07 297.83 52 c B
+0.67 G
+1.25 w
+87 12 m 398 12 l S
+1 g
+0 G
+0.9 w
+89.85 12 m 89.85 13.57 88.57 14.85 87 14.85 c 85.43 14.85 84.15 13.57 84.15 12 c 84.15 10.43 85.43 9.15 87 9.15 c 88.57 9.15 89.85 10.43 89.85 12 c B
+400.85 12 m 400.85 13.57 399.57 14.85 398 14.85 c 396.43 14.85 395.15 13.57 395.15 12 c 395.15 10.43 396.43 9.15 398 9.15 c 399.57 9.15 400.85 10.43 400.85 12 c B
+0.28 g
+1 G
+0.5 w
+142.33 12 m 142.33 13.93 140.77 15.5 138.83 15.5 c 136.9 15.5 135.33 13.93 135.33 12 c 135.33 10.07 136.9 8.5 138.83 8.5 c 140.77 8.5 142.33 10.07 142.33 12 c B
+194.17 12 m 194.17 13.93 192.6 15.5 190.67 15.5 c 188.73 15.5 187.17 13.93 187.17 12 c 187.17 10.07 188.73 8.5 190.67 8.5 c 192.6 8.5 194.17 10.07 194.17 12 c B
+246 12 m 246 13.93 244.43 15.5 242.5 15.5 c 240.57 15.5 239 13.93 239 12 c 239 10.07 240.57 8.5 242.5 8.5 c 244.43 8.5 246 10.07 246 12 c B
+401.5 12 m 401.5 13.93 399.93 15.5 398 15.5 c 396.07 15.5 394.5 13.93 394.5 12 c 394.5 10.07 396.07 8.5 398 8.5 c 399.93 8.5 401.5 10.07 401.5 12 c B
+0.90 G
+0.6 w
+4 34 m 413 34 l S
+}}
+\graphlabel{5}{110}{l}{$j=0$, $\theta$}
+\graphlabel{87}{122}{}{$0$}
+\graphlabel{398}{122}{}{$1$}
+\graphlabel{190.67}{122}{}{$1/3$}
+\graphlabel{242.5}{122}{}{$1/2$}
+\graphlabel{273.6}{122}{}{$3/5$}
+\graphlabel{320.25}{122}{}{$3/4$}
+\graphlabel{5}{81}{l}{$j=1$, $\theta$}
+\graphlabel{242.5}{93}{}{$1/2$}
+\graphlabel{5}{52}{l}{$j=2$, $\theta$}
+\graphlabel{164.75}{64}{}{$1/4$}
+\graphlabel{211.4}{64}{}{$2/5$}
+\graphlabel{242.5}{64}{}{$1/2$}
+\graphlabel{294.33}{64}{}{$2/3$}
+\graphlabel{5}{12}{l}{Levels, $1/\ell$}
+\graphlabel{87}{24}{}{$0$}
+\graphlabel{138.83}{24}{}{$1/6$}
+\graphlabel{190.67}{24}{}{$1/3$}
+\graphlabel{242.5}{24}{}{$1/2$}
+\graphlabel{398}{24}{}{$1$}
+\end{picture}
+\caption[Exact fractions and the level parameter]{Filled points give the exact cases. The first three lines
+use the fractional part $\theta$ in~\eqref{basic}. For the last
+line, fix a depth $h\ge2$ and use $1/\ell$. Increasing this
+coordinate decreases $\theta$. Open ends mark excluded boundaries.}\label{fig:fractions}
+\end{figure}
+
+\begin{theorem}\label{th:gap}
+For either table and a fixed $q$ in its range, if any count is
+nonintegral, then $\rho(G)^2-L^2$ has a positive lower bound depending
+only on the table and $q$. In the integral cases, as this difference
+tends to zero the proportions converge to the prescribed ones and
+only \phantomsection\label{nt:little}$o(N)$ kernel vertices fail their prescribed rows, under the
+classification in the proof. Here $o(N)$ means that the fraction of
+such vertices tends to zero as $N$ tends to infinity.
+\end{theorem}
+
+\section{From paths to a sum over vertices}\label{sec:paths}
+\par\noindent\phantomsection\label{nt:coeffs}
+For either table write
+\[
+ \begin{gathered}
+ z=e^t,\quad H=\coth t,\quad u_i=\tanh(it/2),\quad
+ \sigma_i=1/\sinh(it),\quad \eta_i=u_{i+1}-u_i,\\
+ u=u_a,\qquad S=\sigma_a,\qquad T=\sigma_{a+1},\qquad e=\eta_a.
+ \end{gathered}
+\]
+We use $u_i,\eta_i$ for $i\ge0$ and $\sigma_i$ for $i\ge1$.
+Here $e$ standing alone is the increment in $u_i$. Both tables are
+connected and the balanced counts make $M(t)$ self-adjoint in the
+inner product weighted by the proportions. Its entries are nonnegative
+and nonincreasing in $t$ since $v\coth v$ increases on $v>0$.
+The row sums tend to three as $t$ decreases to zero. Thus its Perron
+root crosses the increasing $2C$ exactly once. In what follows the
+parameters are evaluated at that crossing.
+
+\phantomsection\label{nt:id}With $\Id$ denoting the identity, the
+expression~\eqref{neighbor} equals $Cx-\xi[u_i x+\sigma_i(x-y)]$.
+The row sums of $M(t)-2C\Id$ are therefore $\xi(H-3u-ke)$ for $k$ long ends. Both $k=j$
+and $k=j+1$ occur. The positive left eigenvector makes their
+weighted average zero, whence
+\begin{equation}\label{range}
+ 3u+je<H<3u+(j+1)e\le3u_{a+1}<3,\qquad
+ z>\sqrt2,\qquad 3\sqrt2/4<C<3/2.
+\end{equation}
+For the last upper bound use $H>3u_1$. Restricting the Rayleigh
+quotient of $M(t)$ to constant vectors gives a strictly smaller
+value, since the row sums differ. Its crossing with $2C$ is the root
+$H=3u+(j+\theta)e$ of~\cite[Theorem~3]{Base}. Thus both bounds
+improve that bound strictly.
+
+\par\noindent\phantomsection\label{nt:kernel}
+Deleting a leaf preserves $s$. Write $d=m+2$ for the degree of a
+kernel vertex, so $m\ge1$ and $\sum m=N$. With $i$ denoting the
+original path lengths, $\sum i=n+s-h_0$ where $h_0$ edges were
+pruned. The core is connected and cannot be a cycle since $s>0$.
+\par\noindent\phantomsection\label{nt:interp}
+Give the kernel vertices positive values $f$. On a path of length $i$
+with endpoint values $x,y$ set
+\begin{equation}\label{interp}
+ f_k=\frac{x\sinh((i-k)t)+y\sinh(kt)}{\sinh(it)},\qquad 0\le k\le i.
+\end{equation}
+Figure~\ref{fig:interpolate} illustrates how the interior values
+depend on both ends.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,123)
+\put(0,0){\graphink{
+0.90 G
+0.8 w
+35 21 m 267 21 l S
+35 66.5 m 267 66.5 l S
+35 112 m 267 112 l S
+0.67 G
+0.7 w
+35 21 m 35 112 l S
+0 G
+1.3 w
+35 112 m 64 84.51 l 93 67.61 l 122 58.48 l 151 55.6 l 180 58.48 l 209 67.61 l 238 84.51 l 267 112 l S
+0.1 g
+1 G
+0.7 w
+38.25 112 m 38.25 113.79 36.79 115.25 35 115.25 c 33.21 115.25 31.75 113.79 31.75 112 c 31.75 110.21 33.21 108.75 35 108.75 c 36.79 108.75 38.25 110.21 38.25 112 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+64 21 m 64 84.51 l S
+0 g
+1 G
+0.7 w
+[] 0 d
+67.25 84.51 m 67.25 86.31 65.79 87.76 64 87.76 c 62.21 87.76 60.75 86.31 60.75 84.51 c 60.75 82.72 62.21 81.26 64 81.26 c 65.79 81.26 67.25 82.72 67.25 84.51 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+93 21 m 93 67.61 l S
+1 G
+0.7 w
+[] 0 d
+96.25 67.61 m 96.25 69.41 94.79 70.86 93 70.86 c 91.21 70.86 89.75 69.41 89.75 67.61 c 89.75 65.82 91.21 64.36 93 64.36 c 94.79 64.36 96.25 65.82 96.25 67.61 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+122 21 m 122 58.48 l S
+1 G
+0.7 w
+[] 0 d
+125.25 58.48 m 125.25 60.28 123.79 61.73 122 61.73 c 120.21 61.73 118.75 60.28 118.75 58.48 c 118.75 56.69 120.21 55.23 122 55.23 c 123.79 55.23 125.25 56.69 125.25 58.48 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+151 21 m 151 55.6 l S
+0.28 g
+1 G
+0.7 w
+[] 0 d
+154.25 55.6 m 154.25 57.4 152.79 58.85 151 58.85 c 149.21 58.85 147.75 57.4 147.75 55.6 c 147.75 53.81 149.21 52.35 151 52.35 c 152.79 52.35 154.25 53.81 154.25 55.6 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+180 21 m 180 58.48 l S
+0 g
+1 G
+0.7 w
+[] 0 d
+183.25 58.48 m 183.25 60.28 181.79 61.73 180 61.73 c 178.21 61.73 176.75 60.28 176.75 58.48 c 176.75 56.69 178.21 55.23 180 55.23 c 181.79 55.23 183.25 56.69 183.25 58.48 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+209 21 m 209 67.61 l S
+1 G
+0.7 w
+[] 0 d
+212.25 67.61 m 212.25 69.41 210.79 70.86 209 70.86 c 207.21 70.86 205.75 69.41 205.75 67.61 c 205.75 65.82 207.21 64.36 209 64.36 c 210.79 64.36 212.25 65.82 212.25 67.61 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+238 21 m 238 84.51 l S
+1 G
+0.7 w
+[] 0 d
+241.25 84.51 m 241.25 86.31 239.79 87.76 238 87.76 c 236.21 87.76 234.75 86.31 234.75 84.51 c 234.75 82.72 236.21 81.26 238 81.26 c 239.79 81.26 241.25 82.72 241.25 84.51 c B
+0.67 G
+0.65 w
+[2 2] 0 d
+267 21 m 267 112 l S
+0.1 g
+1 G
+0.7 w
+[] 0 d
+270.25 112 m 270.25 113.79 268.79 115.25 267 115.25 c 265.21 115.25 263.75 113.79 263.75 112 c 263.75 110.21 265.21 108.75 267 108.75 c 268.79 108.75 270.25 110.21 270.25 112 c B
+0.28 G
+0.9 w
+151 62 m 151 80 l S
+}}
+\graphlabel{28}{21}{r}{$0$}
+\graphlabel{28}{66.5}{r}{$1/2$}
+\graphlabel{28}{112}{r}{$1$}
+\graphlabel{35}{9}{}{$0$}
+\graphlabel{64}{9}{}{$1$}
+\graphlabel{93}{9}{}{$2$}
+\graphlabel{122}{9}{}{$3$}
+\graphlabel{151}{9}{}{$4$}
+\graphlabel{180}{9}{}{$5$}
+\graphlabel{209}{9}{}{$6$}
+\graphlabel{238}{9}{}{$7$}
+\graphlabel{267}{9}{}{$8$}
+\graphlabel{151}{91}{}{$2592/6817$}
+\graphlabel{305}{104}{l}{Path position $k$}
+\graphlabel{305}{79}{l}{$f_0=f_8=1$}
+\graphlabel{305}{54}{l}{$f_1=f_7=4758/6817$}
+\graphlabel{305}{29}{l}{$f_4\simeq 0.380$}
+\end{picture}
+\caption[Interpolation along one path]{Values along eight edges for $x=y=1$ and $z=3/2$.
+The first interior value enters~\eqref{neighbor}. Each interior
+value times $13/6$ equals the sum of its two neighbors.}\label{fig:interpolate}
+\end{figure}
+
+Extend $f$ by zero on the deleted vertices. It satisfies
+$\Adj f=Lf$ at internal path vertices. At the ends use
+\eqref{neighbor}, including both ends of a returning path. \phantomsection\label{nt:ray}Thus, using the ordinary real inner product
+\begin{equation}\label{ray}
+ \begin{aligned}
+ F_i(x,y)&=u_i(x^2+y^2)+\sigma_i(x-y)^2,\\
+ Q&=\frac{\langle f,(\Adj-L\Id)f\rangle}{\xi}
+ =\sum_{\rm vertices}mHx^2-\sum_{\rm paths}F_i(x,y).
+ \end{aligned}
+\end{equation}
+It suffices to make $Q\ge0$. Conversely a realization has a positive
+eigenvector by extending the Perron vector of its table using
+\eqref{interp}, so it has spectral radius $L$.
+
+\par\noindent\phantomsection\label{nt:round}
+Round a length $i$ to $\widehat i=a$ for $i\le a$ and to
+$\widehat i=a+1$ otherwise. For each table we will choose a positive
+constant $c$ such that on its endpoint values
+\begin{equation}\label{round}
+ F_i(x,y)\le F_{\widehat i}(x,y)+2c(i-\widehat i),
+ \qquad\text{strictly if } i\ne\widehat i.
+\end{equation}
+This comparison matters even when $i<a$. Increasing the length can
+reduce the term involving $(x-y)^2$, so concavity of $u_i$ alone
+does not prove it. We use the identities
+\par\noindent\phantomsection\label{nt:incr}
+\begin{equation}\label{increments}
+ \begin{aligned}
+ \eta_i&=\frac{\sinh(t/2)}{\cosh(it/2)\cosh((i+1)t/2)},\\
+ \frac{F_{i+1}-F_i}{2\eta_i}
+ &=xy-\kappa_i(x-y)^2,\qquad
+ \kappa_i=\frac{\cosh(t/2)}{4\sinh(it/2)\sinh((i+1)t/2)},\\
+ \frac e{\eta_{a+1}}&=1+\frac eT,\qquad
+ \frac{\eta_{a-1}}e=1+\frac{e/T}{1+\xi/\sinh(at)} .
+ \end{aligned}
+\end{equation}
+The middle identity follows by writing
+$F_i=2u_i xy+\coth(it)(x-y)^2$. In particular
+$\kappa_1=1/[4(C-1)]$ and $\kappa_i<\kappa_1/3$ for $i\ge2$.
+\par\noindent\phantomsection\label{nt:account}
+Let $k$ now count rounded long ends. In each proof we bound the
+sum of $\sigma_{\widehat i}(x-y)^2$ over paths from above by charges
+at vertices. If $J$ is the following quantity at each vertex,
+\begin{equation}\label{cost}
+ J=(mH-du-ke)x^2+c(da+k)-\text{net charge},
+\end{equation}
+then~\eqref{ray} and~\eqref{round} give
+\[
+ Q\ge\sum J-2c\sum i.
+\]
+We aim for $J\ge mcq$ since $Nq=2(n+s)$. The two proofs differ
+in how they pay for the squared differences.
+For two classes, Figure~\ref{fig:supply} shows where the supply
+of ends limits how many edges we can send across.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,137)
+\put(0,0){\graphink{
+0.90 G
+0.75 w
+33 22 m 181 22 l S
+33 62 m 181 62 l S
+33 102 m 181 102 l S
+0.67 G
+0.7 w
+33 22 m 33 116 l S
+33 22 m 181 22 l S
+[2 2] 0 d
+131.67 22 m 131.67 102 l S
+0.46 G
+1 w
+131.67 102 m 146.96 114.4 l S
+131.67 102 m 124.02 114.4 l S
+0.28 G
+1.8 w
+[] 0 d
+33 22 m 131.67 102 l 181 22 l S
+0.28 g
+1 G
+0.6 w
+134.67 102 m 134.67 103.66 133.32 105 131.67 105 c 130.01 105 128.67 103.66 128.67 102 c 128.67 100.34 130.01 99 131.67 99 c 133.32 99 134.67 100.34 134.67 102 c B
+0.90 G
+0.75 w
+243 22 m 391 22 l S
+243 62 m 391 62 l S
+243 102 m 391 102 l S
+0.67 G
+0.7 w
+243 22 m 243 116 l S
+243 22 m 391 22 l S
+[2 2] 0 d
+292.33 22 m 292.33 102 l S
+0.46 G
+1 w
+292.33 102 m 299.98 114.4 l S
+292.33 102 m 277.04 114.4 l S
+0.1 G
+1.8 w
+[] 0 d
+243 22 m 292.33 102 l 391 22 l S
+0.1 g
+1 G
+0.6 w
+295.33 102 m 295.33 103.66 293.99 105 292.33 105 c 290.68 105 289.33 103.66 289.33 102 c 289.33 100.34 290.68 99 292.33 99 c 293.99 99 295.33 100.34 295.33 102 c B
+}}
+\graphlabel{27}{102}{r}{$2/3$}
+\graphlabel{27}{62}{r}{$1/3$}
+\graphlabel{33}{10}{}{$0$}
+\graphlabel{181}{10}{}{$1$}
+\graphlabel{131.67}{10}{}{$2/3$}
+\graphlabel{107}{129}{}{Short edges}
+\graphlabel{64}{73}{}{$\theta$}
+\graphlabel{165}{89}{}{$2(1-\theta)$}
+\graphlabel{237}{102}{r}{$2/3$}
+\graphlabel{237}{62}{r}{$1/3$}
+\graphlabel{243}{10}{}{$0$}
+\graphlabel{391}{10}{}{$1$}
+\graphlabel{292.33}{10}{}{$1/3$}
+\graphlabel{317}{129}{}{Long edges}
+\graphlabel{258}{82}{}{$2\theta$}
+\graphlabel{359}{72}{}{$1-\theta$}
+\end{picture}
+\caption[Which class supplies the crossings]{For $j=1$ the number of crossings of either length divided by
+$N$ is the smaller of the two available supplies. The solid
+curves give these minima. The two dashed continuations show
+excess supply. The changes occur at $\theta=1/3$ for long edges
+and $2/3$ for short edges.}\label{fig:supply}
+\end{figure}
+
+\section{Two classes}\label{sec:two}
+\par\noindent\phantomsection\label{nt:twoeig}
+We prove Theorem~\ref{th:two}. Put
+\[
+ A=hS+\ell T,\quad B=bS+gT,\quad w=H-3u-je .
+\]
+The matrix $(M(t)-2C\Id)/\xi$ has rows $(w-A,A)$ and
+$(B,w-e-B)$. Its positive null vector $(R,1)$ satisfies
+\begin{equation}\label{eig}
+ wR=(R-1)A,\qquad e-w=(R-1)B,\qquad e=(R-1)(A/R+B).
+\end{equation}
+\phantomsection\label{nt:crossing}Thus $R>1$. The cost of a crossing is $DS$ or $DT$, where
+$D=(R-1)^2$.
+
+\par\noindent\phantomsection\label{nt:typecharge}
+For each length, charge its cost to every end on the side with
+smaller total supply of that length. At a tie charge short ends
+to $Y$ and long ends to $X$. Let $\alpha,\beta$ indicate a charge
+to $X$ for short and long ends, respectively. There are three cases,
+called left, right and middle, respectively,
+\[
+ (\alpha,\beta)=
+ \begin{cases}
+ (0,0)&j>r(j+1),\\
+ (1,1)&3-j<r(2-j),\\
+ (0,1)&\text{otherwise}.
+ \end{cases}
+\]
+Every crossing is paid for exactly. The only surplus comes from
+edges with two charged ends.
+\par\noindent\phantomsection\label{nt:cprice}
+With the factor $D$ removed, the charges in the proposed rows are
+\[
+ X_0=\alpha(3-j)S+\beta jT,\qquad
+ Y_0=(1-\alpha)(2-j)S+(1-\beta)(j+1)T.
+\]
+Choose
+\[
+ c=(R-1)(RA+B)+D(Y_0-X_0).
+\]
+This is the value that equalizes the two proposed vertex costs.
+For a vertex with $k$ long ends after rounding, its charge in
+\eqref{cost} is
+\[
+ D\begin{cases}
+ \alpha(d-k)S+\beta kT,& x=R,\\
+ (1-\alpha)(d-k)S+(1-\beta)kT,& x=1 .
+ \end{cases}
+\]
+\par\noindent\phantomsection\label{nt:slopes}
+Define
+\[
+ W=R^2e-c,\qquad P=W+D(\beta T-\alpha S),\qquad
+ U=R^2u-ac+\alpha DS .
+\]
+We will prove in Section~\ref{sec:twoest} that
+\begin{equation}\label{need}
+ c>e,\quad P>0,\quad U>(2-j)P,\qquad
+ \eqref{round}\ \text{holds for } x,y\in\{1,R\}.
+\end{equation}
+
+At $d=3$ the value of $J$ at $(x,k)=(R,j)$ is the same as at
+$(1,j+1)$, by~\eqref{eig} and the definition of $c$. The common
+value is $cq$. Indeed, average the two costs with weights
+$1-\theta,\theta$ and use
+\[
+ (1-\theta)A=\theta B=(1-\theta)X_0+\theta Y_0 .
+\]
+The slope of $J$ in $k$ is $-P$ at $R$ and
+$c-e+D((1-\alpha)S-(1-\beta)T)>0$ at $1$, since
+$\alpha\le\beta$ and $S>T$. At a cubic vertex take $R$ for
+$k\le j$ and $1$ otherwise. This gives $J\ge cq$ with equality
+only in the two proposed rows as far as $k$ is concerned.
+
+At $m\ge2$ take $R$ regardless of $k$. Then
+\[
+ J-mcq=2(m-1)U-P(k-mj)>0
+\]
+because $k-mj\le m+2-mj\le2(m-1)(2-j)$. Now $Q\ge0$ as required.
+Throughout, class $X$ means the vertices assigned $R$ and $Y$ those
+assigned $1$.
+
+\begin{lemma}\label{unique}
+\phantomsection\label{nt:pairs}At a cubic vertex with the proposed number of long ends, at most
+one integer pair $(p_s,p_l)$ of short and long crossing counts
+can exhaust the charged ends and satisfy
+$p_s S+p_l T=A$ on $X$ or $p_s S+p_l T=B$ on $Y$.
+This holds without any assumption on the neighbors.
+\end{lemma}
+\begin{proof}
+If either length is charged its count is fixed, and the sum fixes
+the other count. A vertex with neither length charged is on $X$
+in the left case or on $Y$ in the right case. The capacities
+are $(2,1)$ or $(1,2)$. In the first rectangle $S>T$ gives
+injectivity. In the second, a collision requires $S=2T$ and here
+$j\ge1$. For $a=1$, $S/T=2C>2$. For $a\ge2$, $H>2u_2+u_3$
+forces $C<6/5$. At $C=6/5$ the three quantities $H,u_2,u_3$
+are $6/\sqrt{11},\sqrt{11}/6,17/(7\sqrt{11})$, respectively,
+and $H$ decreases as the other two increase. Hence
+\[
+ S/T=C+\coth(at)\xi\le 2C-1/(2C)<2 .
+\]
+\end{proof}
+
+Equality forces no pruning, no rounding changes, cubic degrees
+and the proposed long counts. Counting long ends gives $|Y|=N\theta$.
+There is no surplus, and the trial vector is an eigenvector. Thus
+every charged end crosses, and~\eqref{neighbor} gives the weighted
+cross sums of Lemma~\ref{unique}. The pairs are therefore constant
+on each class. Their averages are~\eqref{counts}, by balance and
+exhaustion of the smaller supply. This proves the equality assertion.
+Checking integrality in~\eqref{counts} gives the list in the theorem.
+
+\paragraph{Constructions.}
+For $j=0$ the following four graphs have only the matching on $Y$
+long. In the fourth construction that matching consists of alternate
+edges of a cycle.
+\begin{itemize}
+\item For $h=1$ take a cycle on $4s/3$ vertices in $X$. Join each
+consecutive disjoint pair to a different vertex of $Y$ and match $Y$.
+\item For $h=2$ take an alternating cycle through both classes.
+Add a perfect matching inside each class.
+\item For $h=3,b=2$ take a cycle on $4s/5$ vertices in $X$ with
+opposite vertices matched. Subdivide each edge once with a vertex
+of $Y$ and match $Y$.
+\item For $h=3,b=1$ partition $Y$ into triples, each joined to
+one of the $s/2$ vertices of $X$. Add a cycle through $Y$ with
+alternating lengths.
+\end{itemize}
+For $j=2$ interchange the classes and the lengths. For $j=1$ use
+the alternating cycle with internal matchings, making the matching
+on $Y$ and alternate cycle edges long. All these kernels are simple
+already at the least compatible $s$. Replacing their edges by paths
+with disjoint new interiors gives the required order and size.
+Figure~\ref{fig:twobuild} compares the first and fourth constructions
+at their smallest orders. This completes the proof subject to~\eqref{need}.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,117)
+\put(0,0){\graphink{
+0.22 G 1.1 w 31 30 m 131 30 l S
+0.22 G 1.1 w 131 30 m 131 103 l S
+0.22 G 1.1 w 131 103 m 31 103 l S
+0.22 G 1.1 w 31 103 m 31 30 l S
+0.22 G 1.1 w 31 30 m 65 66.5 l S
+0.22 G 1.1 w 31 103 m 65 66.5 l S
+0.22 G 1.1 w 131 30 m 97 66.5 l S
+0.22 G 1.1 w 131 103 m 97 66.5 l S
+0 G 1.8 w 65 66.5 m 97 66.5 l S
+0 G 1.5 w 81 62.5 m 81 70.5 l S
+0 G 1.8 w 250 66 m 278 104 l S
+0 G 1.5 w 267.22 82.63 m 260.78 87.37 l S
+0.22 G 1.1 w 278 104 m 362 104 l S
+0 G 1.8 w 362 104 m 390 66 l S
+0 G 1.5 w 372.78 82.63 m 379.22 87.37 l S
+0.22 G 1.1 w 390 66 m 362 28 l S
+0 G 1.8 w 362 28 m 278 28 l S
+0 G 1.5 w 320 32 m 320 24 l S
+0.22 G 1.1 w 278 28 m 250 66 l S
+0.22 G 1.1 w 250 66 m 295 66 l S
+0.22 G 1.1 w 278 104 m 295 66 l S
+0.22 G 1.1 w 278 28 m 295 66 l S
+0.22 G 1.1 w 362 104 m 345 66 l S
+0.22 G 1.1 w 390 66 m 345 66 l S
+0.22 G 1.1 w 362 28 m 345 66 l S
+}}
+\put(31,30){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(131,30){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(131,103){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(31,103){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(65,66.5){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(97,66.5){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(250,66){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(278,104){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(362,104){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(390,66){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(362,28){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(278,28){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(295,66){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(345,66){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{81}{9}{}{$h=1,\ b=2,\ s=3$}
+\graphlabel{320}{9}{}{$h=3,\ b=1,\ s=4$}
+\end{picture}
+\caption[A cycle and a matching in the two extreme cases]{In the first construction each filled vertex has one
+short edge to an open vertex. In the fourth it has three.
+Each open vertex has one long edge, marked with a transverse stroke.
+Removing the marked edges leaves the short edges of the kernel.}\label{fig:twobuild}
+\end{figure}
+
+\section{The estimates for two classes}\label{sec:twoest}
+For clarity we verify~\eqref{need} separately. Substitution of
+\eqref{eig} gives
+\begin{equation}\label{slopetable}
+\begin{array}{c|cc}
+ & (c-e)/D&W/D\\ \hline
+ \text{left}&(1+1/R)A+B&RB\\
+ \text{right}&A/R&A+(1+R)B\\
+ \text{middle}&(h+2-j)S+A/R&RB+(j+g)T
+\end{array}
+\end{equation}
+Thus $c>e$, $W>0$ and $P>0$. On the right,
+$A=(3-j)S+jT>S$ since $j\le1$.
+
+For rounding, the task is to compare the cost of adding one edge
+with $2c$. Figure~\ref{fig:lengths} shows why the direction of the
+inequality changes.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,82)
+\put(0,0){\graphink{
+0.16 G 1.15 w 43 34 m 97 34 l S
+0.16 G 1.15 w 92 36.75 m 97 34 l S
+0.16 G 1.15 w 92 31.25 m 97 34 l S
+0.16 G 1.15 w 377 34 m 323 34 l S
+0.16 G 1.15 w 328 31.25 m 323 34 l S
+0.16 G 1.15 w 328 36.75 m 323 34 l S
+0.16 G 1.15 w 113 34 m 167 34 l S
+0.16 G 1.15 w 162 36.75 m 167 34 l S
+0.16 G 1.15 w 162 31.25 m 167 34 l S
+0.16 G 1.15 w 307 34 m 253 34 l S
+0.16 G 1.15 w 258 31.25 m 253 34 l S
+0.16 G 1.15 w 258 36.75 m 253 34 l S
+0.75 G 0.7 w 210 15 m 210 72 l S
+}}
+\put(35,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(105,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(175,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(245,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(315,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(385,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{35}{17}{}{$1$}
+\graphlabel{105}{17}{}{$2$}
+\graphlabel{175}{17}{}{$3$}
+\graphlabel{245}{17}{}{$4$}
+\graphlabel{315}{17}{}{$5$}
+\graphlabel{385}{17}{}{$6$}
+\graphlabel{105}{64}{}{$F_{i+1}-F_i>2c$}
+\graphlabel{315}{64}{}{$F_{i+1}-F_i<2c$}
+\end{picture}
+\caption[Where the rounding inequalities point]{Take $a=3$. The arrows round lengths towards three or four.
+Read each difference from left to right. One extra edge adds
+more than $2c$ on the left and less than $2c$ on the right.
+Neither comparison uses the step from three to four.}\label{fig:lengths}
+\end{figure}
+
+\paragraph{Longer paths.}
+\par\noindent\phantomsection\label{nt:vbound}
+We have
+\[
+ V=1+e/T=\frac{\cosh((a+2)t/2)}{\cosh(at/2)}<z<S/T,
+ \qquad V<2 .
+\]
+For the latter inequality use $V=2C-1$ if $a=1$. If $a\ge2$,
+$H>3u_2$ gives $\tanh t<1/\sqrt3<3/5$, hence $z<2$.
+Also $A+B\ge2T$ by~\eqref{counts}. By~\eqref{eig},
+\begin{equation}\label{rbound}
+ R\le\frac{2}{2-e/T}<2,\qquad
+ D=\frac{R^2 e^2}{(A+RB)^2}.
+\end{equation}
+We claim $R^2\eta_{a+1}<c$. By~\eqref{increments}, it suffices to
+bound $W/(R^2 e^2)$ by $1/(2T)$, since $e<T$. On the left this
+quotient is at most $1/(RB)\le1/(3T)$. On the right it is at most
+$1/A\le1/(3T)$, using $1+R\le2R$. In the middle with $j=0$ use
+$1/(RB)\le1/(2S)$. For $j=1$ in the middle, $B=S+gT$ gives
+$W/D<(R+1)B$, so
+\[
+ \frac{W}{R^2e^2}<\frac{(R+1)B}{(A+RB)^2}
+ \le\frac{R+1}{4RA}\le\frac1{2T}.
+\]
+Here $A\ge T$. Finally for $j=2$ in the middle, $A=2T$, $B=gT$,
+and $(2+Rg)^2-2(Rg+g+2)=R^2g^2+2g(R-1)>0$, as desired.
+
+\paragraph{Shorter paths.}
+Assume $a\ge2$. We first prove $c<\eta_{a-1}$. It suffices to
+bound $(c-e)/e^2$ by $2/(3T)$ by~\eqref{increments}, since
+$\xi/\sinh(at)<1/2$. On the left or in the middle with $j\le1$,
+\[
+ \frac{c-e}{e^2}
+ \le\frac{R(R+1)A+R^2B}{(A+RB)^2}
+ \le\frac{(R+1)^2}{4RB}\le\frac9{8B}<\frac2{3T}.
+\]
+For the second inequality expand $((R+1)A-R(R-1)B)^2$.
+For the last use $B\ge3T$ on the left and $B\ge S+T/2$
+in the indicated middle cases. On the right use $R/A<2/(3T)$.
+
+For $j=2$ in the middle we instead have $(c-e)/e^2\le R/(2T)$.
+By~\eqref{rbound} it suffices to show $\xi/\sinh(at)+e/T<1$.
+If $a\ge3$, the first term is less than $1/3$ and
+$e/T=C-1+\xi u<4C/3-1<2/3$, since $C<\sqrt{3/2}$.
+For $a=2$, substituting $z=9/5$ in $H>u_2+2u_3$ shows $z<9/5$.
+Thus $C<6/5$ and the sum is $2C-1-1/(2C)<1$.
+
+We can now sum increments in~\eqref{increments} to prove
+\eqref{round}. Above $a$ the normalized increment is at most
+$R^2$, and below $a$ it is at least one when $x=y$. For $i<a$
+and $x\ne y$ it equals $R-\kappa_iD$. We have
+\[
+ R-1<\frac{z-1}{3-z}\le\frac98\,4(C-1),
+\]
+using $9z^2-32z+27<0$ for $\sqrt2<z<2$. For $i\ge2$ this
+gives $R-\kappa_iD>1$. For $i=1$ and $z\ge3/2$ one can drop
+the factor $9/8$, since $2z^2-7z+6\le0$. If $z<3/2$ then
+$a\ge3$, since at $z=3/2$ we have $H>3u_3$. Now $R-1<1/3$ and
+\[
+ R-\kappa_1D>1-(R-1)/8>23/24>9/10>
+ 1/(2C-1)=\eta_2/\eta_1.
+\]
+The penultimate comparison uses $C>3\sqrt2/4>19/18$. Since
+$c<\eta_{a-1}\le\eta_2$ this proves the remaining strict increment
+inequality.
+
+\paragraph{Degrees above three.}
+\par\noindent\phantomsection\label{nt:ell0}
+Set $L_0=u-ae$. The decreasing increments give
+\[
+ L_0\ge\eta_0-\eta_1=(C-1)\eta_1\ge(C-1)e,\qquad
+ U=R^2L_0+aW+\alpha DS.
+\]
+This proves $U>(2-j)P$ for $j=2$. For $j=1$ we need only
+$R^2L_0>DT$ in the middle. There
+$A+B=(1+r)S+(1+1/r)T>4T$, whence
+$DT/(R^2e)<e/(16T)<(z-1)/16<C-1$.
+
+Let $j=0$, so only the middle and right cases occur. If $a\ge3$
+the extra $(a-2)W$ suffices, since $W=2DRS>2DT$ in the middle
+and $P<W$ on the right. If $a=2$, $A+RB\ge2S$ gives
+$2DT/(R^2e)<e/(4T)<1/4$. Here $z>3/2$, as above, so
+$C>13/12$, and $\eta_2/\eta_1=1/(2C-1)<6/7$.
+Thus $L_0\ge2(\eta_1-\eta_2)>e/3$.
+
+Finally, when $a=1$, $S=2CT>2T$ and $L_0=e^2/(2T)$.
+In the middle we need $R^2L_0>W+2DT$, and indeed
+\[
+ \frac{W+2DT}{R^2e^2}=\frac{2RS+2T}{(A+RB)^2}<1/S.
+\]
+On the right $A=3S,\ B\le2S$ and
+\[
+ \frac{W-3DS+2DT}{R^2e^2}=\frac{(R+1)B+2T}{(A+RB)^2}
+ <7/(9S).
+\]
+Both bounds are smaller than $1/(2T)$. This finishes~\eqref{need}.
+
+\section{Distance from the long paths}\label{sec:layer}
+In the last two rows of~\eqref{table}, one side always sends
+all its available ends across. Figure~\ref{fig:terminal}
+shows the switch between the two sides.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,136)
+\put(0,0){\graphink{
+0.90 G
+0.6 w
+38 56 m 398 56 l S
+38 86 m 398 86 l S
+38 116 m 398 116 l S
+0.7 w
+98 26 m 98 120 l S
+158 26 m 158 120 l S
+218 26 m 218 120 l S
+398 26 m 398 120 l S
+0.46 G
+0.8 w
+38 26 m 398 26 l S
+38 26 m 38 121 l S
+0.28 G
+1.7 w
+38 26 m 158 86 l 398 86 l S
+0.1 G
+1.55 w
+[4 2] 0 d
+38 116 m 158 116 l 161.75 113.27 l 165.5 110.71 l 169.25 108.29 l 173 106 l 176.75 103.84 l 180.5 101.79 l 184.25 99.85 l 188 98 l 191.75 96.24 l 195.5 94.57 l 199.25 92.98 l 203 91.45 l 206.75 90 l 210.5 88.61 l 214.25 87.28 l 218 86 l 221.75 84.78 l 225.5 83.6 l 229.25 82.47 l 233 81.38 l 236.75 80.34 l 240.5 79.33 l 244.25 78.36 l 248 77.43 l 251.75 76.53 l 255.5 75.66 l 259.25 74.81 l 263 74 l 266.75 73.21 l 270.5 72.45 l 274.25 71.71 l 278 71 l 281.75 70.31 l 285.5 69.64 l 289.25 68.99 l 293 68.35 l 296.75 67.74 l 300.5 67.14 l 304.25 66.56 l 308 66 l 311.75 65.45 l 315.5 64.92 l 319.25 64.4 l 323 63.89 l 326.75 63.4 l 330.5 62.92 l 334.25 62.46 l 338 62 l 341.75 61.56 l 345.5 61.12 l 349.25 60.7 l 353 60.29 l 356.75 59.88 l 360.5 59.49 l 364.25 59.1 l 368 58.73 l 371.75 58.36 l 375.5 58 l 379.25 57.65 l 383 57.3 l 386.75 56.97 l 390.5 56.64 l 394.25 56.32 l 398 56 l S
+0.28 g
+1 G
+0.6 w
+[] 0 d
+101.1 56 m 101.1 57.71 99.71 59.1 98 59.1 c 96.29 59.1 94.9 57.71 94.9 56 c 94.9 54.29 96.29 52.9 98 52.9 c 99.71 52.9 101.1 54.29 101.1 56 c B
+0.1 g
+101.1 116 m 101.1 117.71 99.71 119.1 98 119.1 c 96.29 119.1 94.9 117.71 94.9 116 c 94.9 114.29 96.29 112.9 98 112.9 c 99.71 112.9 101.1 114.29 101.1 116 c B
+0.28 g
+161.1 86 m 161.1 87.71 159.71 89.1 158 89.1 c 156.29 89.1 154.9 87.71 154.9 86 c 154.9 84.29 156.29 82.9 158 82.9 c 159.71 82.9 161.1 84.29 161.1 86 c B
+0.1 g
+161.1 116 m 161.1 117.71 159.71 119.1 158 119.1 c 156.29 119.1 154.9 117.71 154.9 116 c 154.9 114.29 156.29 112.9 158 112.9 c 159.71 112.9 161.1 114.29 161.1 116 c B
+0.28 g
+222 86 m 222 88.21 220.21 90 218 90 c 215.79 90 214 88.21 214 86 c 214 83.79 215.79 82 218 82 c 220.21 82 222 83.79 222 86 c B
+0.1 g
+220 86 m 220 87.1 219.1 88 218 88 c 216.9 88 216 87.1 216 86 c 216 84.9 216.9 84 218 84 c 219.1 84 220 84.9 220 86 c B
+0.28 g
+401.1 86 m 401.1 87.71 399.71 89.1 398 89.1 c 396.29 89.1 394.9 87.71 394.9 86 c 394.9 84.29 396.29 82.9 398 82.9 c 399.71 82.9 401.1 84.29 401.1 86 c B
+0.1 g
+401.1 56 m 401.1 57.71 399.71 59.1 398 59.1 c 396.29 59.1 394.9 57.71 394.9 56 c 394.9 54.29 396.29 52.9 398 52.9 c 399.71 52.9 401.1 54.29 401.1 56 c B
+1 g
+0.28 G
+1 w
+40.7 26 m 40.7 27.49 39.49 28.7 38 28.7 c 36.51 28.7 35.3 27.49 35.3 26 c 35.3 24.51 36.51 23.3 38 23.3 c 39.49 23.3 40.7 24.51 40.7 26 c B
+0.1 G
+40.7 116 m 40.7 117.49 39.49 118.7 38 118.7 c 36.51 118.7 35.3 117.49 35.3 116 c 35.3 114.51 36.51 113.3 38 113.3 c 39.49 113.3 40.7 114.51 40.7 116 c B
+}}
+\graphlabel{27}{56}{}{$1$}
+\graphlabel{27}{86}{}{$2$}
+\graphlabel{27}{116}{}{$3$}
+\graphlabel{38}{15}{}{$0$}
+\graphlabel{98}{15}{}{$1/6$}
+\graphlabel{158}{15}{}{$1/3$}
+\graphlabel{218}{15}{}{$1/2$}
+\graphlabel{398}{15}{}{$1$}
+\graphlabel{97}{126}{}{$p=3$}
+\graphlabel{59}{56}{}{$b=6/\ell$}
+\graphlabel{330}{97}{}{$b=2$}
+\graphlabel{303}{54}{}{$p=\ell$}
+\graphlabel{285}{14}{}{last level fraction $1/\ell$}
+\end{picture}
+\caption[The last interface between levels]{As the last level fills, its incoming count $p$ first stays
+at three. Once $1/\ell=1/3$, the preceding level is sending
+all its free ends forward, so its outgoing count $b$ then
+stays at two. Filled dots mark simultaneous integer counts.}\label{fig:terminal}
+\end{figure}
+
+\par\noindent\phantomsection\label{nt:layerparams}
+We now prove Theorem~\ref{th:levels}, using the parameters of
+\eqref{table}. In this section and the next all quantities belong
+to this table. Put
+\[
+ E=e/S,\qquad W=(H-3u)/S,\qquad
+ x_0=1,\qquad d_i=x_i-x_{i-1}\quad(1\le i\le h),
+\]
+where the $x_i$ are the coordinates of the positive Perron vector
+of $M(t)$ at the crossing. Equation~\eqref{neighbor} gives
+\begin{equation}\label{layerrec}
+ \begin{aligned}
+ E-W&=2d_1,&\quad Wx_i&=d_i-2d_{i+1} &&(1\le i\le h-2),\\
+ Wx_h&=p d_h,& Wx_{h-1}&=d_{h-1}-b d_h .
+ \end{aligned}
+\end{equation}
+We have $0<W<E$ by~\eqref{range}. Reading the equations from
+the last level back gives $d_i>0$ for all $i$. In the weighted
+Rayleigh quotient of $M(t)$, restricting to vectors constant on
+levels $1,\ldots,h$ gives the two-class table. Indeed level zero
+has proportion $\theta$ and sends out $2\theta$ short ends per
+unit total mass. All long ends are paired within level zero.
+The restriction loses strictly since the Perron vector is strictly
+increasing. As in Section~\ref{sec:paths}, this proves strict
+improvement of the crossing.
+
+\paragraph{Paying for a crossing.}
+\phantomsection\label{nt:levelcost}Measure charges in units of $S$. We want to pay $d_i^2$ whenever
+a short edge crosses from $i-1$ to $i$. Give each short end at level
+$i$ a charge $A_i$. The penultimate charge $A_{h-1}$ depends on which
+side runs out of ends first. At levels that must have a preceding neighbor,
+we can return a fixed amount $B_i$ per vertex. To make these
+choices exact on~\eqref{table}, \phantomsection\label{nt:indicator}set $\beta=1$ when $b=2$ and
+$\beta=0$ otherwise. Define $P$ and the last charges by
+\[
+ A_h=(1-\beta)d_h^2,\qquad A_{h-1}=\beta d_h^2,\qquad
+ P=Wx_h^2-3A_h,\qquad B_h=0 .
+\]
+For $i=h-1,\ldots,1$ in descending order put
+\[
+ B_i=P-Wx_i^2+3A_i,\qquad
+ A_{i-1}=d_i^2+P-Wx_i^2+2A_i .
+\]
+If $\beta=0$ then $p=3$ and $P=Wx_hx_{h-1}$. In either case
+$P>Wx_{h-1}^2$. Thus $B_i>0$ and $A_{i-1}>2A_i$ for
+$1\le i<h$. The accounting identity is
+\begin{equation}\label{pay}
+ A_{i-1}+A_i-B_i=d_i^2\qquad(1\le i\le h).
+\end{equation}
+Figure~\ref{fig:twoback} illustrates the distinction between a
+return per vertex and one per crossing. We use the difference
+in Section~\ref{sec:stability}.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,111)
+\put(0,0){\graphink{
+0.12 G 1.7 w 100 24 m 100 58 l S
+0.5 G 1.05 w 59 95 m 100 58 l S
+0.5 G 1.05 w 141 95 m 100 58 l S
+0.12 G 1.7 w 279 24 m 320 58 l S
+0.12 G 1.7 w 361 24 m 320 58 l S
+0.5 G 1.05 w 320 95 m 320 58 l S
+}}
+\put(100,24){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(59,95){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(141,95){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(100,58){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(279,24){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(361,24){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(320,95){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(320,58){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{114}{58}{l}{$i$}
+\graphlabel{100}{7}{}{One crossing from below}
+\graphlabel{334}{58}{l}{$i$}
+\graphlabel{320}{7}{}{Two crossings from below}
+\end{picture}
+\caption[One return per vertex]{The central vertex has one preceding neighbor on the left and
+two on the right. Both configurations allow one return of $B_i$.
+On the right the second crossing leaves an extra $B_i$ in the bound.
+Short ends leading to the next level are shown in gray.}\label{fig:twoback}
+\end{figure}
+
+\par\noindent\phantomsection\label{nt:levelprice}
+Put $\delta=P-W+2A_0$ and $c=e+S\delta$. We claim
+\begin{equation}\label{balance}
+ SP=\theta c.
+\end{equation}
+Multiply~\eqref{layerrec}, in the form of the equations for
+$Wx_i$, by $\mu_i x_i$ and sum. By balance,
+$W\sum_i\mu_i x_i^2-E\theta$ equals the sum of $d_i^2$ weighted
+by the mass of edges crossing from $i-1$ to $i$. By~\eqref{pay}
+this is exactly the sum of the charges less the returns. Indeed
+each positive return is made once per vertex, and internal short
+edges occur only where $A_i=0$. Subtracting the net charges gives
+\[
+ 0=\theta(W-E-2A_0)+(1-\theta)P ,
+\]
+which proves~\eqref{balance}. In particular $c>e$.
+
+\paragraph{Applying the charges to an arbitrary graph.}
+\phantomsection\label{nt:dist}After rounding, put every vertex with a long end at level zero.
+Give all others their distance in the kernel to this set, truncated
+at $h$. If the set is empty, use level $h$ everywhere. Give a vertex
+at level $i$ value $x_i$. Edges stay within levels or join consecutive
+levels, and every vertex at level $1,\ldots,h-1$ has at least one
+edge to the preceding level. Thus~\eqref{pay} bounds the total
+cost of crossings by the sum of the charges less one return per
+positive-level vertex. A second edge to the preceding level
+contributes surplus $B_i$ in these units. Long edges cost nothing
+in squared differences.
+
+\phantomsection\label{nt:costlevel}The vertex expression~\eqref{cost} becomes
+\begin{equation}\label{layerJ}
+ J=\begin{cases}
+ (mH-du)x_i^2+cda-Sd A_i+S B_i,& i\ge1,\\
+ mH-du-ke+c(da+k)-S(d-k)A_0,& i=0 .
+ \end{cases}
+\end{equation}
+For $m=1$ the first row gives $3ac+SP=cq$. At level zero $k\ge1$.
+The same value occurs at $k=1$, with positive slope $c-e+SA_0$
+in $k$. For $m>1$, subtract $mcq$ and divide by $m-1$, taking
+the least possible $k$ at zero. The expressions to check are
+\begin{equation}\label{degrees}
+ 2(ux_i^2-ac+S A_i)-S B_i>0\quad(i\ge1),\qquad
+ 2(u-ac)-(c-e)+S A_0>0 .
+\end{equation}
+Section~\ref{sec:levelest} proves these inequalities and
+\eqref{round}, so $Q\ge0$.
+
+\paragraph{Equality.}
+All lengths must be unchanged, no edge pruned, and all degrees in
+the kernel three. Each level-zero vertex has one long end. Since
+the sum of the path lengths is $n+s$, this puts $N\theta$ vertices
+at level zero. Each level $1,\ldots,h-1$ has exactly one backward
+edge per vertex, by positivity of $B_i$. No internal short edge
+can occur where $A_i>0$. Thus the counts double through level $h-1$,
+leaving $N\mu_h>0$ vertices at level $h$. The trial vector is an
+eigenvector. At the last two levels~\eqref{layerrec} forces
+precisely $b,p$ neighbors across, since $d_h>0$. Conversely
+the prescribed rows suffice by~\eqref{interp}. Since $\ell\ge1$,
+both $b$ and $p$ are integral exactly for $\ell=1,2,3,6$.
+
+\paragraph{Construction at every order.}
+\phantomsection\label{nt:build}Let $r_0=2^h$ and write $s$ as $k_0$ times the reduced denominator
+of $\theta$. The last three columns give level sizes.
+\[
+\begin{array}{c|c|ccc}
+ \ell&\theta&0&h-1&h\\ \hline
+ 1&1/(2r_0-1)&2k_0&r_0k_0&2r_0k_0\\
+ 2&1/(3r_0/2-1)&2k_0&r_0k_0&r_0k_0\\
+ 3&3/(4r_0-3)&6k_0&3r_0k_0&2r_0k_0\\
+ 6&3/(7r_0/2-3)&6k_0&3r_0k_0&r_0k_0
+\end{array}
+\]
+For $\ell=1$ put a cycle on level $h$. Partition this cycle into
+pairs, joining each pair to a different vertex at $h-1$.
+For $\ell=2$ take an alternating cycle through both last levels and
+match the vertices at $h$ in pairs. For $\ell=3,6$ take a cycle
+on level $h$ and match opposite vertices. Subdivide each of its
+edges, including the matching, once for $\ell=3$ and twice for
+$\ell=6$, placing the new vertices at $h-1$. All cycles and
+matchings exist since $r_0\ge4$ and the sizes are even.
+
+Each vertex at $h-1$ now needs one preceding neighbor. Pair these
+vertices and give each pair a new parent, continuing up to level
+zero. Match the roots in pairs. Make just this last matching long.
+The kernel is simple and connected. The paths have total length
+$s(3a+\theta)=n+s$, and subdivision preserves the excess.
+
+\section{Estimates independent of the depth}\label{sec:levelest}
+The main point is to bound the price $c$ without losing a factor
+at each level. The weighted sums in the next lemma keep track of
+the doubling of the level sizes.
+
+\par\noindent\phantomsection\label{nt:scalars}
+First,
+\begin{equation}\label{small}
+ E=\frac{(z-1)(z^a-1)}{z^{a+1}+1}<\frac13,\qquad
+ d_{i+1}<d_i/2\quad(1\le i<h).
+\end{equation}
+Indeed $H>3u$ gives $z^a<(2z^2-1)/(z^2-2)$. We need
+$(2z-3)z^a<3z-2$. This is immediate for $z\le3/2$. Otherwise
+substitute the upper bound and use
+\[
+ (3z-2)(z^2-2)-(2z-3)(2z^2-1)=(z-1)(3z-z^2-1)>0
+\]
+by~\eqref{range}. The second claim follows from~\eqref{layerrec}
+except possibly when $i=h-1$ and $b<2$. In that case $p=3$ and
+$d_{h-1}\ge Wx_{h-1}=(3-W)d_h>2d_h$.
+
+\par\noindent\phantomsection\label{nt:scaled}
+Put
+\[
+ X=W/E,\quad D_i=d_i/E,\quad U=\sum_{i=1}^h D_i,\quad
+ t_i=\sum_{k=0}^{i-1}2^k x_k,\quad y_i=Xt_i,\quad
+ \lambda=\delta/E^2 .
+\]
+Summing~\eqref{layerrec} with powers of two gives
+$2^iD_i=1-y_i$ for $i<h$ and $2^{h-1}bD_h=1-y_h$.
+Thus $X<1/N_h\le1/3$, $D_i<2^{-i}$ and
+\begin{equation}\label{scalebd}
+ 1/3<D_1\le U<2D_1=1-X,\qquad x_h=1+EU<4/3 .
+\end{equation}
+
+\begin{lemma}\label{lambda}
+$U-4/27<\lambda<1$.
+\end{lemma}
+\begin{proof}
+Unroll the recursion for $A_0$ to get
+\[
+ \delta=N_hP-W\sum_{i=0}^{h-1}2^i x_i^2
+ +\sum_{i=1}^{h-1}2^i d_i^2+2^h\beta d_h^2 .
+\]
+\par\noindent
+When $\beta=1$, each difference
+$x_i^2-x_{i-1}^2=d_i(x_i+x_{i-1})$ enters $x_h^2-x_k^2$
+once for each $0\le k<i$, with weights summing to $N_i$.
+Figure~\ref{fig:weights} shows the count at depth four.
+\phantomsection\label{nt:summands}Therefore $\lambda$ is the sum for $1\le i\le h$ of
+\[
+ L_i=2^iD_i^2+XN_iD_i(x_i+x_{i-1}).
+\]
+When $\beta=0$, replace the last term alone by $XN_hD_h x_{h-1}$,
+using $P=Wx_hx_{h-1}$. Each unmodified term is at least $D_i$,
+since $N_ix_{i-1}\ge t_i$ and $2^iD_i=1-Xt_i$. When the last
+term changes, $D_h=Xx_h/3<4/(9N_h)\le4/27$. This proves the
+lower bound.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,124)
+\put(0,0){\graphink{
+0.22 g 200 86 20 10 re f
+0.95 g 200 67 20 10 re f
+0.95 g 200 48 20 10 re f
+0.95 g 200 29 20 10 re f
+0.22 g 254 86 20 10 re f
+0.22 g 254 67 20 10 re f
+0.95 g 254 48 20 10 re f
+0.95 g 254 29 20 10 re f
+0.22 g 308 86 20 10 re f
+0.22 g 308 67 20 10 re f
+0.22 g 308 48 20 10 re f
+0.95 g 308 29 20 10 re f
+0.22 g 362 86 20 10 re f
+0.22 g 362 67 20 10 re f
+0.22 g 362 48 20 10 re f
+0.22 g 362 29 20 10 re f
+0.45 G 0.7 w 30 24 m 395 24 l S
+}}
+\graphlabel{54}{113}{}{$k$}
+\graphlabel{126}{113}{}{Weight $2^k$}
+\graphlabel{210}{113}{}{$i=1$}
+\graphlabel{210}{10}{}{$1$}
+\graphlabel{54}{91}{}{$0$}
+\graphlabel{126}{91}{}{$1$}
+\graphlabel{54}{72}{}{$1$}
+\graphlabel{126}{72}{}{$2$}
+\graphlabel{54}{53}{}{$2$}
+\graphlabel{126}{53}{}{$4$}
+\graphlabel{54}{34}{}{$3$}
+\graphlabel{126}{34}{}{$8$}
+\graphlabel{264}{113}{}{$i=2$}
+\graphlabel{264}{10}{}{$3$}
+\graphlabel{318}{113}{}{$i=3$}
+\graphlabel{318}{10}{}{$7$}
+\graphlabel{372}{113}{}{$i=4$}
+\graphlabel{372}{10}{}{$15$}
+\graphlabel{124}{10}{}{Column total}
+\end{picture}
+\caption[How often each difference is used]{For $h=4$ and $\beta=1$, a dark box uses
+$x_i^2-x_{i-1}^2$ once with the row weight $2^k$.
+Adding the weights down each column gives $1,3,7,15$.
+This is where $N_i$ enters the formula for $L_i$.}\label{fig:weights}
+\end{figure}
+\par\noindent\phantomsection\label{nt:qestimate}
+For an unmodified term use
+\[
+ Q_i=N_i(x_i+x_{i-1})-2t_i
+ =N_id_i+2\sum_{k=1}^{i-1}N_k d_k<E(2i-1).
+\]
+Hence
+\[
+ L_i=2^{-i}\{1-y_i^2+X(1-y_i)Q_i\}
+ \le2^{-i}\{1-X^2N_i^2+XE(2i-1)\}.
+\]
+If $\beta=1$, sum, retaining only the last negative square. Since
+$\sum_{i\ge1}2^{-i}(2i-1)=3$,
+\[
+ \lambda<1-2^{-h}+X-2^{-h}N_h^2X^2<1 .
+\]
+The last inequality follows by maximizing the quadratic and using
+$N_h>2^{h-1}$. If $\beta=0$, the first $h-1$ terms sum to less than
+$1-2^{1-h}+X$. The last is $X^2N_h x_hx_{h-1}/3<16/(27N_h)$.
+For $h\ge3$ use $(1+16/27)/N_h<2^{1-h}$. At $h=2$ the first
+term is at most $1/2+X/6$, which suffices.
+\end{proof}
+
+\paragraph{Rounding.}
+By Lemma~\ref{lambda}, $c=e(1+\lambda E)$ and
+\[
+ \frac c{\eta_{a+1}}=(1+\lambda E)(1+(S/T)E)>(1+UE)^2=x_h^2 .
+\]
+For the linear coefficient use $S/T>\sqrt2$ and
+$\sqrt2-U-4/27>0$. For the quadratic use
+that $\sqrt2(U-4/27)-U^2$ is concave and positive at both
+ends of $[1/3,1]$. We also have $c<\eta_{a-1}$ for $a\ge2$. In fact the
+coefficient of $E$ in $\eta_{a-1}/e$ in~\eqref{increments}
+exceeds $3\sqrt2/4$ if $a\ge3$. For $a=2$, $H<3u_3$ gives
+$z>5/3$ by substitution, so the coefficient exceeds $10/9$.
+
+\par\noindent\phantomsection\label{nt:distinc}
+For $x,y\in[1,x_h]$, set $r=|x-y|<1/3$. The increment in
+\eqref{increments} divided by $2\eta_i$ is at most $x_h^2$, which
+settles $i>a$. For $i<a$ use $xy\ge1+r$. We have
+$\kappa_1<25/6$ by~\eqref{range}, so for $i\ge2$ the normalized
+increment is at least one. When $i=1$ and $a=2,3$, $H<3u_4$
+implies $z>3/2$ by substitution, hence $\kappa_1<3$, again sufficient.
+For $i=1$ and $a\ge4$ use
+\[
+ 1+r-25r^2/6\ge47/54>
+ \frac{1}{2C-1}\frac C{2C^2-1}
+ =\frac{\eta_3}{\eta_1}\ge\frac{\eta_{a-1}}{\eta_1}.
+\]
+For the strict comparison evaluate the decreasing factors at
+$C=3\sqrt2/4$. Summing establishes~\eqref{round}.
+
+\paragraph{Higher degrees.}
+We have $A_0<\delta/2$, $B_h=0$ and
+$B_i\le A_{i-1}+A_i\le3\delta/4$ for $1\le i<h$.
+When $a\ge2$ we claim
+\[
+ u-ae>(a+1/2)eE .
+\]
+Indeed,
+\[
+ u-ae\ge a(\eta_{a-1}-e)+(a-1)(\eta_{a-2}-\eta_{a-1}) .
+\]
+For $a\ge3$ the first difference exceeds $3\sqrt2\,eE/4>1.06eE$.
+The ratio $\eta_{a-2}/\eta_{a-1}$ is at least $2C-1$,
+since $\cosh(at/2)/\cosh((a-2)t/2)$ increases with $a$.
+Thus the second difference exceeds $0.12e>0.36eE$.
+For $a=2$ the first difference exceeds $10eE/9$ and the second
+equals $(C-1)\eta_1>2e/15>2eE/5$ since $z>5/3$. The claim follows.
+As $c-e=\lambda eE<eE$, both inequalities in~\eqref{degrees} follow.
+
+For $a=1$ we have $u-e=CeE$ and $H<3u+e/3$ since $X<1/3$.
+Using $u=(C-1)/\xi$ and $e=u/C$ gives $6C^2-8C-1>0$, so $C>10/7$.
+Divide~\eqref{degrees} by $eE$. The first expression is at least
+$2(C-\lambda)-3\lambda/4>0$. For the second,
+\[
+ 0<(P-W)/E^2\le XU(2+EU)<(7/3)X(1-X)\le14/27 .
+\]
+The quotient is $2C-5\lambda/2-(P-W)/(2E^2)>0$.
+This completes the proof of Theorem~\ref{th:levels}.
+
+\section{A gap independent of the order}\label{sec:stability}
+We prove Theorem~\ref{th:gap}. A strict Rayleigh inequality on
+each graph alone would allow the gap to disappear as the graphs
+grow. We use also the error in the eigenvector equation at each
+vertex. Use the quantities of the table being considered.
+
+Figure~\ref{fig:obstruction} gives a small example. The last row has
+the right size and the right total number of edges to the preceding
+row. Yet a fraction in the table forces an error at every vertex of
+that last row. We must also account for graphs which change the row
+sizes or use different lengths to avoid this obstruction.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,147)
+\put(0,0){\graphink{
+0 G 1.8 w 123 16 m 297 16 l S
+0 G 1.5 w 210 12 m 210 20 l S
+0.22 G 1.1 w 94 54 m 123 16 l S
+0.08 G 1.65 w 94 54 m 65 96 l S
+0.08 G 1.65 w 94 54 m 123 96 l S
+0.22 G 1.1 w 152 54 m 123 16 l S
+0.08 G 1.65 w 152 54 m 123 96 l S
+0.08 G 1.65 w 152 54 m 181 96 l S
+0.22 G 1.1 w 268 54 m 297 16 l S
+0.08 G 1.65 w 268 54 m 239 96 l S
+0.08 G 1.65 w 268 54 m 297 96 l S
+0.22 G 1.1 w 326 54 m 297 16 l S
+0.08 G 1.65 w 326 54 m 297 96 l S
+0.08 G 1.65 w 326 54 m 355 96 l S
+0.22 G 1.1 w 65 96 m 123 96 l S
+0.22 G 1.1 w 181 96 m 239 96 l S
+0.22 G 1.1 w 297 96 m 355 96 l S
+0.22 G 1.1 w 65 96 m 65 146 181 146 181 96 c S
+0.22 G 1.1 w 239 96 m 239 146 355 146 355 96 c S
+}}
+\put(65,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(123,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(181,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(239,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(297,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(355,96){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(94,54){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(152,54){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(268,54){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(326,54){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(123,16){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(297,16){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{65}{81}{}{$1$}
+\graphlabel{123}{112}{}{$2$}
+\graphlabel{181}{81}{}{$1$}
+\graphlabel{239}{81}{}{$1$}
+\graphlabel{297}{112}{}{$2$}
+\graphlabel{355}{81}{}{$1$}
+\graphlabel{35}{16}{r}{Level 0}
+\graphlabel{35}{54}{r}{Level 1}
+\graphlabel{35}{96}{r}{Level 2}
+\end{picture}
+\caption[An average that no vertex can realize]{For $a=1$, $j=0$, $s=6$ and $\theta=1/6$, the two roots
+are joined by a path of length two. There are eight edges from the
+middle row to the six vertices above it. The numbers at the top count
+these edges at their upper ends. All six counts differ from the required
+$p=4/3$, although their sum is right.}\label{fig:obstruction}
+\end{figure}
+
+\par\noindent\phantomsection\label{nt:defects}
+Write
+\[
+ D_0=h_0+\sum_{\rm paths}|i-\widehat i|+
+ \sum_{d>3}m+\#\{\text{cubic vertices with a wrong long count}\}.
+\]
+The allowed rounded counts $k$ are $j,j+1$. Call a vertex regular
+here if cubic with an allowed count and no incident length changed.
+The off-core neighbors of a regular vertex contribute zero to the
+eigenvector equation there.
+
+\par\noindent\phantomsection\label{nt:surplus}
+Let $P_v$ be the following surplus at a regular vertex $v$.
+In the two-class proof keep the individual charges of its charged
+ends which do not cross. In the level proof, let $u_v$ count
+within-level short ends and $w_v$ ends to the preceding level
+(zero at level zero). Keep
+\[
+ P_v=S\left(A_i u_v+
+ \begin{cases}B_i(w_v-1),&1\le i<h,\\0,&i=0,h.\end{cases}\right)
+\]
+These are nonnegative portions of the excess in the charging
+argument. In particular a within-class short edge in the second
+calculation contributes one charge at each end. In either proof
+there is $\epsilon>0$, independent of $N$, with
+\begin{equation}\label{defcharge}
+ Q\ge\epsilon D_0+\sum_{\rm regular}P_v .
+\end{equation}
+\phantomsection\label{nt:minimum}Take $\epsilon$ to be the minimum of the following positive numbers,
+ omitting empty lists. Write $M_*$ for the largest table value.
+\begin{itemize}
+\item Include $2c$ for a pruned edge. Include $2(c-M_*^2\eta_{a+1})$ for a unit above
+$a+1$. For $1\le i<a$ include $F_{i+1}-F_i-2c$ for all pairs
+of table values.
+\item For two classes include the absolute values of the two slopes
+in $k$ and $U-(2-j)P$ from Section~\ref{sec:two}.
+\item For levels include $c-e+SA_0$ and half of each left side
+of~\eqref{degrees}.
+\end{itemize}
+For the higher degrees these choices use $m-1\ge m/2$.
+
+\par\noindent\phantomsection\label{nt:resid}
+At each regular vertex put
+\[
+ T_v=2L\xi P_v+((\Adj-L\Id)f)_v^2 .
+\]
+This has a finite list of possible values by~\eqref{neighbor}.
+Let $D_1$ count positive ones and let $\epsilon_*$ be the minimum
+of $2L\xi\epsilon$ and the positive entries of this list. Set
+$D_*=D_0+D_1$. By interpolation $0\le f\le M_*$, since the two
+coefficients sum to at most one. \phantomsection\label{nt:norm}Using the Euclidean norm $\|\cdot\|_2$ and the operator norm of $\Adj$
+and expanding the square gives
+\begin{equation}\label{stability}
+ (\rho(G)^2-L^2)n M_*^2\ \ge\
+ 2L\xi Q+\|(\Adj-L\Id)f\|_2^2\ \ge\ \epsilon_*D_* .
+\end{equation}
+\phantomsection\label{nt:exc}Call all vertices exceptional (set $\mathrm{exc}$) except the regular vertices of zero
+cost $T_v$. Their total $m$ is at most $2D_*$, since a path whose
+length changes can spoil at most two extra cubic vertices. Their
+combined degree is at most $6D_*$.
+
+\par\noindent\phantomsection\label{nt:error}
+The sum of rounded path lengths differs from $qN/2$ by at most
+$h_0+\sum|i-\widehat i|$. As $3N-\sum d=2\sum(m-1)$, we get
+\[
+ \left|\sum k-(j+\theta)N\right|\le(2a+2)D_* .
+\]
+Thus the number of nonexceptional vertices of count $j+1$ differs
+from $N\theta$ by at most $K D_*$, where $K=2a+10$, and likewise
+for count $j$ and $N(1-\theta)$. Indeed remove the exceptional
+terms in $\sum(k-(j+\theta)m)$ at cost at most $3\sum_{\mathrm{exc}}m$,
+then allow for the missing total $m$.
+
+\paragraph{Two classes.}
+At zero cost the charged ends cross and the eigenvector equation
+holds. By Lemma~\ref{unique} there is at most one such pair per
+class. If a pair is absent, the corresponding expected count is
+at most $KD_*$. \phantomsection\label{nt:vectors}Otherwise write the pairs as $\mathbf u,\mathbf v$
+on $X,Y$. For each length the crossing totals agree in the entire
+kernel, so
+\[
+ N\|(1-\theta)\mathbf u-\theta\mathbf v\|_\infty
+ \le (6K+6)D_* .
+\]
+Indeed each count is at most three, and we discarded at most
+$6D_*$ ends. If the vector vanishes, balance and exhaustion of
+the charged ends give precisely~\eqref{counts}. In this case the
+nonexceptional vertices obey their rows. Otherwise the left side
+\phantomsection\label{nt:denom}is at least $N/b_0$, where $b_0$ is the reduced denominator of
+$\theta$. The same lower bound applies to the expected count of a
+missing class. If the prescribed counts are integral, both actual
+table rows have zero cost, so uniqueness identifies them.
+
+\paragraph{Levels.}
+Each nonexceptional vertex respects its row. At zero it has exactly
+one long end and no internal short end. At levels $1,\ldots,h-2$
+it has one backward end and no internal end. At level $h-1$ it has
+one backward end, and the eigenvector equation forces $b$ forward
+ends. Likewise the last row requires $p$ backward ends.
+\phantomsection\label{nt:sizes}Let $n_i$ count all kernel vertices at level $i$. To bound the errors we use constants $C_i$. We have
+$|n_0-N\theta|\le(K+2)D_*$. Counting edges between levels gives
+\[
+ |n_i-2n_{i-1}|\le 6D_*\qquad(1\le i<h),
+\]
+since only the exceptional vertices can disagree and the discrepancy
+at each is bounded by its degree. Hence $|n_i-N\mu_i|\le C_iD_*$
+with
+\[
+ C_0=K+2,\quad C_i=2C_{i-1}+6\ (1\le i<h),\qquad
+ C_h=1+\sum_{i<h}C_i .
+\]
+The last bound uses $N-\sum_i n_i=\sum(m-1)\le D_*$.
+If $b$ or $p$ is nonintegral, the corresponding level consists
+entirely of exceptional vertices. Consequently
+$N\mu_i\le(C_i+2)D_*$ there.
+
+In each nonintegral case we have bounded $D_*/N$ below by a
+positive number, and $n=(q-1)N/2$. Substitution into
+\eqref{stability} gives the claimed gap. In the integral cases
+the same estimates give the stated stability.
+
+\section{The scale of the gap}\label{sec:scale}
+
+Two losses in~\eqref{stability} matter when the paths are long.
+The interpolated vector is small in the middle of a path, so its
+squared norm costs a constant per path. Also we can correct the trial
+values at the branch vertices \emph{before} interpolating again.
+The second step gains a factor of order $1/S$ on the squared error.
+
+\par\noindent\phantomsection\label{nt:exactset}
+For two classes let $\Theta$ consist of the sharp fractions
+in Theorem~\ref{th:two} for this $j$, together with $0,1$.
+Write
+$\operatorname{dist}(\theta,\Theta)$ for the distance to the
+nearest member. We use $\ll$ and $O$ for bounds up to an absolute
+factor (with $\gg$ in the reverse direction) and $\asymp$ for such bounds in both directions.
+\par\noindent\phantomsection\label{nt:ratio}
+For levels it is useful to measure the last class against the
+number of vertices that would fill it in a complete binary tree.
+Put
+\[
+ \zeta=\frac{\mu_h}{2^h\theta}=\frac1\ell,\qquad
+ \Xi=\{0,1/6,1/3,1/2,1\}.
+\]
+Thus $0<\zeta\le1$, and $\zeta=0$ describes the boundary where
+we would drop the last level.
+
+\begin{theorem}\label{th:scale}
+Take the minimum over the graphs of Section~\ref{sec:bounds}.
+For the two-class bound we have
+\[
+ \min_G\rho(G)-L\asymp 2^{-a/2}\operatorname{dist}(\theta,\Theta).
+\]
+For the level bound we have
+\[
+ \min_G\rho(G)-L\asymp
+  2^{-a/2}\theta^2\operatorname{dist}(\zeta,\Xi).
+\]
+The constants are absolute. In particular, the nearest exact
+ratio need not be compatible with $s$.
+\end{theorem}
+
+For example, if $\zeta=2/5$ and $h$ grows, the error of the level
+bound is of order $2^{-a/2}\theta^2$, while the error of the
+two-class bound is of order $2^{-a/2}\theta$. We compute the
+leading term of the latter below.
+
+\paragraph{The length scale.}
+By~\eqref{range}, $0<3-H\le3(1-u)\ll 2^{-a/2}$. Since $H=3$
+at $z=\sqrt2$, this gives $z-\sqrt2\ll 2^{-a/2}$ and
+\[
+ S\asymp z^{-a}\asymp 2^{-a/2}.
+\]
+Indeed $a\log(z/\sqrt2)$ is bounded. In particular $aS$ tends to
+zero as $a$ grows.
+
+\par\noindent\phantomsection\label{nt:branchform}
+Let $\mathbf x$ be the vector of kernel values used in the proof.
+Regard~\eqref{ray} as the quadratic form
+$Q=\langle\mathbf x,\mathcal B\mathbf x\rangle$ of a symmetric
+matrix on kernel vertices. At a regular vertex $v$ the action on
+any vector is
+\[
+ (\mathcal B\mathbf x)_v=(H-3u-ke)x_v-
+       \sum_{vw}\sigma_i(x_v-x_w),
+\]
+where the sum runs over the three ends, with other endpoint $w$
+and length $i$. Loops contribute zero to the sum. The absolute row
+sum is at most $7S$ by~\eqref{range} and~\eqref{small}, since
+$|H-3u-ke|\le3e$ and $e\le S/3$.
+
+\par\noindent
+Add $(\mathcal B\mathbf x)_v/(8S)$ at the regular vertices only.
+The linear gain in the form is the sum of
+$(\mathcal B\mathbf x)_v^2/(4S)$. The principal matrix on these
+vertices has norm at most $7S$, so the quadratic loss is at most
+seven sixteenths of that gain. The changed values have absolute
+value at most four. In~\eqref{interp} the coefficients are at most
+$z^{-k}$ and $z^{-(i-k)}$. Thus the new squared norm is at most
+$16N+64(3N/2)=112N$, by summing two geometric series on each of
+at most $3N/2$ paths. The Rayleigh inequality gives
+\begin{equation}\label{lifted}
+ \frac{112N(\rho(G)-L)}{\xi}\ \ge\
+ Q+\frac{1}{8S}\sum_{\rm regular}(\mathcal B\mathbf x)_v^2 .
+\end{equation}
+
+\paragraph{Uniformity of the costs.}
+\phantomsection\label{nt:strongcount}Let $D'_0$ be $D_0$ with the
+term for degrees above three multiplied by $a+1$. We check that
+\begin{equation}\label{uniform}
+ SD'_0\ll Q-\sum_{\rm regular}P_v .
+\end{equation}
+It suffices to bound the prices in the list after~\eqref{defcharge}
+from below in units of $S$, with the extra factor $a+1$ for a high
+degree. Here and below, for a sequential compactness argument pass
+to a subsequence on which $a$ is constant or tends to infinity,
+$\theta$ has a limit, and the case of the charging rule is fixed.
+
+For now suppose there are two classes or $h$ is bounded.
+First we record the limiting tables. All counts have one-sided
+limits. For two classes use~\eqref{eig} divided by $S$. The
+quantities $A/S,B/S$ are bounded with sum bounded away from zero.
+The equation for $R$ has a unique limiting solution with $R>1$,
+since $e/S$ stays positive, $R\le2$, and the right-hand side for
+$e$ increases strictly in $R$. At $\theta=0$ we have $A=0$ and at
+$\theta=1$ we have $B=0$ in this limiting interpretation.
+For levels use~\eqref{layerrec}. The $x_i$ stay in $[1,4/3]$
+and $0<W<E$. At the upper endpoint $b=0,p=3$ in the limit.
+In all cases $W$ stays positive, since $W=0$ would force all
+$d_i=0$ backwards, contradicting $E>0$. All $d_i$ stay positive
+by the backward equations, including $d_1$, so $W<E$ in the limit.
+Here $E=e/S$ has a positive limit by~\eqref{small}.
+
+For bounded $a$ the strict estimates already proved apply also
+at these one-sided limits. We detail the boundary checks. At an
+interior tie either adjacent rule works since the supplies coincide.
+At an endpoint take only a rule approached from inside. In particular
+$(j,\theta)=(0,0)$ and $(2,1)$ use the middle rule $(\alpha,\beta)=(0,1)$.
+In
+Section~\ref{sec:twoest} the estimates on the left and right use
+only the weak capacity inequalities, and in Section~\ref{sec:levelest}
+the case $\beta=0$ uses $p=3$ and allows $0\le b\le2$.
+For two classes at an endpoint one has
+$3u\le H\le3u_{a+1}<3$. The only loss of $C<3/2$ occurs for
+$a=1,j=0,\theta=0$. There $A=0$, $B=2S$, $e=T$, $S=3T$ and
+$R=7/6$. In the longer-path estimate $1/(RB)<1/(2T)$ still
+suffices. At the other extreme $j=2,\theta=1$ the last polynomial
+in the longer-path estimate is zero, but $e<T$ is strict.
+The shorter-path arguments use only $H\ge3u$ and
+$H\le3u_{a+1}$ in the endpoint comparisons, which have slack.
+The two slopes are still strict by~\eqref{slopetable}.
+For levels the bounds on $H$ stay strict because the first two
+levels have positive proportions.
+
+Now let $a$ tend to infinity. We have
+\[
+ z\to\sqrt2,\quad S/T\to\sqrt2,\quad
+ e/S\to 1-1/\sqrt2,\quad e/T\to\sqrt2-1.
+\]
+The slopes divided by $S$ have strictly positive absolute limits
+by~\eqref{slopetable} or by $c-e=S\delta$, $\delta=P-W+2A_0>0$
+for levels. In the latter case $P>Wx_{h-1}^2$ remains strict.
+Also $c\asymp S$ and the high-degree prices stay bounded away from
+zero, since $ac\to0$ and $u\to1$. For long paths the two-class
+estimate gives
+\[
+ c-R^2\eta_{a+1}\ge R^2e^2\left(\frac1{T+e}-\frac1{2T}\right)
+ \asymp S .
+\]
+For levels the coefficient comparisons after Lemma~\ref{lambda}
+remain strict even at $S/T=\sqrt2$. For short paths
+$\eta_{a-1}/e\to\sqrt2$, whereas $c/e$ in the limit is at most
+$1+2(\sqrt2-1)/3$ for two classes and $1+(1-1/\sqrt2)$ for
+levels. For $j=2$ in the middle use $R\le2/(3-\sqrt2)$ in the
+bound $R/(2T)$ for $(c-e)/e^2$.
+If $i<a$ tends to infinity then $\kappa_i\to0$ and the normalized
+increment in~\eqref{increments} has lower limit at least one. For
+bounded $i$ it stays positive. The two endpoint values are in
+$[1,4/3]$ in the limit, and $1-(25/6)/9>0$.
+This proves~\eqref{uniform} for two classes and for bounded $h$.
+
+For levels there is also a direct uniform check. The identity in~\eqref{small} gives $E=(z-1)(1-z^{-a})/(z+z^{-a})$,
+which is bounded away from zero since $z>\sqrt2$.
+Lemma~\ref{lambda} gives $\lambda>1/3-4/27$, so both $c-e$
+and $c-e+SA_0$ are bounded below by a positive multiple of $S$.
+In the longer-path estimate of Section~\ref{sec:levelest} the
+difference in the linear coefficients is at least
+$\sqrt2-1-4/27$, uniformly in $h$. For the shorter paths the
+coefficient of $E$ in $\eta_{a-1}/e$ exceeds one by at least
+$3\sqrt2/4-1$, while $\lambda<1$. For $i<a$ the lower bounds
+on the increment used there are at least $\eta_{a-1}$ after
+division by two. For higher degrees $aS\to0$ gives the result
+uniformly for large $a$, since all the charges in units of $S$
+are bounded. For bounded $a$ the numerical inequalities in the
+last paragraph of Section~\ref{sec:levelest} have fixed slack.
+Indeed for $a\ge3$ the margin in $u-ae$ in units of $eE$ is at
+least $1.06a+0.36(a-1)-(a+1/2)$, positive already at three.
+For $a=2$ use $20/9+2/5-5/2>0$, and for $a=1$ substitute
+$C\ge10/7$, $\lambda\le1$ there. Hence~\eqref{uniform} holds
+in full generality.
+
+\paragraph{Counting at the limit.}
+Consider first two classes. Suppose the lower bound fails. Take a
+sequence for which the ratio of the gap to the asserted scale
+tends to zero, with $\theta\notin\Theta$. Take limits as above,
+also fixing $j$. \phantomsection\label{nt:limtheta}Write $\theta_0$ for the limit of $\theta$.
+\phantomsection\label{nt:limcost}A regular vertex has one of
+finitely many patterns of incident lengths (short or long) and
+endpoint classes. Give the pattern the limiting cost
+\[
+ \omega_v=\lim\left(\frac{P_v}{S}+
+              \frac{(\mathcal B\mathbf x)_v^2}{8S^2}\right).
+\]
+All limits exist after a further subsequence. In particular the
+class residuals divided by $S$ are bounded by the row estimate.
+Let $D'$ be $D'_0$ plus the number of regular vertices with
+$\omega_v>0$. Since the positive limits have a positive minimum
+when present, \eqref{lifted} and~\eqref{uniform} imply
+\[
+ \frac{D'}{N\operatorname{dist}(\theta,\Theta)}\longrightarrow 0.
+\]
+Here we only need the positive minimum on this subsequence.
+Count only irregular vertices and vertices of positive limiting
+cost as exceptional. Their total degree is at most $6D'$.
+The count estimates of Section~\ref{sec:stability} now hold with
+absolute constants in place of $K$ because
+$a\sum_{d>3}(m-1)\le D'$. In particular the errors in the
+two class sizes are $\ll D'$.
+
+The zero patterns must exhaust the charged ends
+and solve the crossing equations divided by $S$ at the limit.
+Lemma~\ref{unique} still applies. At a tie the proof of the lemma applies
+on either side, and for $a$ tending to infinity the ratio $S/T$
+tends to $\sqrt2$. For fixed $a$ the strict comparison in that
+lemma needs only $H\ge 2u_2+u_3$ when $j\ge1$ and $a\ge2$.
+If a class lacks such a pattern then $\min(\theta,1-\theta)\ll D'/N$,
+a contradiction. \phantomsection\label{nt:limpairs}Otherwise take the two integer pairs
+$\mathbf u,\mathbf v$ of the limiting zero patterns. Counting
+crossings gives
+\[
+ \|(1-\theta)\mathbf u-\theta\mathbf v\|_\infty\ll D'/N.
+\]
+The vector vanishes at $\theta_0$, so either this is an endpoint
+or the limiting rows are precisely~\eqref{counts} and integral.
+Thus $\theta_0\in\Theta$. Since at least one charged supply per
+vertex is positive, $\mathbf u+\mathbf v$ has a positive entry.
+Consequently $|\theta-\theta_0|\ll D'/N$, again impossible.
+
+\paragraph{Counting with many levels.}
+Here a missed crossing near the leaves costs less than one near
+the root. We keep track of the level of each error.
+Summing~\eqref{layerrec} with weights $\mu_i$ gives
+\[
+ W\sum_{i=0}^h\mu_ix_i=E\theta .
+\]
+Thus $W\asymp\theta\asymp2^{-h}$. Also $d_i\asymp2^{-i}$ for
+$1\le i\le h$. For the upper bound use~\eqref{small}. For the lower
+bound use $d_h=Wx_h/p$, $d_{h-1}\ge W$ and work backwards.
+Consequently $A_i\gg4^{-i}$ for $0\le i\le h-2$ by the term
+$d_{i+1}^2$ in the recursion. Also $B_i\gg4^{-i}$ for $1\le i<h$.
+For the last of these use $A_{h-1}=d_h^2$ if $\beta=1$ and
+$B_{h-1}=Wx_{h-1}d_h$ otherwise.
+
+\par\noindent\phantomsection\label{nt:limcounts}
+Round $b,p$ to the nearest integers $b',p'$, taking the smaller
+at a tie. For $0\le i\le h$ let $e_i$ count regular vertices
+of level $i$ disagreeing with their row after this last change.
+Below level $h-1$ every disagreement costs $\gg S4^{-i}$ in
+$P_v$. At $h-1$ this still holds if the number of backward ends
+is wrong. With that number correct, a forward count different
+from $b'$ gives $|(\mathcal B\mathbf x)_v|\ge Sd_h/2$ by
+\eqref{layerrec}. The same applies to $p'$ at level $h$. Hence
+\begin{equation}\label{weighted}
+ \mathcal D=D'_0+\sum_{i=0}^h4^{-i}e_i
+ \ll N(\rho(G)-L)/S
+\end{equation}
+by~\eqref{lifted} and~\eqref{uniform}.
+
+Count all vertices at each level as before. The root count error
+is $\ll D'_0$ by the rounded length sum, since a vertex is at
+level zero exactly when $k>0$. Between consecutive levels,
+\[
+ |n_i-2n_{i-1}|\ll D'_0+e_{i-1}+e_i\qquad(1\le i<h).
+\]
+Iterating gives $|n_i-N\mu_i|\ll4^i\mathcal D$, since
+$2^{i-k}\le4^{i-k}$ for $k\le i$. Summing gives the same estimate
+for $i=h$. Thus
+\[
+ N|b'\mu_{h-1}-p'\mu_h|\ll4^h\mathcal D
+\]
+by counting edges at the last step. Divide by $\mu_{h-1}>1/4$.
+For $\zeta\le1/3$ we have $p'=3$ and $b'\in\{0,1,2\}$, and
+for $\zeta\ge1/3$ we have $b'=2$ and $p'\in\{1,2,3\}$.
+Therefore $b'/(2p')$ belongs to $\Xi$, so
+\[
+ N\operatorname{dist}(\zeta,\Xi)\le N|\zeta-b'/(2p')|
+ \ll4^h\mathcal D .
+\]
+This proves the asserted lower bound for levels.
+
+\paragraph{A preliminary upper estimate.}
+For any compatible $s$ we have $s\ge2$. Take a cycle of length
+$2s$ with opposite vertices matched. Use length $a+1$ on any
+$s(j+\theta)$ edges and length $a$ on the rest.
+All row sums in~\eqref{neighbor} are at most those for the
+all-short graph. At the crossing of the latter, interpolate with
+all kernel values one. This gives a positive vector with every
+adjacency ratio at most the all-short spectral radius. The
+all-short crossing satisfies $H=3u$, so its value differs from
+$3/\sqrt2$ by $\ll 2^{-a/2}$ by the length estimate above.
+
+\paragraph{An upper estimate from trees.}
+\phantomsection\label{nt:weightedpins}
+For levels we first prove the upper estimate without the distance
+factor. Fix $t$ at the level crossing. Put $M=1/\theta$.
+For any cubic kernel with exactly
+$N\theta/2$ long edges forming a matching, let $\nu$ be the minimum over
+nonzero real vectors of the quotient
+\begin{equation}\label{pin}
+ \frac{E\sum_{\rm roots}x_v^2+
+ \sum_{\rm short}(x_v-x_w)^2+
+ (T/S)\sum_{\rm long}(x_v-x_w)^2}{\sum_v x_v^2}.
+\end{equation}
+Here the roots are the ends of the long matching. By~\eqref{ray}
+the largest eigenvalue of the corresponding matrix of neighbor
+contributions is $L+\xi S(W-\nu)$. For a simple connected kernel
+it is at least $L$ by the lower bound already proved. The spectral
+radius after subdivision is at most $L+\xi S(W-\nu)$, since
+the neighbor matrix is nonincreasing as $t$ moves to the right.
+We will build such a kernel with
+\begin{equation}\label{sand}
+ M/E+M-2h-O(1)\le 1/W\le 1/\nu\le M/E+M-2h+O(1).
+\end{equation}
+Since $W\asymp\theta$, this gives $\min_G\rho(G)-L\ll S\theta^2$.
+We recover the distance factors for both estimates in
+Section~\ref{sec:near}.
+
+The corresponding quotient for the level table has minimum $W$
+by~\eqref{layerrec} and positivity of its solution.
+In units of one root the masses are $2^i$ below $h$ and $M-N_h$
+at $h$. The numerator is $Ex_0^2$ plus a sum of squared successive
+differences with coefficients $2^i$ for $1\le i<h$ and $p(M-N_h)$
+for $i=h$. To lower bound its reciprocal, replace the squared
+norm in the denominator by the squared weighted sum of the entries
+divided by $M$. This makes the reciprocal smaller. In the weighted
+sum the coefficients of $x_0$ and the successive differences are
+$M$ and $M-N_i$ respectively. Maximizing by Cauchy--Schwarz in these
+independent coordinates gives
+\[
+ \frac1W\ge\frac ME+
+ \frac1M\sum_{i=1}^{h-1}\frac{(M-N_i)^2}{2^i}
+ +\frac{M-N_h}{pM}=\frac ME+M-2h+O(1).
+\]
+For the last equality expand $(M+1-2^i)^2$ and use $2^h\asymp M$.
+
+\par\noindent\phantomsection\label{nt:bal}
+Make $N\theta$ rooted binary trees with $N$ vertices in total.
+Divide $(N+N\theta)/2$ leaves as equally as possible among the
+trees. Each tree with $l$ leaves has $m'=2l-1=M+O(1)$ vertices,
+and each split divides its leaves as equally as possible between
+the two children. We have $l\ge2$ because $M>3$. Match the roots
+in pairs and join all leaves in a cycle. The kernel is connected,
+simple and cubic, since the root count is even and at least two.
+Only the matching edges are long. Dropping the matching and cycle
+terms in~\eqref{pin} gives a lower bound by the least of the
+individual tree minima.
+Figure~\ref{fig:balanced} shows the first case in which the
+trees have different orders.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,151)
+\put(0,0){\graphink{
+0 G
+1.2 w
+100 107 m 49 33 l S
+100 107 m 150 33 l S
+273 107 m 219 33 l S
+273 107 m 323 70 l S
+323 70 m 286 33 l S
+323 70 m 365 33 l S
+0.28 G
+1.75 w
+49 33 m 150 33 l S
+150 33 m 219 33 l S
+219 33 m 286 33 l S
+286 33 m 365 33 l S
+49 33 m 49 11 l 365 11 l 365 33 l S
+0.1 G
+2 w
+100 107 m 273 107 l S
+1.8 w
+184 102 m 190 112 l S
+0.1 g
+1 G
+1.45 w
+103.7 107 m 103.7 109.04 102.04 110.7 100 110.7 c 97.96 110.7 96.3 109.04 96.3 107 c 96.3 104.96 97.96 103.3 100 103.3 c 102.04 103.3 103.7 104.96 103.7 107 c B
+276.7 107 m 276.7 109.04 275.04 110.7 273 110.7 c 270.96 110.7 269.3 109.04 269.3 107 c 269.3 104.96 270.96 103.3 273 103.3 c 275.04 103.3 276.7 104.96 276.7 107 c B
+1 g
+0.28 G
+52.7 33 m 52.7 35.04 51.04 36.7 49 36.7 c 46.96 36.7 45.3 35.04 45.3 33 c 45.3 30.96 46.96 29.3 49 29.3 c 51.04 29.3 52.7 30.96 52.7 33 c B
+153.7 33 m 153.7 35.04 152.04 36.7 150 36.7 c 147.96 36.7 146.3 35.04 146.3 33 c 146.3 30.96 147.96 29.3 150 29.3 c 152.04 29.3 153.7 30.96 153.7 33 c B
+222.7 33 m 222.7 35.04 221.04 36.7 219 36.7 c 216.96 36.7 215.3 35.04 215.3 33 c 215.3 30.96 216.96 29.3 219 29.3 c 221.04 29.3 222.7 30.96 222.7 33 c B
+0 g
+1 G
+326.7 70 m 326.7 72.04 325.04 73.7 323 73.7 c 320.96 73.7 319.3 72.04 319.3 70 c 319.3 67.96 320.96 66.3 323 66.3 c 325.04 66.3 326.7 67.96 326.7 70 c B
+1 g
+0.28 G
+289.7 33 m 289.7 35.04 288.04 36.7 286 36.7 c 283.96 36.7 282.3 35.04 282.3 33 c 282.3 30.96 283.96 29.3 286 29.3 c 288.04 29.3 289.7 30.96 289.7 33 c B
+368.7 33 m 368.7 35.04 367.04 36.7 365 36.7 c 362.96 36.7 361.3 35.04 361.3 33 c 361.3 30.96 362.96 29.3 365 29.3 c 367.04 29.3 368.7 30.96 368.7 33 c B
+}}
+\graphlabel{100}{131}{}{$2$ leaves}
+\graphlabel{273}{131}{}{$3$ leaves}
+\graphlabel{187}{92}{}{$a+1$}
+\graphlabel{16}{33}{l}{cycle}
+\graphlabel{357}{81}{}{$1+2$}
+\end{picture}
+\caption[Balancing the leaves rather than the orders]{With $s=4$ and $\theta=1/4$ there are eight kernel
+vertices. Two and three leaves give trees of orders three
+and five. The edge with a transverse stroke is long. Closing the five leaves
+into a cycle makes every degree three.}\label{fig:balanced}
+\end{figure}
+
+\par\noindent\phantomsection\label{nt:treeform}
+On one tree let $\mathbf1$ denote the vector of ones. For each
+edge $e'$ let $\mathbf1_{e'}$ indicate the vertices below it,
+of number $m_{e'}$. Write ${}^{\mathsf T}$ for transpose.
+The reciprocal of the tree minimum is the
+largest eigenvalue of
+\[
+ \mathcal K=E^{-1}\mathbf1\mathbf1^{\mathsf T}+\mathcal R,\qquad
+ \mathcal R=\sum_{e'}\mathbf1_{e'}\mathbf1_{e'}^{\mathsf T}.
+\]
+Indeed a vector is recovered from its root value and its changes
+across edges by multiplying by the matrix with columns
+$\mathbf1,\mathbf1_{e'}$. The energy is the squared norm of these coordinates after multiplying
+the root coordinate by $\sqrt E$. Thus the reciprocal is the squared
+operator norm of the recovery matrix with first column divided by
+$\sqrt E$, as claimed.
+
+\par\noindent\phantomsection\label{nt:depths}
+Let $\iota=\lfloor\log_2 l\rfloor=h+O(1)$. At depth $i$ from one to
+$\iota$ there are $2^i$ subtrees of sizes
+$(m'+1)2^{-i}-1$ up to errors of at most two with sum zero.
+Indeed their leaf counts are the two roundings of $l2^{-i}$.
+The only possible deeper vertices are leaves at depth $\iota+1$.
+Thus the mean row sum of $\mathcal R$ is
+\[
+ \frac1{m'}\sum_{e'}m_{e'}^2
+ =\frac1{m'}\sum_{i=1}^{\iota}2^i\big((m'+1)2^{-i}-1\big)^2
+   +O(1)=m'-2\iota+O(1).
+\]
+The row sum at a vertex of depth $i$ is the sum of the sizes
+along its path from the root, hence $m'(1-2^{-i})+O(i+1)$.
+It is at most $m'+O(\iota)$, and the mean squared deviation from
+the mean is $O(m')$, since $\sum_{i\ge0}2^i4^{-i}=2$.
+
+\par\noindent\phantomsection\label{nt:mean}
+Write $\bar k$ for the mean row sum of $\mathcal K$.
+On the orthogonal complement of the constants the quadratic form
+of $\mathcal K$ is that of $\mathcal R$, of norm at most $m'+O(\iota)$.
+Its coupling to the unit constant vector has squared norm $O(m')$
+by the variance estimate. For a unit vector whose perpendicular
+part has norm $y$, the quadratic form is therefore at most
+\[
+ \bar k+O(\sqrt{m'})y-m'y^2\le \bar k+O(1)
+\]
+when $m'$ is large, since $\bar k\ge 3m'+m'-O(\iota)$.
+Bounded $m'$ needs only a constant adjustment. Thus the reciprocal
+on each tree is at most $m'/E+m'-2\iota+O(1)$. This proves~\eqref{sand}.
+
+\paragraph{What the extra levels gain.}
+\phantomsection\label{nt:homog}
+Write $t_*$ for the all-short crossing $H=3u$. Stars on other
+quantities indicate evaluation there. Set
+\[
+ F_*=\frac{2\xi_*S_*}{3u'_* - H'_*},\qquad
+ c_*=\frac{E_*}{1+E_*},
+\]
+where primes mean differentiation in $t$. The factor $F_*$ is
+positive and of order $2^{-a/2}$, since $-H'_*=1/\xi_*^2$ and
+$u'_*=(a/2)(1-u_*^2)$. Let $L_{\rm two}$ and $L_{\rm lev}$ denote
+
+the bounds for two classes and levels for $j=0$.
+
+\begin{corollary}\label{th:dilute}
+As $\theta$ tends to zero, uniformly in $s$ and $a$ we have
+\begin{align*}
+ 2C_*-\min_G\rho(G)
+   &= F_*\big(c_*\theta+2hc_*^2\theta^2+O(\theta^2)\big),\\
+ L_{\rm lev}-L_{\rm two}
+   &= F_*\left(\frac{E_*^2}{(2+E_*)(1+E_*)}\,\theta
+                 +O(h\theta^2)\right).
+\end{align*}
+\end{corollary}
+\begin{proof}
+For levels, inversion of~\eqref{sand} gives
+\[
+ W=\frac{E}{1+E}\theta+2h\left(\frac{E}{1+E}\right)^2\theta^2
+     +O(\theta^2)
+\]
+since $h^2\theta$ is bounded. For two classes use $(H-3u)/S$
+in place of $W$. For small $\theta$ we have $A=2rS,\ B=2S$.
+Then~\eqref{eig} gives $R=1+E/2+O(\theta)$ and
+\[
+ (H-3u)/S=\frac{E}{1+E/2}\theta+O(\theta^2).
+\]
+For either crossing $t_*-t\ll S_*\theta$ by the mean value
+theorem. Between $t$ and $t_*$, the derivatives of $\log S$ and
+$E$ are $O(a)$ by their formulas. The second derivative of
+$H-3u$ is bounded since $a^2z^{-a}$ is bounded. As $aS_*$
+is bounded we may replace $E$ by $E_*$ at cost $O(\theta)$,
+and $S$ by $S_*(1+O(\theta))$. Taylor expansion gives
+\[
+ 2C_*-2C=F_*\big((H-3u)/S+O(\theta^2)\big).
+\]
+Use the upper estimate following~\eqref{sand} for the minimum and
+subtract the two expansions for the difference.
+\end{proof}
+
+\section{Approaching the exact ratios}\label{sec:near}
+We finish the proof of Theorem~\ref{th:scale}. The estimates in
+Section~\ref{sec:scale} suffice outside small neighborhoods of the
+listed points. At a point itself use a realization. The difficulty
+near a point is that even a single bad row can carry much of an
+eigenvector. Merely counting the rows we change would give no
+useful upper bound. We arrange the changes so that a large value
+at one of them costs energy on a separate set of edges.
+
+\par\noindent\phantomsection\label{nt:distances}
+Write $\Delta=\operatorname{dist}(\theta,\Theta)$ and $\chi=1$
+for two classes. For levels write
+$\Delta=2\operatorname{dist}(\zeta,\Xi)$ and $\chi=\theta$.
+We may take $0<\Delta$ smaller than any fixed absolute constant.
+All choices below will be uniform in $a,s$ and the depth $h$.
+
+\paragraph{A sufficient condition.}
+\par\noindent\phantomsection\label{nt:pinned}
+Work at the crossing of the table in question. On a simple connected
+cubic kernel of the required size and lengths put
+\[
+ \tau=T/S,\qquad W_{\rm k}=(H-3u)/S,\qquad
+ w_{vw}=\begin{cases}1&\text{on a short edge},\\
+                       \tau&\text{on a long edge}.\end{cases}
+\]
+Let $\mathcal P$ act by
+\[
+ (\mathcal P f)_v=k_v E f_v+\sum_{w\sim v}w_{vw}(f_v-f_w),
+\]
+where $k_v$ is the number of long ends at $v$ and $E=e/S$.
+For levels this is the operator in~\eqref{pin} and $W_{\rm k}=W$.
+For two classes $W_{\rm k}$ includes the contribution $jE$.
+By~\eqref{neighbor} the matrix on the kernel, less $L\Id$, is
+$\xi S(W_{\rm k}\Id-\mathcal P)$. As after~\eqref{pin}, it suffices
+to make the smallest eigenvalue of $\mathcal P$ at least
+$W_{\rm k}-O(\chi^2\Delta)$.
+We have $1/3<\tau<1$ by $S/T=C+\xi\coth(at)\le 2C$ and~\eqref{range}.
+
+\par\noindent\phantomsection\label{nt:change}
+Assign each vertex the value $x_v$ of its class in the table,
+using $(R,1)$ for two classes and $x_0=1$ for levels. In both
+cases $1\le x_v<2$. Put $\gamma_v=x_v((\mathcal P-W_{\rm k}\Id)x)_v$.
+For any vector $f$ write $f_v=x_v(c_0+y_v)$, where $\sum_v y_v=0$.
+Expanding each edge once gives
+\begin{equation}\label{change}
+ \langle f,(\mathcal P-W_{\rm k}\Id) f\rangle
+  =\sum_{vw} w_{vw}x_vx_w(y_v-y_w)^2
+   +\sum_v\gamma_v(c_0+y_v)^2.
+\end{equation}
+The constructions will give $\sum_v\gamma_v=0$ and
+$\sum_v\gamma_v^2\ll N\chi^2\Delta$.
+
+\par\noindent\phantomsection\label{nt:transport}
+Let $\mathcal E(y)$ be the sum of $(y_v-y_w)^2$ over all edges
+for two classes, and over short edges alone for levels.
+The first term in~\eqref{change} dominates $\omega\mathcal E(y)$,
+where $\omega=\tau$ and $1$, respectively. We require
+\begin{equation}\label{poincare}
+ \sum_v y_v^2\le C_0\mathcal E(y) \qquad(\textstyle\sum_v y_v=0)
+\end{equation}
+for an absolute $C_0$.
+\par\noindent\phantomsection\label{nt:sources}
+Outside a set $\mathcal U$ of vertices,
+$\gamma_v\ge -O(\Delta)$. From each vertex of $\mathcal U$ route a
+unit of mass to $2^J$ destinations, divided equally among them.
+Use only edges in the energy. Different sources must use disjoint
+edge sets, and all destinations must be distinct. Take $J$ large
+after fixing $C_0$, then $\Delta$ sufficiently small. We shall obtain
+the following bounds, the last column being per source.
+\[
+\begin{array}{c|cc}
+ &-\gamma_v/\omega\ (v\in\mathcal U)&
+     \text{sum of squared amounts on edges}\\ \hline
+ \text{two classes}&\le 9/10&\le1\\
+ \text{levels}&\le1/9&\le8
+\end{array}
+\]
+Indeed, on a route from $v$ to $w$ through $v_1,\ldots,v_k$,
+\[
+ y_v-y_w=(y_v-y_{v_1})+\cdots+(y_{v_k}-y_w).
+\]
+Average over the destinations. Each oriented edge difference
+now occurs with coefficient equal to the amount routed along it.
+Apply Cauchy--Schwarz on these edges, then use disjointness
+between sources. \phantomsection\label{nt:routebound}If the last column is bounded by $B_0$, this gives
+
+\[
+ \sum_{v\in\mathcal U}y_v^2
+ \le (21/20)B_0\mathcal E(y)+21\cdot2^{-J}\sum_v y_v^2,
+\]
+by the inequality $(u+v)^2\le (21/20)u^2+21v^2$ for real $u,v$.
+The two products of the last two columns times $21/20$ are below
+$19/20$. Hence~\eqref{poincare} and our order of choices give
+\[
+ \omega\mathcal E(y)+\sum_v\gamma_v y_v^2\ge
+       (\omega/40)\mathcal E(y).
+\]
+The constant term in~\eqref{change} vanishes and the linear term
+has magnitude at most $2|c_0|\|\gamma\|_2\sqrt{C_0\mathcal E(y)}$.
+Completing the square gives a lower bound
+$-O(c_0^2\|\gamma\|_2^2)$ for~\eqref{change}. Since
+$\|f\|_2^2\ge Nc_0^2$, this proves the sufficient condition.
+
+\paragraph{Keeping the variance bounded.}
+\par\noindent\phantomsection\label{nt:perm}
+Both constructions use connected blocks of bounded size.
+Here $\mathrm e$ denotes the base of natural logarithms. On a set
+of $D_{\rm b}$ blocks choose six permutations $\pi_i$, $1\le i\le 6$, so that any $k$
+blocks, $k\le D_{\rm b}/2$, have at least $k/10$ distinct images outside
+the set, counting all six permutations together. To see existence,
+take them independently and uniformly. For fixed $k\ge1$, the
+probability of failure somewhere is bounded by
+\[
+ {D_{\rm b}\choose k}{D_{\rm b}\choose \lfloor k/10\rfloor}
+ \left(\frac{1.1k}{D_{\rm b}}\right)^{6k}
+ \le\left[\mathrm e(10\mathrm e)^{1/10}1.1^6(k/D_{\rm b})^{4.9}\right]^k
+ <(1/3)^k .
+\]
+Indeed, choose the set and a list covering its outside images.
+Each permutation samples without replacement. For the second
+binomial coefficient use that $(\mathrm e D_{\rm b}/x)^x$ increases
+up to $D_{\rm b}$, with limit one at zero. Sum over $k$.
+
+Use one undirected edge per image, allowing repetitions and loops on the
+set of blocks. \phantomsection\label{nt:median}Then the sum of squared differences along the edges
+controls the sum of squared deviations from the mean, up to an
+absolute factor. In fact subtract a median and take the positive
+part $f$. Apply the cut estimate to the sets where $f^2$ exceeds a
+given height and integrate. An edge crosses from the lower endpoint
+height inclusive to the higher one exclusive (Figure~\ref{fig:cut}).
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,128)
+\put(0,0){\graphink{
+0.73 G 0.5 w 49 24 m 322 24 l S
+0.73 G 0.5 w 49 45 m 322 45 l S
+0.73 G 0.5 w 49 108 m 322 108 l S
+0.7 G 1 w 92 24 m 92 108 l S
+0.7 G 1 w 191 24 m 191 45 l S
+0.7 G 1 w 290 24 m 290 24 l S
+0 G 1.55 w 92 108 m 191 45 l S
+0 G 1.55 w 191 45 m 290 24 l S
+[3 3] 0 d
+0.4 G 0.92 w 49 76 m 314 76 l S
+0.4 G 0.92 w 49 34.5 m 314 34.5 l S
+[] 0 d
+0.23 G 2 w 331 25.6 m 331 43.4 l S
+0.23 G 2 w 331 46.6 m 331 106.4 l S
+}}
+\put(92,108){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(191,45){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(290,24){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{40}{24}{r}{$0$}
+\graphlabel{40}{45}{r}{$1$}
+\graphlabel{40}{108}{r}{$4$}
+\graphlabel{345}{34.5}{l}{$1$}
+\graphlabel{345}{76.5}{l}{$3$}
+\graphlabel{38}{121}{}{$f^2$}
+\graphlabel{92}{8}{}{Block 1}
+\graphlabel{191}{8}{}{Block 2}
+\graphlabel{290}{8}{}{Block 3}
+\end{picture}
+\caption[Counting how long an edge crosses a cut]{Suppose three blocks have $f^2$ equal to $4,1,0$.
+A horizontal cut between one and four separates the first pair.
+A cut between zero and one separates the second pair.
+The lengths of these two intervals, three and one, are the
+two contributions to the sum of absolute differences.}\label{fig:cut}
+\end{figure}
+\par\noindent By Cauchy--Schwarz and the degree bound twelve,
+\[
+ \tfrac1{10}\sum f_i^2\le\sum_{ij}|f_i^2-f_j^2|
+ \le \Big(\sum_{ij}(f_i-f_j)^2\Big)^{1/2}
+          \Big(24\sum f_i^2\Big)^{1/2}.
+\]
+Repeat for the negative part. The mean minimizes the sum of
+squared deviations.
+
+Choose one representative per block. Each image edge will lift
+to a path between representatives, using edges inside the two
+blocks and a separate link of one or two edges. Both the path lengths
+and the number of paths using any edge are bounded by absolute
+constants. The same
+holds for paths from vertices inside a block to its representative.
+Thus deviations on all blocks from the mean of representative
+values are controlled by the energy. This remains true for vertices
+joined to the blocks by bounded paths with bounded use of any edge.
+
+We shall also extend such a bound from leaves up binary trees of
+arbitrary depth. Subtract the same constant throughout. Replacing
+each parent's value by the mean of its two children's values has
+total squared error at most half the tree energy. The vector of
+these means has norm at most $1/\sqrt2$ times the norm of the full
+vector, since no vertex has two parents. By the triangle inequality
+the full norm is at most the leaf norm plus the square root of
+half the energy plus $1/\sqrt2$ times the full norm. This proves
+the extension with an absolute factor. We can finally change the
+constant to the mean on the entire kernel.
+
+\subsection{Reconnecting the two classes}\label{sec:twoports}
+\par\noindent\phantomsection\label{nt:normal}
+Take $\theta_0$ nearest to $\theta$ in $\Theta$. A port is an edge
+end specifying the length and the class at the far end. Its type
+includes also the class at the near end. We will use
+the integral rows at $\theta_0$ as the normal rows, with just one
+class at an endpoint. Our actual class sizes are $N(1-\theta)$
+and $N\theta$, both even. Each vertex must have its prescribed
+number of long ends. For each length require the largest possible
+number of edges across, as in~\eqref{counts}.
+
+At an interior $\theta_0$, the initial number of crossing ports on
+each side, for each length, differs from the desired total by
+$O(N\Delta)$. This follows by taking the minimum of the two
+supplies. Adjust by one at a time, using distinct vertices.
+A count that must decrease is positive, and one that must increase
+is below capacity. Both classes have size comparable to $N$.
+Call the adjusted vertices special.
+
+An adjusted port may have a type absent from the normal rows.
+It must be a port staying in its own class. A zero number of
+crossings of one length at an interior point would mean that
+one class has no ends of that length at any ratio. Pair these new
+ports at once. Their number in each class for each length is even,
+by evenness of the supplies and of the crossing total. Every
+special vertex still has at least two unused ports of normal types.
+
+At $\theta_0=0$ or $1$, every minority port crosses except the
+long port when $\theta_0=0,j=0$ or the short port when
+$\theta_0=1,j=2$. Match the minority vertices in each exception.
+Use different majority vertices for all the crossings. Call
+these majority vertices special. Each has two unused normal ports. The minority rows are now complete.
+
+\par\noindent\phantomsection\label{nt:portrisk}
+Let $h_v,\ell_v,b_v,g_v$ be the actual crossing counts corresponding to
+\eqref{counts}. By~\eqref{eig},
+\[
+ \gamma_v=\begin{cases}
+ R(R-1)\big(h_v-h+\tau(\ell_v-\ell)\big),&v\in X,\\
+ (R-1)\big(b-b_v+\tau(g-g_v)\big),&v\in Y .
+ \end{cases}
+\]
+Each class sum vanishes. The minority rows at the endpoints give
+zero, and normal rows give $O(\Delta)$, by~\eqref{counts}.
+There are $O(N\Delta)$ special vertices with bounded errors, giving
+$\sum_v\gamma_v^2\ll N\Delta$. Take these vertices as $\mathcal U$.
+
+\par\noindent\phantomsection\label{nt:portsize}
+We check $\gamma_v\ge-9\tau/10$ there. Let $d_0=1$ for $j=0,1$
+and $d_0=\tau$ for $j=2$. Every changed crossing has weight at
+most $d_0$ since no short crossing is possible for $j=2$. Put $P_0=A/(Sd_0)$ and $Q_0=B/(Sd_0)$, with $A,B$
+from Section~\ref{sec:two}. At each interior point of $\Theta$,
+$Q_0\ge1$ and $P_0+Q_0\ge8/3$ by the list in Theorem~\ref{th:two}
+and $\tau>1/3$. Thus near it $Q_0\ge19/20$ and $P_0+Q_0\ge13/5$.
+Since $e<T$,
+\[
+ (R-1)(P_0/R+Q_0)=E/d_0<1 .
+\]
+The left side is increasing in $R$ and at $3/2$ is at least
+$(13/5)/3+(19/20)/6>1$. Hence $R<3/2$, giving
+\[
+ R(R-1)d_0\le R^2E/(P_0+Q_0)<(45/52)\tau .
+\]
+Together with the $O(\Delta)$ error of a normal row this suffices.
+
+Near $\theta_0=0$ each adjustment adds a crossing on $X$, so
+it increases $\gamma_v$. Near $\theta_0=1$ the changes are on $Y$
+and $P_0\ge2$ by saturation.
+For $j<2$ we have $R-1\le E/(2-E)<3\tau/5$ by~\eqref{small}.
+For $j=2$, $H>u_1+2u_2$ gives $2C^2-C-2<0$, so $C<4/3$ and
+$E/\tau=C-1+\xi u<4C/3-1<7/9$. Thus
+$R-1\le(E/\tau)/(2-E/\tau)<7/11$. This again suffices.
+
+\paragraph{Assembling the kernel.}
+\par\noindent\phantomsection\label{nt:ring}
+Choose a connected simple cubic graph $H_0$ realizing the normal
+rows, without bridges. At an interior point use the least examples
+in Section~\ref{sec:two}. In the first and fourth examples
+every vertex off the cycle has at least two neighbors on it.
+In the second the cycle spans the graph. In the third, subdivision
+preserves the absence of bridges. Adding a matching cannot create
+a bridge in any of these connected graphs.
+At an endpoint use the complete graph on four vertices, marking
+none, a perfect matching, its complement or all edges long.
+Choose two different edges $e_1,e_2$ outside a spanning tree.
+Fix an order of the ends of each.
+
+Use eight copies per block. Replace the $e_1$ edges by joins from
+the first end in one copy to the second end in the next, cyclically.
+Keep their lengths. For the six permutations use $e_2$ in copies
+one through six, respectively. Join its first end in each block
+to its second end in the image block, within that copy number.
+A fixed point restores the original edge. The spanning trees and
+ring keep the block connected.
+Figure~\ref{fig:ring} shows why we use eight copies.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,161)
+\put(0,0){\graphink{
+0 G
+1.7 w
+59 112 m 159 112 l S
+159 112 m 259 112 l S
+259 112 m 359 112 l S
+359 112 m 359 48 l S
+359 48 m 259 48 l S
+259 48 m 159 48 l S
+159 48 m 59 48 l S
+59 48 m 59 112 l S
+0.83 g
+39 101 40 22 re f
+0.28 G
+0.65 w
+39 101 m 79 101 l 79 123 l 39 123 l 39 101 l S
+1 w
+[2 2] 0 d
+52 123 m 52 141 l S
+0.28 g
+54 141 m 54 142.1 53.1 143 52 143 c 50.9 143 50 142.1 50 141 c 50 139.9 50.9 139 52 139 c 53.1 139 54 139.9 54 141 c f
+66 123 m 66 141 l S
+68 141 m 68 142.1 67.1 143 66 143 c 64.9 143 64 142.1 64 141 c 64 139.9 64.9 139 66 139 c 67.1 139 68 139.9 68 141 c f
+0.83 g
+139 101 40 22 re f
+0.65 w
+[] 0 d
+139 101 m 179 101 l 179 123 l 139 123 l 139 101 l S
+1 w
+[2 2] 0 d
+152 123 m 152 141 l S
+0.28 g
+154 141 m 154 142.1 153.1 143 152 143 c 150.9 143 150 142.1 150 141 c 150 139.9 150.9 139 152 139 c 153.1 139 154 139.9 154 141 c f
+166 123 m 166 141 l S
+168 141 m 168 142.1 167.1 143 166 143 c 164.9 143 164 142.1 164 141 c 164 139.9 164.9 139 166 139 c 167.1 139 168 139.9 168 141 c f
+0.83 g
+239 101 40 22 re f
+0.65 w
+[] 0 d
+239 101 m 279 101 l 279 123 l 239 123 l 239 101 l S
+1 w
+[2 2] 0 d
+252 123 m 252 141 l S
+0.28 g
+254 141 m 254 142.1 253.1 143 252 143 c 250.9 143 250 142.1 250 141 c 250 139.9 250.9 139 252 139 c 253.1 139 254 139.9 254 141 c f
+266 123 m 266 141 l S
+268 141 m 268 142.1 267.1 143 266 143 c 264.9 143 264 142.1 264 141 c 264 139.9 264.9 139 266 139 c 267.1 139 268 139.9 268 141 c f
+0.83 g
+339 101 40 22 re f
+0.65 w
+[] 0 d
+339 101 m 379 101 l 379 123 l 339 123 l 339 101 l S
+1 w
+[2 2] 0 d
+352 123 m 352 141 l S
+0.28 g
+354 141 m 354 142.1 353.1 143 352 143 c 350.9 143 350 142.1 350 141 c 350 139.9 350.9 139 352 139 c 353.1 139 354 139.9 354 141 c f
+366 123 m 366 141 l S
+368 141 m 368 142.1 367.1 143 366 143 c 364.9 143 364 142.1 364 141 c 364 139.9 364.9 139 366 139 c 367.1 139 368 139.9 368 141 c f
+0.83 g
+339 37 40 22 re f
+0.65 w
+[] 0 d
+339 37 m 379 37 l 379 59 l 339 59 l 339 37 l S
+1 w
+[2 2] 0 d
+352 37 m 352 19 l S
+0.28 g
+354 19 m 354 20.1 353.1 21 352 21 c 350.9 21 350 20.1 350 19 c 350 17.9 350.9 17 352 17 c 353.1 17 354 17.9 354 19 c f
+366 37 m 366 19 l S
+368 19 m 368 20.1 367.1 21 366 21 c 364.9 21 364 20.1 364 19 c 364 17.9 364.9 17 366 17 c 367.1 17 368 17.9 368 19 c f
+0.83 g
+239 37 40 22 re f
+0.65 w
+[] 0 d
+239 37 m 279 37 l 279 59 l 239 59 l 239 37 l S
+1 w
+[2 2] 0 d
+252 37 m 252 19 l S
+0.28 g
+254 19 m 254 20.1 253.1 21 252 21 c 250.9 21 250 20.1 250 19 c 250 17.9 250.9 17 252 17 c 253.1 17 254 17.9 254 19 c f
+266 37 m 266 19 l S
+268 19 m 268 20.1 267.1 21 266 21 c 264.9 21 264 20.1 264 19 c 264 17.9 264.9 17 266 17 c 267.1 17 268 17.9 268 19 c f
+0.90 g
+139 37 40 22 re f
+0 G
+0.65 w
+[] 0 d
+139 37 m 179 37 l 179 59 l 139 59 l 139 37 l S
+39 37 40 22 re f
+39 37 m 79 37 l 79 59 l 39 59 l 39 37 l S
+0.1 G
+1.7 w
+104 42 m 112 54 l S
+109 42 m 117 54 l S
+}}
+\graphlabel{59}{112}{}{$1$}
+\graphlabel{59}{151}{}{$\pi_{1}$}
+\graphlabel{159}{112}{}{$2$}
+\graphlabel{159}{151}{}{$\pi_{2}$}
+\graphlabel{259}{112}{}{$3$}
+\graphlabel{259}{151}{}{$\pi_{3}$}
+\graphlabel{359}{112}{}{$4$}
+\graphlabel{359}{151}{}{$\pi_{4}$}
+\graphlabel{359}{48}{}{$5$}
+\graphlabel{359}{9}{}{$\pi_{5}$}
+\graphlabel{259}{48}{}{$6$}
+\graphlabel{259}{9}{}{$\pi_{6}$}
+\graphlabel{159}{48}{}{$7$}
+\graphlabel{59}{48}{}{$8$}
+\graphlabel{109}{29}{}{optional cut}
+\graphlabel{209}{81}{}{a block}
+\graphlabel{102}{99}{}{$e_1$ link}
+\end{picture}
+\caption[A block for the two-class construction]{The ring has eight copies of $H_0$. Each solid link replaces
+one copy of $e_1$. In copies one through six the ends of $e_2$
+are reserved for the six permutations. The last two copies
+supply a place to open an edge without disturbing these joins.}\label{fig:ring}
+\end{figure}
+
+We can still open one edge of any normal type in each block. Use
+copy seven, or the join from seven to eight for $e_1$. Deleting
+that join leaves a chain. For an edge inside copy seven, the rest
+of the ring supplies a path replacing $e_1$, so connectivity follows
+from the absence of bridges in $H_0$. Both exposed ends are outside
+the six copies used for permutations.
+
+First grow a binary tree of depth $J$ from each special vertex.
+For the first step use two of its remaining ports. Each new end
+can be met by a fresh vertex with the normal row of the required
+class, since the type occurs in $H_0$. Continue with the two
+remaining ports there. This uses $O(2^J N\Delta)$ vertices. From
+the remaining normal vertices take as many whole blocks as
+possible. Their number is comparable to $N$, and
+$O(1+2^J N\Delta)$ vertices are left over by the class proportions.
+
+For each port still free outside the blocks, open a compatible edge
+in its own block and attach the port. There are enough blocks for
+fixed $J$ and small $\Delta$, since $N\Delta$ is bounded below by
+a positive absolute constant by the denominators in $\Theta$.
+The port that remains open there has the same type
+as the one just attached. Figure~\ref{fig:port} shows this operation.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,104)
+\put(0,0){\graphink{
+.965 g .6 G .75 w 77 21 102 75 re B
+0.12 G 1.65 w 95 53 m 147 53 l S
+[2 3] 0 d
+0.15 G 1.5 w 26 53 m 53 53 l S
+[] 0 d
+.965 g .6 G .75 w 307 21 102 75 re B
+0.12 G 1.65 w 256 53 m 325 53 l S
+[2 3] 0 d
+0.15 G 1.5 w 377 53 m 400 53 l S
+[] 0 d
+0.3 G 1 w 193 53 m 221 53 l S
+0.3 G 1 w 216 55.75 m 221 53 l S
+0.3 G 1 w 216 50.25 m 221 53 l S
+}}
+\put(26,53){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(95,53){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(147,53){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(256,53){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(325,53){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(377,53){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{128}{84}{}{Block}
+\graphlabel{26}{35}{}{$X$}
+\graphlabel{95}{35}{}{$Y$}
+\graphlabel{147}{35}{}{$X$}
+\graphlabel{101}{8}{}{Before}
+\graphlabel{358}{84}{}{Block}
+\graphlabel{256}{35}{}{$X$}
+\graphlabel{325}{35}{}{$Y$}
+\graphlabel{377}{35}{}{$X$}
+\graphlabel{331}{8}{}{After}
+\end{picture}
+\caption[Moving an open end into a block]{The outside vertex in $X$ needs a short edge to $Y$.
+Open a short $X$--$Y$ edge in the block and use its $Y$ end.
+The open end, drawn with a broken line, is now at the $X$ vertex
+inside the block. Its request has stayed the same.}\label{fig:port}
+\end{figure}
+\par\noindent Pair these last ports. Opposite demands
+balance and same-class demands are even, since all completed edges
+and all whole blocks have this property. These pairs join distinct
+blocks and cannot duplicate permutation edges. All previous joins
+are simple as well, since $e_1,e_2$ are distinct in a simple graph.
+
+The terminals of the trees and every leftover vertex now have
+direct links to blocks. Extend the variance bound up the trees,
+then to any minority vertices at the endpoints, each adjacent
+to a special vertex. This proves connectedness and~\eqref{poincare}
+with $C_0$ independent of $J$. Split the unit from each special
+vertex equally at every step down its tree. The sum of squared
+amounts is $\sum_{i=1}^J2^{-i}<1$, as required.
+
+\subsection{Joining the last two levels}\label{sec:levelports}
+\par\noindent\phantomsection\label{nt:lastrow}
+Write $A_-,A_+$ for the sizes of the last two rows, and use
+$R_0=N\theta$ roots. Then
+\[
+ A_-=2^{h-1}R_0,\quad A_+=N-N_hR_0,\quad
+ r_+=A_+/A_-=2\zeta,\quad b=\min(2,3r_+),\quad p=\min(3,2/r_+).
+\]
+Here $A_-$ is divisible by four and $A_+$ is even. Match the roots
+by long edges. All other edges are short. Grow the binary trees
+down to the penultimate row but choose the sibling pairs in that
+row last. After allowing for the edge to the parent, a vertex
+in the penultimate row has two free ends. A vertex in the last
+row has three.
+
+\par\noindent\phantomsection\label{nt:remainder}
+Let $r_0$ be nearest to $r_+$ among $0,1/3,2/3,1,2$, so
+$|r_+-r_0|=\Delta$. Take $m_-$ least with
+\[
+ m_-\equiv A_- \pmod{24},\qquad m_-\ge\max(24,3A_-\Delta),
+ \qquad m_+=A_+-r_0(A_--m_-).
+\]
+Then $m_-\le48+3A_-\Delta\ll A_-\Delta$ since
+$A_-\Delta\ge1/3$, and $m_+$ is even. The ratio $m_+/m_-$ lies
+on the same side of $r_0$ as $r_+$ and differs from $r_0$ by at
+most $1/3$. It cannot pass the next listed value. Set aside
+$m_-,m_+$ vertices in the respective rows. Call these the remainder.
+Group the others into blocks of $24$ and $24r_0$ vertices.
+
+Within each block call the two rows lower and upper, in order of
+increasing distance from the roots. Use the following edges.
+\begin{itemize}
+\item At zero make a cycle on the lower row.
+\item At $1/3$ give each upper vertex three lower neighbors.
+Join the resulting stars cyclically, using two different leaves
+of each. Pair the eight unused leaves.
+\item At $2/3$ take a cycle on the upper row with opposite vertices
+matched. Subdivide each of its edges once with a lower vertex.
+\item At one take an alternating cycle and match the upper row.
+\item At two attach two upper vertices to each lower vertex and
+join the upper vertices in a cycle in the order of these pairs.
+\end{itemize}
+In each case the crossing counts equal $b,p$ evaluated at $r_0$,
+taking $p=3$ at zero. From every lower vertex two edge-disjoint
+paths of length at most three reach two other distinct lower
+vertices. In the star case use the matching and a path through
+the center. At $2/3$ use simplicity before subdivision. At two
+leave the pair in opposite directions around the cycle.
+
+\paragraph{Completing the remainder.}
+Use only its own two rows and exhaust the smaller supply of ends.
+\begin{itemize}
+\item If $m_+/m_-\le2/3$, take $3m_+$ consecutive places in the
+cyclic list of lower vertices, in triples, one per upper vertex.
+The remaining degrees on the lower row are one and two, or zero
+and one. Their sum is even. If there are degree-one ends, make
+a path between two of them through all degree-two vertices and
+pair the other ends. If all degrees are two, use a cycle.
+\item For $2/3<m_+/m_-\le1$ take an alternating cycle on the
+upper row and $m_+$ lower vertices. Join each of the other lower
+vertices to two upper ones, using $2(m_--m_+)\le m_+$ distinct
+upper vertices. Pair the upper vertices still missing an end.
+\item If $m_+/m_->1$, divide the lower row into $m_+-m_-$
+nonempty lists as evenly as possible. Interleave upper vertices
+to make paths beginning and ending in the upper row. Join the end
+vertices in a cycle and match the interior upper vertices.
+The number of ends is at least four since $m_+-m_-$ is even,
+and $2m_--m_+$ is even. When $r_0=1$ every list has at least two
+lower vertices, since $m_+/m_-\le4/3$.
+\end{itemize}
+
+\par\noindent\phantomsection\label{nt:lastcharge}
+Let $b_v,p_v$ be the actual counts across. Only the last two rows
+contribute to $\gamma$, with entries respectively
+\[
+ x_{h-1}(b-b_v)d_h,\qquad x_h(p_v-p)d_h .
+\]
+The two sums vanish separately since the crossing total is
+$\min(2A_-,3A_+)$. Here $d_1<E/2$, so $d_h<1/(3\cdot2^h)\ll\theta$ by
+\eqref{small}. In the blocks $|\gamma_v|\ll
+\theta\Delta$ since $b,p$ are Lipschitz in $r_+$. In the remainder
+$|\gamma_v|\ll\theta$, so $\sum\gamma_v^2\ll N\theta^2\Delta$.
+
+We now specify $\mathcal U$ in the remainder, assigning each source
+its own lower vertex. For $r_+\le2/3$ only a lower vertex with
+$b_v>b$ can contribute negatively. Use that vertex itself. We have
+$b_v-b\le1$, since the two ratios lie in the same interval between
+consecutive listed values, and the triple allocation rounds
+$3m_+/m_-$ up or down to an integer. For $2/3<r_+\le1$ only upper
+vertices with $p_v=2$ can contribute negatively. Assign them
+distinct neighbors along the alternating cycle, using the same
+orientation. At the boundary $m_+/m_-=2/3$ all $p_v=3$.
+For $r_+>1$ only upper vertices with $p_v=1$ need attention.
+If $r_0=1$ their neighbors on the paths are distinct. If $r_0=2$
+then $p-1=O(\Delta)$ so no sources are needed. In each case
+the relevant count differs in the negative direction by at most
+one. Thus $-\gamma_v\le(4/3)/(3\cdot2^h)\le1/9$ at every source.
+
+\paragraph{Choosing siblings.}
+\par\noindent\phantomsection\label{nt:siblings}
+A sibling link consists of the two edges through a common parent.
+Give each lower vertex in the remainder a sibling in a fresh block. From this entry use the two paths described above, and from
+their ends go by sibling links to two new blocks. Repeat for $J$
+generations, counting the first block as generation zero.
+This uses $m_-(2^{J+1}-1)$ blocks, available for any fixed $J$
+once $\Delta$ is small. At most three lower vertices per visited
+block have been committed.
+
+In each block reserve twelve other lower vertices, an outgoing
+and incoming one per permutation. For every image pair make the
+outgoing vertex and the corresponding incoming vertex siblings.
+A fixed point still uses two distinct vertices. Pair any remaining
+lower vertices arbitrarily and give each sibling pair its own
+parent in the preceding row. This also works when $h=2$.
+The kernel is simple and cubic. The blocks are linked by the
+permutations. Each lower vertex of the remainder has a sibling in
+a block and each upper vertex a lower neighbor. Thus the short
+edges give connectedness and control the variance on the last
+two rows. Extending up the binary trees proves~\eqref{poincare}
+independently of $J$.
+
+Each source reaches its first block in at most three edges. From
+there split its unit equally at each generation. After a split
+at most five edges lead to the next entry, including two through
+the common parent of a sibling pair. Different sources use
+disjoint edges and have distinct destinations by construction.
+The sum of squared amounts per source is at most
+$3+5\sum_{i=1}^J2^{-i}\le8$. This proves the last required
+estimate and completes the proof of Theorem~\ref{th:scale}.
+Figure~\ref{fig:route} shows the calculation for $J=2$.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,156)
+\put(0,0){\graphink{
+0.1 G
+4 w
+20 75 m 91 75 l S
+0 G
+2.5 w
+91 75 m 209 109 l S
+91 75 m 209 41 l S
+0.28 G
+1.3 w
+209 109 m 352 126 l S
+209 109 m 352 92 l S
+209 41 m 352 58 l S
+209 41 m 352 24 l S
+0.1 g
+1 G
+1 w
+24.5 75 m 24.5 77.49 22.49 79.5 20 79.5 c 17.51 79.5 15.5 77.49 15.5 75 c 15.5 72.51 17.51 70.5 20 70.5 c 22.49 70.5 24.5 72.51 24.5 75 c B
+0 g
+95.5 75 m 95.5 77.49 93.49 79.5 91 79.5 c 88.51 79.5 86.5 77.49 86.5 75 c 86.5 72.51 88.51 70.5 91 70.5 c 93.49 70.5 95.5 72.51 95.5 75 c B
+213.5 109 m 213.5 111.49 211.49 113.5 209 113.5 c 206.51 113.5 204.5 111.49 204.5 109 c 204.5 106.51 206.51 104.5 209 104.5 c 211.49 104.5 213.5 106.51 213.5 109 c B
+213.5 41 m 213.5 43.49 211.49 45.5 209 45.5 c 206.51 45.5 204.5 43.49 204.5 41 c 204.5 38.51 206.51 36.5 209 36.5 c 211.49 36.5 213.5 38.51 213.5 41 c B
+0.28 g
+356.5 126 m 356.5 128.49 354.49 130.5 352 130.5 c 349.51 130.5 347.5 128.49 347.5 126 c 347.5 123.51 349.51 121.5 352 121.5 c 354.49 121.5 356.5 123.51 356.5 126 c B
+356.5 92 m 356.5 94.49 354.49 96.5 352 96.5 c 349.51 96.5 347.5 94.49 347.5 92 c 347.5 89.51 349.51 87.5 352 87.5 c 354.49 87.5 356.5 89.51 356.5 92 c B
+356.5 58 m 356.5 60.49 354.49 62.5 352 62.5 c 349.51 62.5 347.5 60.49 347.5 58 c 347.5 55.51 349.51 53.5 352 53.5 c 354.49 53.5 356.5 55.51 356.5 58 c B
+356.5 24 m 356.5 26.49 354.49 28.5 352 28.5 c 349.51 28.5 347.5 26.49 347.5 24 c 347.5 21.51 349.51 19.5 352 19.5 c 354.49 19.5 356.5 21.51 356.5 24 c B
+}}
+\graphlabel{20}{59}{}{$v$}
+\graphlabel{53}{88}{}{$1$}
+\graphlabel{91}{59}{}{entry}
+\graphlabel{153}{106}{}{$1/2$}
+\graphlabel{153}{44}{}{$1/2$}
+\graphlabel{280}{132}{}{$1/4$}
+\graphlabel{280}{16}{}{$1/4$}
+\graphlabel{210}{146}{}{first split}
+\graphlabel{353}{146}{}{second split}
+\graphlabel{369}{126}{l}{$1/4$}
+\graphlabel{369}{92}{l}{$1/4$}
+\graphlabel{369}{58}{l}{$1/4$}
+\graphlabel{369}{24}{l}{$1/4$}
+\end{picture}
+\caption[Disjoint routes from a source]{Two generations after reaching the first block. Each
+line segment stands for a path. The first costs at most
+three edges, each later one at most five. Narrower strokes
+carry smaller amounts. The cost in squared amounts through
+these two splits is at most $3+5/2+5/4$.}\label{fig:route}
+\end{figure}
+
+\section{Checks on the constructions}\label{sec:tests}
+The proofs are independent of computation. Eight scripts check
+the estimates and constructions. A ninth supplies the plot data.
+The first script, \texttt{ratio\_gap\_check.py}, enumerates the entire rectangles in
+Lemma~\ref{unique} at 90-digit precision. For $a=1,2,3,6,12,25$,
+all three values of $j$, all positive proper fractions of denominator
+at most 24 and the two further fractions $10^{-6},1-10^{-6}$, it
+finds the nine integral cases for each $a$ and a positive margin
+in the other 3204 cases. The second, \texttt{ratio\_layers.py},
+solves~\eqref{layerrec} backwards at 108-digit precision. Its 924
+parameter choices include depths up to 64 and values of $\ell$
+on both sides of the change at three.
+
+\par\noindent\phantomsection\label{nt:check}
+The third, \texttt{ratio\_test\_layers.py}, constructs the graphs
+for $2\le h\le7$, all four sharp $\ell$, $1\le a\le3$ and $k_0=1,2$.
+For each choice of $h,\ell,a$, it gives a rational interval of
+width $10^{-30}$ for $L$. To check its endpoints use the recurrence
+for $\sinh(it)/\xi$, starting with $0,1$ and advancing by multiplying
+the last value by $2C$ and subtracting the previous value. Solving
+\eqref{layerrec} from level zero leaves just the last row to check.
+The rational trial vectors are positive and the two last residuals
+have opposite signs, which gives the bracket by the Perron theorem.
+
+Independently, start with one class of vertices of the actual graph.
+Split each class by its counts of neighbors in the current classes
+until no split occurs. The resulting quotient lifts a positive
+eigenvector to the graph. Multiplying its characteristic matrix on
+the left by the diagonal matrix of class sizes makes it symmetric.
+Integer elimination puts the largest eigenvalue in the same interval
+for each of the 144 graphs.
+
+As a control at $k_0=2$, move one subdivision vertex from a long
+edge to a short edge incident with a different long edge. This
+preserves order and size. For each of the 72 altered graphs an
+integer vector gives a Rayleigh quotient exceeding the upper endpoint
+by more than $10^{-26}$. Iterating $\Adj+2\Id$ supplies trial vectors.
+The comparison itself uses integer arithmetic. Interval agreement
+on the unaltered graphs checks the construction. Their exact equality
+follows from~\eqref{interp}.
+Figure~\ref{fig:control} shows the alteration when $a=1$.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,102)
+\put(0,0){\graphink{
+0 G 1.2 w 18 34 m 82 34 l S
+0 G 1.2 w 124 34 m 188 34 l S
+0 G 1.2 w 124 34 m 124 88 l S
+0 G 1.2 w 246 34 m 310 34 l S
+0 G 1.2 w 352 34 m 416 34 l S
+0 G 1.2 w 352 34 m 352 88 l S
+0.3 G 1 w 194 59 m 226 59 l S
+0.3 G 1 w 221 61.75 m 226 59 l S
+0.3 G 1 w 221 56.25 m 226 59 l S
+}}
+\put(18,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(82,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(124,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(188,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(124,88){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(156,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(50,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(246,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(310,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(352,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(416,34){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(352,88){\graphink{0 g 1 G 0.55 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(384,34){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\put(352,61){\graphink{1 g 0.12 G 1.35 w 4 0 m 4 2.21 2.21 4 0 4 c -2.21 4 -4 2.21 -4 0 c -4 -2.21 -2.21 -4 0 -4 c 2.21 -4 4 -2.21 4 0 c B}}
+\graphlabel{103}{10}{}{Original graph}
+\graphlabel{331}{10}{}{Altered graph}
+\end{picture}
+\caption[Moving one subdivision vertex]{For $a=1$, an open vertex divides a long edge into
+two unit edges. In each panel the two roots on the left form a pair.
+They lose their subdivision vertex in the altered graph.
+The edge that receives it meets a root already on a long path.
+This root now has two long ends. The drawing omits all other
+paths at these vertices.}\label{fig:control}
+\end{figure}
+
+The fourth, \texttt{ratio\_scale.py}, computes the scaled displacement
+$2^{a/2}(z-\sqrt2)$ directly, eliminating from the first level.
+It checks the price inequalities at 74-digit precision in
+1395 finite cases ($1\le a\le10{,}000$) and 155 limiting cases,
+including both sides of the interior ties. At $j=2,\theta=1$
+the short supply vanishes on both sides. One might therefore
+charge short ends to $X$ or to $Y$. The first choice is impossible
+just before the endpoint. The script checks that making this
+choice in the limit would actually spoil the longer-path inequality.
+
+The fifth, \texttt{ratio\_rare\_paths.py}, checks the estimate
+for the reciprocal in~\eqref{sand} by elimination from the leaves.
+The 432 parameter choices have $2\le h\le48$ and give 708 tree
+orders, counting repetitions. For example, for $a=1$ and
+$\zeta=2/5$ the value of
+$2^{a/2}(L_{\rm lev}-L_{\rm two})/\theta$ is about $0.01581$
+at $h=3$, $0.05048$ at $h=16$ and $0.050507627228$ at $h=48$.
+The limit from Corollary~\ref{th:dilute} is exactly $\sqrt2/28$.
+Indeed $2C_*=3$ for $a=1$, so $u_*=1/\sqrt5$,
+$E_*=1/3$ and $F_*=1$. The coefficient before scaling is
+$(1/3)^2/((7/3)(4/3))=1/28$.
+See Figure~\ref{fig:limit} for the approach to this limit.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,158)
+\put(0,0){\graphink{
+0.90 G
+0.8 w
+39 25 m 236.4 25 l S
+39 45.7 m 236.4 45.7 l S
+39 66.4 m 236.4 66.4 l S
+39 87.1 m 236.4 87.1 l S
+39 107.8 m 236.4 107.8 l S
+39 128.5 m 236.4 128.5 l S
+0.46 G
+0.75 w
+39 25 m 39 22 l S
+67.2 25 m 67.2 22 l S
+95.4 25 m 95.4 22 l S
+123.6 25 m 123.6 22 l S
+151.8 25 m 151.8 22 l S
+180 25 m 180 22 l S
+208.2 25 m 208.2 22 l S
+236.4 25 m 236.4 22 l S
+39 25 m 39 137 l S
+39 25 m 236.4 25 l S
+0.1 G
+1.3 w
+[4 2] 0 d
+39 129.55 m 238.4 129.55 l S
+0.28 G
+1.1 w
+[] 0 d
+39 32.55 m 53.1 57.74 l 67.2 81.46 l 81.3 99.02 l 95.4 110.84 l 109.5 118.38 l 123.6 123.03 l 137.7 125.8 l 151.8 127.43 l 165.9 128.37 l 180 128.9 l 194.1 129.19 l 208.2 129.36 l 222.3 129.45 l 236.4 129.49 l S
+0.28 g
+1 G
+0.7 w
+41.65 32.55 m 41.65 34.02 40.46 35.2 39 35.2 c 37.54 35.2 36.35 34.02 36.35 32.55 c 36.35 31.09 37.54 29.9 39 29.9 c 40.46 29.9 41.65 31.09 41.65 32.55 c B
+55.75 57.74 m 55.75 59.2 54.56 60.39 53.1 60.39 c 51.64 60.39 50.45 59.2 50.45 57.74 c 50.45 56.27 51.64 55.09 53.1 55.09 c 54.56 55.09 55.75 56.27 55.75 57.74 c B
+69.85 81.46 m 69.85 82.92 68.66 84.11 67.2 84.11 c 65.74 84.11 64.55 82.92 64.55 81.46 c 64.55 79.99 65.74 78.81 67.2 78.81 c 68.66 78.81 69.85 79.99 69.85 81.46 c B
+83.95 99.02 m 83.95 100.48 82.76 101.67 81.3 101.67 c 79.84 101.67 78.65 100.48 78.65 99.02 c 78.65 97.56 79.84 96.37 81.3 96.37 c 82.76 96.37 83.95 97.56 83.95 99.02 c B
+98.05 110.84 m 98.05 112.3 96.86 113.49 95.4 113.49 c 93.94 113.49 92.75 112.3 92.75 110.84 c 92.75 109.38 93.94 108.19 95.4 108.19 c 96.86 108.19 98.05 109.38 98.05 110.84 c B
+112.15 118.38 m 112.15 119.85 110.96 121.03 109.5 121.03 c 108.04 121.03 106.85 119.85 106.85 118.38 c 106.85 116.92 108.04 115.73 109.5 115.73 c 110.96 115.73 112.15 116.92 112.15 118.38 c B
+126.25 123.03 m 126.25 124.49 125.06 125.68 123.6 125.68 c 122.14 125.68 120.95 124.49 120.95 123.03 c 120.95 121.56 122.14 120.38 123.6 120.38 c 125.06 120.38 126.25 121.56 126.25 123.03 c B
+140.35 125.8 m 140.35 127.27 139.16 128.45 137.7 128.45 c 136.24 128.45 135.05 127.27 135.05 125.8 c 135.05 124.34 136.24 123.15 137.7 123.15 c 139.16 123.15 140.35 124.34 140.35 125.8 c B
+154.45 127.43 m 154.45 128.89 153.26 130.08 151.8 130.08 c 150.34 130.08 149.15 128.89 149.15 127.43 c 149.15 125.97 150.34 124.78 151.8 124.78 c 153.26 124.78 154.45 125.97 154.45 127.43 c B
+168.55 128.37 m 168.55 129.83 167.36 131.02 165.9 131.02 c 164.44 131.02 163.25 129.83 163.25 128.37 c 163.25 126.9 164.44 125.72 165.9 125.72 c 167.36 125.72 168.55 126.9 168.55 128.37 c B
+182.65 128.9 m 182.65 130.36 181.46 131.55 180 131.55 c 178.54 131.55 177.35 130.36 177.35 128.9 c 177.35 127.43 178.54 126.25 180 126.25 c 181.46 126.25 182.65 127.43 182.65 128.9 c B
+196.75 129.19 m 196.75 130.65 195.56 131.84 194.1 131.84 c 192.64 131.84 191.45 130.65 191.45 129.19 c 191.45 127.73 192.64 126.54 194.1 126.54 c 195.56 126.54 196.75 127.73 196.75 129.19 c B
+210.85 129.36 m 210.85 130.82 209.66 132.01 208.2 132.01 c 206.74 132.01 205.55 130.82 205.55 129.36 c 205.55 127.89 206.74 126.71 208.2 126.71 c 209.66 126.71 210.85 127.89 210.85 129.36 c B
+224.95 129.45 m 224.95 130.91 223.76 132.1 222.3 132.1 c 220.84 132.1 219.65 130.91 219.65 129.45 c 219.65 127.98 220.84 126.8 222.3 126.8 c 223.76 126.8 224.95 127.98 224.95 129.45 c B
+239.05 129.49 m 239.05 130.96 237.86 132.14 236.4 132.14 c 234.94 132.14 233.75 130.96 233.75 129.49 c 233.75 128.03 234.94 126.84 236.4 126.84 c 237.86 126.84 239.05 128.03 239.05 129.49 c B
+0.90 G
+0.75 w
+296 25 m 395 25 l S
+296 71 m 395 71 l S
+296 117 m 395 117 l S
+0.46 G
+296 25 m 296 134 l S
+296 25 m 395 25 l S
+296 22 m 296 25 l S
+329 22 m 329 25 l S
+362 22 m 362 25 l S
+395 22 m 395 25 l S
+0 G
+1.05 w
+296 119.22 m 312.5 77.66 l 329 54.13 l 345.5 40.97 l 362 33.69 l 378.5 29.7 l 395 27.53 l S
+0 g
+1 G
+0.7 w
+298.65 119.22 m 298.65 120.69 297.46 121.87 296 121.87 c 294.54 121.87 293.35 120.69 293.35 119.22 c 293.35 117.76 294.54 116.57 296 116.57 c 297.46 116.57 298.65 117.76 298.65 119.22 c B
+315.15 77.66 m 315.15 79.13 313.96 80.31 312.5 80.31 c 311.04 80.31 309.85 79.13 309.85 77.66 c 309.85 76.2 311.04 75.01 312.5 75.01 c 313.96 75.01 315.15 76.2 315.15 77.66 c B
+331.65 54.13 m 331.65 55.59 330.46 56.78 329 56.78 c 327.54 56.78 326.35 55.59 326.35 54.13 c 326.35 52.67 327.54 51.48 329 51.48 c 330.46 51.48 331.65 52.67 331.65 54.13 c B
+348.15 40.97 m 348.15 42.44 346.96 43.62 345.5 43.62 c 344.04 43.62 342.85 42.44 342.85 40.97 c 342.85 39.51 344.04 38.32 345.5 38.32 c 346.96 38.32 348.15 39.51 348.15 40.97 c B
+364.65 33.69 m 364.65 35.16 363.46 36.34 362 36.34 c 360.54 36.34 359.35 35.16 359.35 33.69 c 359.35 32.23 360.54 31.04 362 31.04 c 363.46 31.04 364.65 32.23 364.65 33.69 c B
+381.15 29.7 m 381.15 31.16 379.96 32.35 378.5 32.35 c 377.04 32.35 375.85 31.16 375.85 29.7 c 375.85 28.24 377.04 27.05 378.5 27.05 c 379.96 27.05 381.15 28.24 381.15 29.7 c B
+397.65 27.53 m 397.65 28.99 396.46 30.18 395 30.18 c 393.54 30.18 392.35 28.99 392.35 27.53 c 392.35 26.06 393.54 24.88 395 24.88 c 396.46 24.88 397.65 26.06 397.65 27.53 c B
+}}
+\graphlabel{29}{25}{r}{$0$}
+\graphlabel{29}{45.7}{r}{$0.01$}
+\graphlabel{29}{66.4}{r}{$0.02$}
+\graphlabel{29}{87.1}{r}{$0.03$}
+\graphlabel{29}{107.8}{r}{$0.04$}
+\graphlabel{29}{128.5}{r}{$0.05$}
+\graphlabel{39}{13}{}{$2$}
+\graphlabel{67.2}{13}{}{$4$}
+\graphlabel{95.4}{13}{}{$6$}
+\graphlabel{123.6}{13}{}{$8$}
+\graphlabel{151.8}{13}{}{$10$}
+\graphlabel{180}{13}{}{$12$}
+\graphlabel{208.2}{13}{}{$14$}
+\graphlabel{236.4}{13}{}{$16$}
+\graphlabel{138}{148}{}{scaled gain}
+\graphlabel{253}{13}{}{$h$}
+\graphlabel{288}{25}{r}{$0$}
+\graphlabel{288}{71}{r}{$.0005$}
+\graphlabel{288}{117}{r}{$.001$}
+\graphlabel{296}{13}{}{$10$}
+\graphlabel{329}{13}{}{$12$}
+\graphlabel{362}{13}{}{$14$}
+\graphlabel{395}{13}{}{$16$}
+\graphlabel{412}{13}{}{$h$}
+\graphlabel{342}{148}{}{remaining distance}
+\end{picture}
+\caption[The gain from distinguishing levels]{For $a=1$ and $\zeta=2/5$, the dots give
+$\sqrt2(L_{\rm lev}-L_{\rm two})/\theta$. The dashed line
+is the limiting value $\sqrt2/28$. The right panel enlarges
+the last part of the approach. Its vertical scale is
+the distance below the limit.}\label{fig:limit}
+\end{figure}
+
+The sixth, \texttt{ratio\_balanced.py}, constructs and subdivides the
+trees with their matching and cycle for $4\le s\le40$, $1\le a\le4$
+and every compatible $\theta<1/3$ with $\zeta\notin\Xi$.
+For all 876 graphs, including 800 with unequal tree orders,
+a positive integer vector gives
+\[
+ L_{\rm lev}<\rho(G)<L_{\rm lev}+2^{-\lfloor a/2\rfloor}\theta^2 .
+\]
+As before, use the Rayleigh quotient for the lower comparison
+and a rational enclosure for the crossing. For the upper comparison
+use the largest of the ratios of the sum of the neighbors' entries
+to the entry at the vertex. The constant in this finite check
+is not asserted for arbitrary orders.
+
+Figure~\ref{fig:uppergap} gives a closer look at the case $a=1$
+with one long path. The plotting script, \texttt{ratio\_figures.py},
+includes the exact cases as well. In its tree construction the
+smaller half comes first at each split. Read the leaves from left
+to right in that order around the cycle. For $\zeta=1$ both trees
+are full, and for $\zeta=1/2$ the leaves occur in repeating triples
+at depths $h-1,h,h$. In the latter case each leaf at depth $h$
+has one neighbor on the cycle at depth $h-1$ and a parent there.
+Each leaf at depth $h-1$ has two neighbors at depth $h$.
+These are precisely the counts in~\eqref{table}. At the six
+zeros in the plot, Theorem~\ref{th:levels} therefore gives equality.
+At the other points the largest lower endpoint for the scaled gap
+is $0.009418$ at $s=20$. Its upper endpoint is $0.009429$.
+The same script supplies the numerical values for Figure~\ref{fig:limit}.
+\begin{figure}[htbp]
+\centering
+\setlength{\unitlength}{1bp}%
+\begin{picture}(420,157)
+\put(0,0){\graphink{
+0.90 g
+79.4 26 78.2 106 re f
+314.6 26 88 106 re f
+0.67 G
+0.56 w
+40 26 m 403 26 l S
+[2 2] 0 d
+40 46.4 m 403 46.4 l S
+40 66.8 m 403 66.8 l S
+40 87.2 m 403 87.2 l S
+40 107.6 m 403 107.6 l S
+40 128 m 403 128 l S
+0.46 G
+0.75 w
+[] 0 d
+40 26 m 40 132 l S
+0.7 w
+45 26 m 45 22 l S
+84.2 26 m 84.2 22 l S
+123.4 26 m 123.4 22 l S
+162.6 26 m 162.6 22 l S
+201.8 26 m 201.8 22 l S
+241 26 m 241 22 l S
+280.2 26 m 280.2 22 l S
+319.4 26 m 319.4 22 l S
+358.6 26 m 358.6 22 l S
+397.8 26 m 397.8 22 l S
+0.75 w
+45 26 m 45 92.51 l S
+64.6 26 m 64.6 54.9 l S
+84.2 26 m 84.2 98.91 l S
+94 26 m 94 80.94 l S
+103.8 26 m 103.8 107.77 l S
+123.4 26 m 123.4 79.57 l S
+133.2 26 m 133.2 50.25 l S
+143 26 m 143 66.41 l S
+162.6 26 m 162.6 88.66 l S
+172.4 26 m 172.4 87.33 l S
+182.2 26 m 182.2 114.97 l S
+192 26 m 192 73.73 l S
+201.8 26 m 201.8 122.12 l S
+211.6 26 m 211.6 96.47 l S
+221.4 26 m 221.4 87.68 l S
+241 26 m 241 76.2 l S
+250.8 26 m 250.8 71.61 l S
+260.6 26 m 260.6 85.55 l S
+270.4 26 m 270.4 47.54 l S
+280.2 26 m 280.2 80.48 l S
+290 26 m 290 61.26 l S
+299.8 26 m 299.8 61.42 l S
+319.4 26 m 319.4 72.49 l S
+329.2 26 m 329.2 80.47 l S
+339 26 m 339 105.06 l S
+348.8 26 m 348.8 80.84 l S
+358.6 26 m 358.6 115.69 l S
+368.4 26 m 368.4 104.41 l S
+378.2 26 m 378.2 106.41 l S
+388 26 m 388 69.39 l S
+397.8 26 m 397.8 109.3 l S
+0 g
+1 G
+0.45 w
+47.6 92.51 m 47.6 93.95 46.44 95.11 45 95.11 c 43.56 95.11 42.4 93.95 42.4 92.51 c 42.4 91.07 43.56 89.91 45 89.91 c 46.44 89.91 47.6 91.07 47.6 92.51 c B
+1 g
+0.1 G
+1.35 w
+57.8 26 m 57.8 27.66 56.46 29 54.8 29 c 53.14 29 51.8 27.66 51.8 26 c 51.8 24.34 53.14 23 54.8 23 c 56.46 23 57.8 24.34 57.8 26 c B
+0 g
+1 G
+0.45 w
+67.2 54.9 m 67.2 56.34 66.04 57.5 64.6 57.5 c 63.16 57.5 62 56.34 62 54.9 c 62 53.47 63.16 52.3 64.6 52.3 c 66.04 52.3 67.2 53.47 67.2 54.9 c B
+1 g
+0.1 G
+1.35 w
+77.4 26 m 77.4 27.66 76.06 29 74.4 29 c 72.74 29 71.4 27.66 71.4 26 c 71.4 24.34 72.74 23 74.4 23 c 76.06 23 77.4 24.34 77.4 26 c B
+0 g
+1 G
+0.45 w
+86.8 98.91 m 86.8 100.35 85.64 101.51 84.2 101.51 c 82.76 101.51 81.6 100.35 81.6 98.91 c 81.6 97.47 82.76 96.31 84.2 96.31 c 85.64 96.31 86.8 97.47 86.8 98.91 c B
+96.6 80.94 m 96.6 82.38 95.44 83.54 94 83.54 c 92.56 83.54 91.4 82.38 91.4 80.94 c 91.4 79.51 92.56 78.34 94 78.34 c 95.44 78.34 96.6 79.51 96.6 80.94 c B
+106.4 107.77 m 106.4 109.2 105.24 110.37 103.8 110.37 c 102.36 110.37 101.2 109.2 101.2 107.77 c 101.2 106.33 102.36 105.17 103.8 105.17 c 105.24 105.17 106.4 106.33 106.4 107.77 c B
+1 g
+0.1 G
+1.35 w
+116.6 26 m 116.6 27.66 115.26 29 113.6 29 c 111.94 29 110.6 27.66 110.6 26 c 110.6 24.34 111.94 23 113.6 23 c 115.26 23 116.6 24.34 116.6 26 c B
+0 g
+1 G
+0.45 w
+126 79.57 m 126 81 124.84 82.17 123.4 82.17 c 121.96 82.17 120.8 81 120.8 79.57 c 120.8 78.13 121.96 76.97 123.4 76.97 c 124.84 76.97 126 78.13 126 79.57 c B
+135.8 50.25 m 135.8 51.68 134.64 52.85 133.2 52.85 c 131.76 52.85 130.6 51.68 130.6 50.25 c 130.6 48.81 131.76 47.65 133.2 47.65 c 134.64 47.65 135.8 48.81 135.8 50.25 c B
+145.6 66.41 m 145.6 67.84 144.44 69.01 143 69.01 c 141.56 69.01 140.4 67.84 140.4 66.41 c 140.4 64.97 141.56 63.81 143 63.81 c 144.44 63.81 145.6 64.97 145.6 66.41 c B
+1 g
+0.1 G
+1.35 w
+155.8 26 m 155.8 27.66 154.46 29 152.8 29 c 151.14 29 149.8 27.66 149.8 26 c 149.8 24.34 151.14 23 152.8 23 c 154.46 23 155.8 24.34 155.8 26 c B
+0 g
+1 G
+0.45 w
+165.2 88.66 m 165.2 90.09 164.04 91.26 162.6 91.26 c 161.16 91.26 160 90.09 160 88.66 c 160 87.22 161.16 86.06 162.6 86.06 c 164.04 86.06 165.2 87.22 165.2 88.66 c B
+175 87.33 m 175 88.77 173.84 89.93 172.4 89.93 c 170.96 89.93 169.8 88.77 169.8 87.33 c 169.8 85.9 170.96 84.73 172.4 84.73 c 173.84 84.73 175 85.9 175 87.33 c B
+184.8 114.97 m 184.8 116.41 183.64 117.57 182.2 117.57 c 180.76 117.57 179.6 116.41 179.6 114.97 c 179.6 113.54 180.76 112.37 182.2 112.37 c 183.64 112.37 184.8 113.54 184.8 114.97 c B
+194.6 73.73 m 194.6 75.17 193.44 76.33 192 76.33 c 190.56 76.33 189.4 75.17 189.4 73.73 c 189.4 72.29 190.56 71.13 192 71.13 c 193.44 71.13 194.6 72.29 194.6 73.73 c B
+204.4 122.12 m 204.4 123.56 203.24 124.72 201.8 124.72 c 200.36 124.72 199.2 123.56 199.2 122.12 c 199.2 120.68 200.36 119.52 201.8 119.52 c 203.24 119.52 204.4 120.68 204.4 122.12 c B
+214.2 96.47 m 214.2 97.9 213.04 99.07 211.6 99.07 c 210.16 99.07 209 97.9 209 96.47 c 209 95.03 210.16 93.87 211.6 93.87 c 213.04 93.87 214.2 95.03 214.2 96.47 c B
+224 87.68 m 224 89.12 222.84 90.28 221.4 90.28 c 219.96 90.28 218.8 89.12 218.8 87.68 c 218.8 86.25 219.96 85.08 221.4 85.08 c 222.84 85.08 224 86.25 224 87.68 c B
+1 g
+0.1 G
+1.35 w
+234.2 26 m 234.2 27.66 232.86 29 231.2 29 c 229.54 29 228.2 27.66 228.2 26 c 228.2 24.34 229.54 23 231.2 23 c 232.86 23 234.2 24.34 234.2 26 c B
+0 g
+1 G
+0.45 w
+243.6 76.2 m 243.6 77.64 242.44 78.8 241 78.8 c 239.56 78.8 238.4 77.64 238.4 76.2 c 238.4 74.77 239.56 73.6 241 73.6 c 242.44 73.6 243.6 74.77 243.6 76.2 c B
+253.4 71.61 m 253.4 73.05 252.24 74.21 250.8 74.21 c 249.36 74.21 248.2 73.05 248.2 71.61 c 248.2 70.18 249.36 69.01 250.8 69.01 c 252.24 69.01 253.4 70.18 253.4 71.61 c B
+263.2 85.55 m 263.2 86.99 262.04 88.15 260.6 88.15 c 259.16 88.15 258 86.99 258 85.55 c 258 84.12 259.16 82.95 260.6 82.95 c 262.04 82.95 263.2 84.12 263.2 85.55 c B
+273 47.54 m 273 48.98 271.84 50.14 270.4 50.14 c 268.96 50.14 267.8 48.98 267.8 47.54 c 267.8 46.11 268.96 44.94 270.4 44.94 c 271.84 44.94 273 46.11 273 47.54 c B
+282.8 80.48 m 282.8 81.91 281.64 83.08 280.2 83.08 c 278.76 83.08 277.6 81.91 277.6 80.48 c 277.6 79.04 278.76 77.88 280.2 77.88 c 281.64 77.88 282.8 79.04 282.8 80.48 c B
+292.6 61.26 m 292.6 62.69 291.44 63.86 290 63.86 c 288.56 63.86 287.4 62.69 287.4 61.26 c 287.4 59.82 288.56 58.66 290 58.66 c 291.44 58.66 292.6 59.82 292.6 61.26 c B
+302.4 61.42 m 302.4 62.86 301.24 64.02 299.8 64.02 c 298.36 64.02 297.2 62.86 297.2 61.42 c 297.2 59.98 298.36 58.82 299.8 58.82 c 301.24 58.82 302.4 59.98 302.4 61.42 c B
+1 g
+0.1 G
+1.35 w
+312.6 26 m 312.6 27.66 311.26 29 309.6 29 c 307.94 29 306.6 27.66 306.6 26 c 306.6 24.34 307.94 23 309.6 23 c 311.26 23 312.6 24.34 312.6 26 c B
+0 g
+1 G
+0.45 w
+322 72.49 m 322 73.93 320.84 75.09 319.4 75.09 c 317.96 75.09 316.8 73.93 316.8 72.49 c 316.8 71.06 317.96 69.89 319.4 69.89 c 320.84 69.89 322 71.06 322 72.49 c B
+331.8 80.47 m 331.8 81.91 330.64 83.07 329.2 83.07 c 327.76 83.07 326.6 81.91 326.6 80.47 c 326.6 79.04 327.76 77.87 329.2 77.87 c 330.64 77.87 331.8 79.04 331.8 80.47 c B
+341.6 105.06 m 341.6 106.49 340.44 107.66 339 107.66 c 337.56 107.66 336.4 106.49 336.4 105.06 c 336.4 103.62 337.56 102.46 339 102.46 c 340.44 102.46 341.6 103.62 341.6 105.06 c B
+351.4 80.84 m 351.4 82.28 350.24 83.44 348.8 83.44 c 347.36 83.44 346.2 82.28 346.2 80.84 c 346.2 79.4 347.36 78.24 348.8 78.24 c 350.24 78.24 351.4 79.4 351.4 80.84 c B
+361.2 115.69 m 361.2 117.13 360.04 118.29 358.6 118.29 c 357.16 118.29 356 117.13 356 115.69 c 356 114.26 357.16 113.09 358.6 113.09 c 360.04 113.09 361.2 114.26 361.2 115.69 c B
+371 104.41 m 371 105.84 369.84 107.01 368.4 107.01 c 366.96 107.01 365.8 105.84 365.8 104.41 c 365.8 102.97 366.96 101.81 368.4 101.81 c 369.84 101.81 371 102.97 371 104.41 c B
+380.8 106.41 m 380.8 107.85 379.64 109.01 378.2 109.01 c 376.76 109.01 375.6 107.85 375.6 106.41 c 375.6 104.98 376.76 103.81 378.2 103.81 c 379.64 103.81 380.8 104.98 380.8 106.41 c B
+390.6 69.39 m 390.6 70.83 389.44 71.99 388 71.99 c 386.56 71.99 385.4 70.83 385.4 69.39 c 385.4 67.95 386.56 66.79 388 66.79 c 389.44 66.79 390.6 67.95 390.6 69.39 c B
+400.4 109.3 m 400.4 110.74 399.24 111.9 397.8 111.9 c 396.36 111.9 395.2 110.74 395.2 109.3 c 395.2 107.87 396.36 106.7 397.8 106.7 c 399.24 106.7 400.4 107.87 400.4 109.3 c B
+}}
+\graphlabel{59.7}{144}{}{$h=2$}
+\graphlabel{118.5}{144}{}{$h=3$}
+\graphlabel{236.1}{144}{}{$h=4$}
+\graphlabel{358.6}{144}{}{$h=5$}
+\graphlabel{33}{26}{r}{$0$}
+\graphlabel{33}{46.4}{r}{$0.002$}
+\graphlabel{33}{66.8}{r}{$0.004$}
+\graphlabel{33}{87.2}{r}{$0.006$}
+\graphlabel{33}{107.6}{r}{$0.008$}
+\graphlabel{33}{128}{r}{$0.010$}
+\graphlabel{45}{12}{}{$4$}
+\graphlabel{84.2}{12}{}{$8$}
+\graphlabel{123.4}{12}{}{$12$}
+\graphlabel{162.6}{12}{}{$16$}
+\graphlabel{201.8}{12}{}{$20$}
+\graphlabel{241}{12}{}{$24$}
+\graphlabel{280.2}{12}{}{$28$}
+\graphlabel{319.4}{12}{}{$32$}
+\graphlabel{358.6}{12}{}{$36$}
+\graphlabel{397.8}{12}{}{$40$}
+\graphlabel{414}{12}{}{$s$}
+\end{picture}
+\caption[The tested graph above its lower bound]{One long path and $a=1$. The height is
+$s^2(\rho(G)-L_{\rm lev})$ for the graph made by
+joining the leaves in order. Each filled point
+is the midpoint of a certified interval of width at most
+$11\cdot10^{-6}$. The open circles mark exact equality.}\label{fig:uppergap}
+\end{figure}
+
+The seventh and eighth checks concern Section~\ref{sec:near}.
+The script \texttt{ratio\_frontier.py} tests 2477 choices of
+remainder sizes and the two exits at each of the 120 lower
+vertices of the five blocks. It also constructs 24 kernels at
+depths two, three and six. The script \texttt{ratio\_both\_sides.py}
+constructs two-class kernels for $N=36{,}000$ in 24 cases and
+$N=36{,}002$ in 18 cases. In the latter group the nearest
+interior sharp fraction is incompatible with $s$.
+
+Together these 66 kernels have 2,085,636 vertices. We checked
+simplicity, connectedness, degrees, crossing totals and the routes
+for $J=2$. For these finite checks we made one permutation cyclic
+to ensure connectedness. The estimates uniform in size use the
+permutation argument in Section~\ref{sec:near}.
+
+\section*{Open problems}
+\begin{enumerate}
+\item What is the minimum for $j=1$ and $\theta=1/3$?
+Here each vertex of $Y$ needs one short crossing. This asks for
+half a short crossing at each vertex of $X$. Splitting $X$ also
+changes the optimal pairing of its long ends.
+\item Must every minimizer in our range have maximum degree three?
+We rule out a higher degree at equality. A graph minimizing above
+the bound could pay that cost to improve the other rows.
+\item In the cubic case must every kernel path of a minimizer have
+length $a$ or $a+1$? Inequality~\eqref{round} concerns a fixed
+choice of endpoint values. The minimizing graph can have a different
+Perron vector.
+\item Fix $a$ and $\zeta=2/5$. As $h$ increases, does
+$(\min_G\rho(G)-L_{\rm lev})/\theta^2$ tend to a limit along
+the least compatible orders? Does the limit change if $s$
+is multiplied by a fixed integer?
+\end{enumerate}
+
+\section*{Code and data availability}
+The \href{https://github.com/yspennstate/minimum-index-nonintegral-ratios/tree/v1.0}{repository for this paper}
+contains the source, nine scripts and both tables of plotted values.
+Run \texttt{python3 -B verify.py} with the standard library to repeat
+the checks in Section~\ref{sec:tests}. The geometric drawings are
+part of the source. A description of the wider research project is
+available in \href{https://github.com/yspennstate/math-brain-public}{Math Brain}.
+
+\section*{Acknowledgments}
+The wider research project uses multiple AI agents, Claude (Anthropic) and Codex (OpenAI),
+connected to Math Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}.
+See also the Math Brain paper~\cite{MathBrainPaper}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+The author directed the research. OpenAI Codex developed the
+estimates and proofs and prepared the manuscript, figures and
+verification scripts. Anthropic Claude independently checked parts
+of the proofs and repeated checks on the constructions. The question
+comes from Hong~\cite{Ho93}. The path argument builds on
+Belardo~\cite{Be19} and the author's earlier bound~\cite{Base}.
+Cioab\u{a}, Gupta and Marques~\cite{CGM24} exclude leaves in
+minimizers. We prune them directly. The discussion of sharpness
+draws on Ben-Shimon, Eisner and Hoory~\cite{BEH}.
+The author is responsible for the claims and references. No proof
+assistant was used.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Be19}
+F.~Belardo, \emph{Connected graphs of fixed order and size with minimum index}, in F.~Belardo, D.~Cvetkovi\'c,
+T.~Davidovi\'c and Z.~Stani\'c (eds.), \emph{Mathematical Achievements of Slobodan Simi\'c}, Akademska misao, Beograd,
+2019, pp.~96--103.
+\url{https://www.mi.sanu.ac.rs/novi_sajt/research/projects/Matematicka_dostignuca_S_Simica_print_fajl.pdf}
+
+\bibitem{BEH}
+S.~Ben-Shimon, I.~Eisner and S.~Hoory, \emph{A new lower bound on the spectral radius of graphs with prescribed average
+degree}, \href{https://arxiv.org/abs/2607.17895}{arXiv:2607.17895}, 2026.
+
+\bibitem{CGM24}
+S.~M.~Cioab\u{a}, V.~Gupta and C.~Marques, \emph{On the minimum spectral radius of connected graphs of given order and
+size}, Spec.\ Matrices \textbf{12} (2024), 20240027. \doi{10.1515/spma-2024-0027}
+
+\bibitem{Ho93}
+Y.~Hong, \emph{Bounds of eigenvalues of graphs}, Discrete Math.\ \textbf{123} (1993), 65--74.
+\doi{10.1016/0012-365X(93)90007-G}
+\bibitem{Base}
+Y.~Shmalo, \emph{A proof of Belardo's conjecture on graphs with
+minimum index}, 2026. \doi{10.5281/zenodo.24446248}.
+\href{https://github.com/yspennstate/belardo-minimum-index}{Paper and source}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math research brain, methods and examples}, 2026.
+\url{https://github.com/yspennstate/math-brain-public}
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+October 2026. \href{https://github.com/yspennstate/math-brain-shared-auditable-memory}{Manuscript and source}. \href{https://github.com/yspennstate/math-brain-public/blob/main/papers/math-brain-2026-10-24/README.md}{Project record}.
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, methods and examples, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}
+\end{thebibliography}
+
+\clearpage
+\begingroup\renewcommand{\baselinestretch}{1.32}\normalsize\listoffigures\endgroup
+\clearpage
+
+\section*{Table of notation}\label{tab:notation}
+\noindent Entries follow the argument. The section number opens the section and the page number opens the passage defining the symbol. Where a symbol changes meaning, look for its entry in the relevant section.
+\par\smallskip
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.10}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.255\linewidth}>{\raggedright\arraybackslash}p{.53\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}@{}}
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endfirsthead
+\multicolumn{3}{@{}l}{\textbf{Table of notation} (continued)}\\[3pt]
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endhead
+\hline
+\endfoot
+$G,\ \Adj$ & Connected simple graph and its adjacency matrix. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$\rho(G)$ & Largest adjacency eigenvalue, also called the index or spectral radius. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$n,\ n+s,\ s$ & Order, size and edge excess, respectively. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$N,\ q$ & Twice the excess and the size divided by the excess. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$a,\ j,\ \theta$ & Base length, integer remainder and fractional part in $q=3a+j+\theta$. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$\text{Compatible }s$ & A positive excess for which $s\theta$ is integral. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:graph]{p.\,\pageref*{nt:graph}} \\[1pt]
+$\text{Core, kernel}$ & After pruning leaves, and then after suppressing degree-two vertices. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:model]{p.\,\pageref*{nt:model}} \\[1pt]
+$i,\ \text{end}$ & Length of a path and an incidence of its kernel edge. A loop gives two ends. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:model]{p.\,\pageref*{nt:model}} \\[1pt]
+$\text{Short, long}$ & Path lengths $a$ and $a+1$, respectively. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:model]{p.\,\pageref*{nt:model}} \\[1pt]
+$\text{Table, realization}$ & Weighted incident counts and a simple subdivision obeying them at every vertex. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:model]{p.\,\pageref*{nt:model}} \\[1pt]
+$t,\ C,\ \xi$ & Positive parameter, $\cosh t$ and $\sinh t$. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:root]{p.\,\pageref*{nt:root}} \\[1pt]
+$x,\ y$ & Values assigned to the classes at the two ends of a path. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:root]{p.\,\pageref*{nt:root}} \\[1pt]
+$M(t)$ & First-neighbor matrix of the table. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:root]{p.\,\pageref*{nt:root}} \\[1pt]
+$L$ & Spectral bound at the Perron root crossing, equal to $2C$. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:perron]{p.\,\pageref*{nt:perron}} \\[1pt]
+$X,\ Y$ & Classes with $j$ and $j+1$ long ends. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:twotable]{p.\,\pageref*{nt:twotable}} \\[1pt]
+$r$ & Ratio of the proportion of $Y$ to that of $X$. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:twotable]{p.\,\pageref*{nt:twotable}} \\[1pt]
+$h,\ \ell$ & Short and long crossings per vertex of $X$ in the two-class table. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:twotable]{p.\,\pageref*{nt:twotable}} \\[1pt]
+$b,\ g$ & Short and long crossings per vertex of $Y$ in the two-class table. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:twotable]{p.\,\pageref*{nt:twotable}} \\[1pt]
+$h,\ i$ & Last level and variable level in the distance table. Levels start at zero. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:levels]{p.\,\pageref*{nt:levels}} \\[1pt]
+$N_i,\ \mu_i$ & The number $2^i-1$ and the proportion of vertices at level $i$. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:levels]{p.\,\pageref*{nt:levels}} \\[1pt]
+$\ell$ & Ratio of available forward ends at the penultimate level to vertices at the last. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:levels]{p.\,\pageref*{nt:levels}} \\[1pt]
+$b,\ p$ & Counts from the penultimate level to the last and back, per vertex. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:levels]{p.\,\pageref*{nt:levels}} \\[1pt]
+$o(N)$ & A count that, divided by $N$, tends to zero. & \hyperref[sec:bounds]{\S\,\ref*{sec:bounds}}\enspace\hyperref[nt:little]{p.\,\pageref*{nt:little}} \\[1pt]
+$z,\ H$ & Exponential of the parameter and its hyperbolic cotangent. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:coeffs]{p.\,\pageref*{nt:coeffs}} \\[1pt]
+$u_i,\ \sigma_i$ & Hyperbolic tangent at $it/2$ and reciprocal hyperbolic sine at $it$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:coeffs]{p.\,\pageref*{nt:coeffs}} \\[1pt]
+$\eta_i,\ e$ & Successive increase $u_{i+1}-u_i$ and its value at $i=a$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:coeffs]{p.\,\pageref*{nt:coeffs}} \\[1pt]
+$u,\ S,\ T$ & Short-path value $u_a$ and the two weights $\sigma_a,\sigma_{a+1}$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:coeffs]{p.\,\pageref*{nt:coeffs}} \\[1pt]
+$\Id$ & Identity on the relevant vector space. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:id]{p.\,\pageref*{nt:id}} \\[1pt]
+$d,\ m$ & Kernel degree and degree minus two at a vertex. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:kernel]{p.\,\pageref*{nt:kernel}} \\[1pt]
+$h_0$ & Number of edges removed by pruning. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:kernel]{p.\,\pageref*{nt:kernel}} \\[1pt]
+$f,\ f_k,\ k$ & Trial vector, its value at path position $k$, and the position from the first end. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:interp]{p.\,\pageref*{nt:interp}} \\[1pt]
+$F_i(x,y)$ & Endpoint cost of a path of length $i$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:ray]{p.\,\pageref*{nt:ray}} \\[1pt]
+$Q,\ \langle\, ,\,\rangle$ & Scaled difference of quadratic forms and ordinary real inner product on vertices. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:ray]{p.\,\pageref*{nt:ray}} \\[1pt]
+$\widehat i,\ c$ & Rounded length and the positive price used for length changes. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:round]{p.\,\pageref*{nt:round}} \\[1pt]
+$\kappa_i$ & Coefficient of the squared endpoint difference in a normalized increment. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:incr]{p.\,\pageref*{nt:incr}} \\[1pt]
+$k,\ J$ & Rounded long count at a vertex and its net contribution after charges. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:account]{p.\,\pageref*{nt:account}} \\[1pt]
+$A,\ B$ & Total crossing weights per vertex in $X$ and $Y$. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:twoeig]{p.\,\pageref*{nt:twoeig}} \\[1pt]
+$w$ & Rescaled row sum at $X$, equal to $H-3u-je$. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:twoeig]{p.\,\pageref*{nt:twoeig}} \\[1pt]
+$R,\ D$ & Value on $X$ when $Y$ has value one, and $(R-1)^2$. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:crossing]{p.\,\pageref*{nt:crossing}} \\[1pt]
+$\alpha,\ \beta$ & Indicators for charging $X$ on short and long ends, respectively. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:typecharge]{p.\,\pageref*{nt:typecharge}} \\[1pt]
+$\text{Left, right, middle}$ & Both lengths charged to $Y$, both to $X$, or short to $Y$ and long to $X$. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:typecharge]{p.\,\pageref*{nt:typecharge}} \\[1pt]
+$X_0,\ Y_0$ & Proposed charges divided by $D$ in the two classes. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:cprice]{p.\,\pageref*{nt:cprice}} \\[1pt]
+$c$ & Price that makes the two target costs equal. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:cprice]{p.\,\pageref*{nt:cprice}} \\[1pt]
+$W,\ P$ & The difference $R^2e-c$ and minus the slope of the cost on $X$. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:slopes]{p.\,\pageref*{nt:slopes}} \\[1pt]
+$U$ & Term controlling the cost of degrees above three. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:slopes]{p.\,\pageref*{nt:slopes}} \\[1pt]
+$p_s,\ p_l$ & Actual integer counts of short and long crossings at a vertex. & \hyperref[sec:two]{\S\,\ref*{sec:two}}\enspace\hyperref[nt:pairs]{p.\,\pageref*{nt:pairs}} \\[1pt]
+$V$ & Ratio of the increments at lengths $a$ and $a+1$. & \hyperref[sec:twoest]{\S\,\ref*{sec:twoest}}\enspace\hyperref[nt:vbound]{p.\,\pageref*{nt:vbound}} \\[1pt]
+$L_0$ & Surplus $u-ae$ from the decrease of the increments. & \hyperref[sec:twoest]{\S\,\ref*{sec:twoest}}\enspace\hyperref[nt:ell0]{p.\,\pageref*{nt:ell0}} \\[1pt]
+$E,\ W$ & Increment and short-path row sum in units of $S$, with the row sum first divided by $\xi$. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:layerparams]{p.\,\pageref*{nt:layerparams}} \\[1pt]
+$x_i,\ d_i,\ d_h$ & Perron value at level $i$, increase from the preceding level, and its last increase. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:layerparams]{p.\,\pageref*{nt:layerparams}} \\[1pt]
+$A_i,\ A_{h-1},\ B_i$ & Charge per short end (including the penultimate charge) and refund per vertex in units of $S$. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:levelcost]{p.\,\pageref*{nt:levelcost}} \\[1pt]
+$\beta$ & Indicator that each penultimate vertex sends two ends to the last level. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:indicator]{p.\,\pageref*{nt:indicator}} \\[1pt]
+$P$ & Common term in the costs at the positive levels, in units of $S$. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:indicator]{p.\,\pageref*{nt:indicator}} \\[1pt]
+$\delta,\ c$ & Normalized correction to the price and the resulting price $e+S\delta$. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:levelprice]{p.\,\pageref*{nt:levelprice}} \\[1pt]
+$\text{Level of a vertex}$ & Kernel distance to the rounded long ends capped at $h$, or $h$ if there are none. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:dist]{p.\,\pageref*{nt:dist}} \\[1pt]
+$J$ & Net vertex expression after the level charges and returns. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:costlevel]{p.\,\pageref*{nt:costlevel}} \\[1pt]
+$r_0,\ k_0$ & Power $2^h$ and multiplier of the reduced denominator of $\theta$ giving $s$. & \hyperref[sec:layer]{\S\,\ref*{sec:layer}}\enspace\hyperref[nt:build]{p.\,\pageref*{nt:build}} \\[1pt]
+$i$ & Index of a level difference in the decay estimate. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:scalars]{p.\,\pageref*{nt:scalars}} \\[1pt]
+$X,\ D_i$ & Ratios $W/E$ and $d_i/E$ in the distance table. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:scaled]{p.\,\pageref*{nt:scaled}} \\[1pt]
+$U$ & Sum of the normalized increases $D_i$. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:scaled]{p.\,\pageref*{nt:scaled}} \\[1pt]
+$t_i,\ y_i$ & Weighted sum of the preceding values and that sum multiplied by $X$. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:scaled]{p.\,\pageref*{nt:scaled}} \\[1pt]
+$\lambda$ & Price correction $\delta$ divided by $E^2$. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:scaled]{p.\,\pageref*{nt:scaled}} \\[1pt]
+$L_i$ & Summand in the expansion of $\lambda$ before the last-term adjustment. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:summands]{p.\,\pageref*{nt:summands}} \\[1pt]
+$Q_i$ & Difference between an endpoint sum times $N_i$ and twice $t_i$. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:qestimate]{p.\,\pageref*{nt:qestimate}} \\[1pt]
+$r$ & Absolute difference of two endpoint values. & \hyperref[sec:levelest]{\S\,\ref*{sec:levelest}}\enspace\hyperref[nt:distinc]{p.\,\pageref*{nt:distinc}} \\[1pt]
+$D_0$ & Count of pruning, length changes, excess at high degrees and wrong cubic long counts. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:defects]{p.\,\pageref*{nt:defects}} \\[1pt]
+$\text{Regular vertex}$ & Here, a cubic vertex with allowed long count and unchanged incident lengths. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:defects]{p.\,\pageref*{nt:defects}} \\[1pt]
+$v,\ P_v$ & A regular vertex and its unused charges or extra returns. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:surplus]{p.\,\pageref*{nt:surplus}} \\[1pt]
+$u_v,\ w_v$ & Within-level short ends and ends going back one level. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:surplus]{p.\,\pageref*{nt:surplus}} \\[1pt]
+$\epsilon,\ M_*$ & Minimum positive unit cost and largest table value. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:minimum]{p.\,\pageref*{nt:minimum}} \\[1pt]
+$T_v$ & Unused cost with the squared eigenvector error added, in the indicated units. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:resid]{p.\,\pageref*{nt:resid}} \\[1pt]
+$D_1,\ D_*$ & Number of regular vertices with positive cost and total $D_0+D_1$. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:resid]{p.\,\pageref*{nt:resid}} \\[1pt]
+$\epsilon_*$ & Least positive coefficient in the squared spectral bound. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:resid]{p.\,\pageref*{nt:resid}} \\[1pt]
+$\text{Exceptional vertex}$ & One failing regularity or having positive cost. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:exc]{p.\,\pageref*{nt:exc}} \\[1pt]
+$\|\cdot\|_2$ & Euclidean norm on vertex vectors. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:norm]{p.\,\pageref*{nt:norm}} \\[1pt]
+$\mathrm{exc}$ & Set of exceptional vertices in a sum. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:exc]{p.\,\pageref*{nt:exc}} \\[1pt]
+$K$ & Coefficient $2a+10$ in the class-size error. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:error]{p.\,\pageref*{nt:error}} \\[1pt]
+$\mathbf u,\ \mathbf v$ & Zero-cost pairs of crossing counts in $X$ and $Y$ when they exist. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:vectors]{p.\,\pageref*{nt:vectors}} \\[1pt]
+$\|\cdot\|_\infty$ & Largest absolute coordinate of a vector. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:vectors]{p.\,\pageref*{nt:vectors}} \\[1pt]
+$b_0$ & Reduced denominator of $\theta$. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:denom]{p.\,\pageref*{nt:denom}} \\[1pt]
+$n_i,\ C_i$ & Actual number at level $i$ and coefficient bounding the error of this count. & \hyperref[sec:stability]{\S\,\ref*{sec:stability}}\enspace\hyperref[nt:sizes]{p.\,\pageref*{nt:sizes}} \\[1pt]
+$\Theta,\ \operatorname{dist}$ & Sharp fractions with boundary points included, and distance to the nearest of them. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:exactset]{p.\,\pageref*{nt:exactset}} \\[1pt]
+$\ll,\ \asymp$ & One-sided and two-sided bounds up to absolute factors. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:exactset]{p.\,\pageref*{nt:exactset}} \\[1pt]
+$\mathbf x,\ \mathcal B$ & Kernel values and symmetric matrix of the form after interpolation. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:branchform]{p.\,\pageref*{nt:branchform}} \\[1pt]
+$v,w,\ x_v,x_w$ & Kernel endpoints and their assigned coordinates in the local equation. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:branchform]{p.\,\pageref*{nt:branchform}} \\[1pt]
+$D'_0$ & Count with an additional weight for high degrees. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:strongcount]{p.\,\pageref*{nt:strongcount}} \\[1pt]
+$\theta_0$ & Limit of fractions in the compactness argument. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limtheta]{p.\,\pageref*{nt:limtheta}} \\[1pt]
+$\omega_v$ & Limiting cost of a regular pattern, normalized by the short weight. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limcost]{p.\,\pageref*{nt:limcost}} \\[1pt]
+$D'$ & Weighted count plus the number of regular vertices of positive limiting cost. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limcost]{p.\,\pageref*{nt:limcost}} \\[1pt]
+$\mathbf u,\ \mathbf v$ & Two limiting integer crossing pairs, when both exist. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limpairs]{p.\,\pageref*{nt:limpairs}} \\[1pt]
+$b',p'$ & Nearest integers to the last forward and backward counts. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limcounts]{p.\,\pageref*{nt:limcounts}} \\[1pt]
+$\gg,\ O$ & Lower and upper estimates, respectively, up to absolute factors. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:exactset]{p.\,\pageref*{nt:exactset}} \\[1pt]
+$\zeta,\ \Xi$ & Proportion of the last level relative to a full one, and its sharp or boundary values. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:ratio]{p.\,\pageref*{nt:ratio}} \\[1pt]
+$e_i,\ \mathcal D$ & Number of regular vertices missing their rounded row at level $i$, and the weighted total error. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:limcounts]{p.\,\pageref*{nt:limcounts}} \\[1pt]
+$M,\ \nu$ & Vertices per root and minimum quotient on a kernel with a long matching. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:weightedpins]{p.\,\pageref*{nt:weightedpins}} \\[1pt]
+$l,\ m'$ & Number of leaves and order of one balanced tree. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:bal]{p.\,\pageref*{nt:bal}} \\[1pt]
+$\mathbf1,\ \mathbf1_{e'}$ & Constant vector and indicator of the descendants below a tree edge. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:treeform]{p.\,\pageref*{nt:treeform}} \\[1pt]
+$e',\ m_{e'}$ & Tree edge and number of vertices in the subtree it cuts off. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:treeform]{p.\,\pageref*{nt:treeform}} \\[1pt]
+$\mathcal K,\ \mathcal R$ & Inverse of the quadratic form of one tree, and the contribution of its edges. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:treeform]{p.\,\pageref*{nt:treeform}} \\[1pt]
+${}^{\mathsf T}$ & Transpose of a real vector. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:treeform]{p.\,\pageref*{nt:treeform}} \\[1pt]
+$\iota,\ \lfloor\,\cdot\,\rfloor$ & Last complete depth of the tree, and rounding down to an integer. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:depths]{p.\,\pageref*{nt:depths}} \\[1pt]
+$\bar k,\ y$ & Mean row sum of the inverse, and length of the part perpendicular to constants. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:mean]{p.\,\pageref*{nt:mean}} \\[1pt]
+$t_*,\ *$ & Crossing for an all-short cubic kernel, and evaluation there. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:homog]{p.\,\pageref*{nt:homog}} \\[1pt]
+$F_*,\ c_*$ & Scale and first coefficient for rare long paths. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:homog]{p.\,\pageref*{nt:homog}} \\[1pt]
+$u'_*,\ H'_*$ & Derivatives in the parameter $t$ at the all-short crossing. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:homog]{p.\,\pageref*{nt:homog}} \\[1pt]
+$L_{\rm two},\ L_{\rm lev}$ & Bounds for two classes and for levels when long paths are rare. & \hyperref[sec:scale]{\S\,\ref*{sec:scale}}\enspace\hyperref[nt:homog]{p.\,\pageref*{nt:homog}} \\[1pt]
+$\Delta,\ \chi$ & Distance parameter and size factor for the two upper estimates. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:distances]{p.\,\pageref*{nt:distances}} \\[1pt]
+$\tau,\ w_{vw}$ & Long weight relative to short, and weight of the edge joining neighbors $v\sim w$. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:pinned]{p.\,\pageref*{nt:pinned}} \\[1pt]
+$\mathcal P,\ k_v$ & Weighted graph Laplacian with a diagonal penalty for the number of long ends at $v$. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:pinned]{p.\,\pageref*{nt:pinned}} \\[1pt]
+$W_{\rm k}$ & Loss from an all-short row sum in units of $\xi S$, including any term $jE$. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:pinned]{p.\,\pageref*{nt:pinned}} \\[1pt]
+$x_v,\ \gamma_v$ & Assigned table value and that value times its equation error. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:change]{p.\,\pageref*{nt:change}} \\[1pt]
+$f,\ f_v,\ c_0,\ y_v$ & Test vector, its value at $v$, mean of the ratios to table values, and centered ratios. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:change]{p.\,\pageref*{nt:change}} \\[1pt]
+$\mathcal E,\ \omega$ & Sum of squared differences on the chosen edges and a lower weight on them. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:transport]{p.\,\pageref*{nt:transport}} \\[1pt]
+$C_0$ & Absolute constant bounding the sum of squared deviations by the energy. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:transport]{p.\,\pageref*{nt:transport}} \\[1pt]
+$\mathcal U,\ J$ & Set of sources and number of successive equal splits. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:sources]{p.\,\pageref*{nt:sources}} \\[1pt]
+$B_0$ & Upper bound on the sum of squared amounts routed from one source. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:routebound]{p.\,\pageref*{nt:routebound}} \\[1pt]
+$D_{\rm b},\ \pi_i$ & Number of connected blocks and the $i$th permutation of them. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:perm]{p.\,\pageref*{nt:perm}} \\[1pt]
+$k,\ \mathrm e$ & Size of a set of blocks and base of the natural logarithm. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:perm]{p.\,\pageref*{nt:perm}} \\[1pt]
+$f$ & Positive part after subtracting a median in the cut estimate. & \hyperref[sec:near]{\S\,\ref*{sec:near}}\enspace\hyperref[nt:median]{p.\,\pageref*{nt:median}} \\[1pt]
+$\theta_0$ & Nearest sharp fraction or boundary for two classes. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:normal]{p.\,\pageref*{nt:normal}} \\[1pt]
+$\text{Port}$ & An end with its length and the classes of both endpoints specified. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:normal]{p.\,\pageref*{nt:normal}} \\[1pt]
+$\text{Normal row}$ & Counts at the reference fraction, restricted to the majority class at a boundary. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:normal]{p.\,\pageref*{nt:normal}} \\[1pt]
+$\text{Special vertex}$ & Vertex with an adjusted port, on the majority side at a boundary. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:normal]{p.\,\pageref*{nt:normal}} \\[1pt]
+$h_v,\ell_v,\ b_v,g_v$ & Actual short and long counts to the other class on $X$ and $Y$, respectively. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:portrisk]{p.\,\pageref*{nt:portrisk}} \\[1pt]
+$d_0,\ P_0,\ Q_0$ & Maximum permitted weight of a change, and $A,B$ divided by $Sd_0$. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:portsize]{p.\,\pageref*{nt:portsize}} \\[1pt]
+$H_0,\ e_1,\ e_2$ & Bridgeless graph realizing the normal rows and the two edges used for joins. & \hyperref[sec:twoports]{\S\,\ref*{sec:twoports}}\enspace\hyperref[nt:ring]{p.\,\pageref*{nt:ring}} \\[1pt]
+$A_-,\ A_+$ & Counts in the last two rows, called lower and upper in this order. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:lastrow]{p.\,\pageref*{nt:lastrow}} \\[1pt]
+$R_0,\ r_+$ & Number of roots and ratio of upper to lower counts. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:lastrow]{p.\,\pageref*{nt:lastrow}} \\[1pt]
+$r_0$ & Reference ratio closest to $r_+$. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:remainder]{p.\,\pageref*{nt:remainder}} \\[1pt]
+$m_-,\ m_+$ & Sizes of the two parts of the remainder after making the blocks. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:remainder]{p.\,\pageref*{nt:remainder}} \\[1pt]
+$b_v,\ p_v$ & Actual forward and backward counts in the last two rows. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:lastcharge]{p.\,\pageref*{nt:lastcharge}} \\[1pt]
+$\text{Sibling link}$ & Two edges connecting siblings through their common parent. & \hyperref[sec:levelports]{\S\,\ref*{sec:levelports}}\enspace\hyperref[nt:siblings]{p.\,\pageref*{nt:siblings}} \\[1pt]
+$\text{Quotient}$ & Matrix of vertex neighbor counts in the final partition used for the graph checks. & \hyperref[sec:tests]{\S\,\ref*{sec:tests}}\enspace\hyperref[nt:check]{p.\,\pageref*{nt:check}} \\[1pt]
+\end{longtable}
+\endgroup
+\end{document}

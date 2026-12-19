@@ -1,0 +1,672 @@
+{
+  "labels": {
+    "nt:account": [
+      "2",
+      "5",
+      "section*.16"
+    ],
+    "nt:bal": [
+      "8",
+      "21",
+      "section*.74"
+    ],
+    "nt:branchform": [
+      "8",
+      "17",
+      "section*.62"
+    ],
+    "nt:build": [
+      "5",
+      "12",
+      "section*.39"
+    ],
+    "nt:change": [
+      "9",
+      "23",
+      "section*.83"
+    ],
+    "nt:check": [
+      "10",
+      "29",
+      "section*.101"
+    ],
+    "nt:coeffs": [
+      "2",
+      "4",
+      "section*.9"
+    ],
+    "nt:costlevel": [
+      "5",
+      "12",
+      "section*.36"
+    ],
+    "nt:cprice": [
+      "3",
+      "6",
+      "section*.20"
+    ],
+    "nt:crossing": [
+      "3",
+      "6",
+      "section*.18"
+    ],
+    "nt:defects": [
+      "7",
+      "15",
+      "section*.47"
+    ],
+    "nt:denom": [
+      "7",
+      "16",
+      "section*.56"
+    ],
+    "nt:depths": [
+      "8",
+      "21",
+      "section*.76"
+    ],
+    "nt:dist": [
+      "5",
+      "11",
+      "section*.35"
+    ],
+    "nt:distances": [
+      "9",
+      "22",
+      "section*.80"
+    ],
+    "nt:distinc": [
+      "6",
+      "14",
+      "section*.45"
+    ],
+    "nt:ell0": [
+      "4",
+      "9",
+      "section*.28"
+    ],
+    "nt:error": [
+      "7",
+      "16",
+      "section*.53"
+    ],
+    "nt:exactset": [
+      "8",
+      "17",
+      "section*.59"
+    ],
+    "nt:exc": [
+      "7",
+      "16",
+      "section*.52"
+    ],
+    "nt:graph": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:homog": [
+      "8",
+      "22",
+      "section*.79"
+    ],
+    "nt:id": [
+      "2",
+      "4",
+      "section*.10"
+    ],
+    "nt:incr": [
+      "2",
+      "5",
+      "section*.15"
+    ],
+    "nt:indicator": [
+      "5",
+      "11",
+      "section*.32"
+    ],
+    "nt:interp": [
+      "2",
+      "5",
+      "section*.12"
+    ],
+    "nt:kernel": [
+      "2",
+      "4",
+      "section*.11"
+    ],
+    "nt:lastcharge": [
+      "9.2",
+      "28",
+      "section*.98"
+    ],
+    "nt:lastrow": [
+      "9.2",
+      "27",
+      "section*.95"
+    ],
+    "nt:layerparams": [
+      "5",
+      "10",
+      "section*.29"
+    ],
+    "nt:levelcost": [
+      "5",
+      "11",
+      "section*.31"
+    ],
+    "nt:levelprice": [
+      "5",
+      "11",
+      "section*.33"
+    ],
+    "nt:levels": [
+      "1",
+      "3",
+      "section*.7"
+    ],
+    "nt:limcost": [
+      "8",
+      "19",
+      "section*.67"
+    ],
+    "nt:limcounts": [
+      "8",
+      "19",
+      "section*.70"
+    ],
+    "nt:limpairs": [
+      "8",
+      "19",
+      "section*.68"
+    ],
+    "nt:limtheta": [
+      "8",
+      "19",
+      "section*.66"
+    ],
+    "nt:little": [
+      "3",
+      "4",
+      "section*.8"
+    ],
+    "nt:mean": [
+      "8",
+      "22",
+      "section*.77"
+    ],
+    "nt:median": [
+      "9",
+      "24",
+      "section*.89"
+    ],
+    "nt:minimum": [
+      "7",
+      "15",
+      "section*.49"
+    ],
+    "nt:model": [
+      "1",
+      "2",
+      "section*.3"
+    ],
+    "nt:norm": [
+      "7",
+      "16",
+      "section*.51"
+    ],
+    "nt:normal": [
+      "9.1",
+      "25",
+      "section*.90"
+    ],
+    "nt:pairs": [
+      "4",
+      "7",
+      "section*.22"
+    ],
+    "nt:perm": [
+      "9",
+      "24",
+      "section*.88"
+    ],
+    "nt:perron": [
+      "1",
+      "2",
+      "section*.5"
+    ],
+    "nt:pinned": [
+      "9",
+      "23",
+      "section*.82"
+    ],
+    "nt:portrisk": [
+      "9.1",
+      "25",
+      "section*.91"
+    ],
+    "nt:portsize": [
+      "9.1",
+      "25",
+      "section*.92"
+    ],
+    "nt:qestimate": [
+      "6",
+      "13",
+      "section*.43"
+    ],
+    "nt:ratio": [
+      "8",
+      "17",
+      "section*.60"
+    ],
+    "nt:ray": [
+      "2",
+      "5",
+      "section*.13"
+    ],
+    "nt:remainder": [
+      "9.2",
+      "27",
+      "section*.96"
+    ],
+    "nt:resid": [
+      "7",
+      "16",
+      "section*.50"
+    ],
+    "nt:ring": [
+      "9.1",
+      "25",
+      "section*.94"
+    ],
+    "nt:root": [
+      "1",
+      "2",
+      "section*.4"
+    ],
+    "nt:round": [
+      "2",
+      "5",
+      "section*.14"
+    ],
+    "nt:routebound": [
+      "9",
+      "23",
+      "section*.86"
+    ],
+    "nt:scalars": [
+      "6",
+      "12",
+      "section*.40"
+    ],
+    "nt:scaled": [
+      "6",
+      "13",
+      "section*.41"
+    ],
+    "nt:siblings": [
+      "9.2",
+      "28",
+      "section*.100"
+    ],
+    "nt:sizes": [
+      "7",
+      "16",
+      "section*.58"
+    ],
+    "nt:slopes": [
+      "3",
+      "7",
+      "section*.21"
+    ],
+    "nt:sources": [
+      "9",
+      "23",
+      "section*.85"
+    ],
+    "nt:strongcount": [
+      "8",
+      "18",
+      "section*.64"
+    ],
+    "nt:summands": [
+      "6",
+      "13",
+      "section*.42"
+    ],
+    "nt:surplus": [
+      "7",
+      "15",
+      "section*.48"
+    ],
+    "nt:transport": [
+      "9",
+      "23",
+      "section*.84"
+    ],
+    "nt:treeform": [
+      "8",
+      "21",
+      "section*.75"
+    ],
+    "nt:twoeig": [
+      "3",
+      "6",
+      "section*.17"
+    ],
+    "nt:twotable": [
+      "1",
+      "2",
+      "section*.6"
+    ],
+    "nt:typecharge": [
+      "3",
+      "6",
+      "section*.19"
+    ],
+    "nt:vbound": [
+      "4",
+      "8",
+      "section*.25"
+    ],
+    "nt:vectors": [
+      "7",
+      "16",
+      "section*.55"
+    ],
+    "nt:weightedpins": [
+      "8",
+      "20",
+      "section*.73"
+    ],
+    "sec:bounds": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:layer": [
+      "5",
+      "10",
+      "section.5"
+    ],
+    "sec:levelest": [
+      "6",
+      "12",
+      "section.6"
+    ],
+    "sec:levelports": [
+      "9.2",
+      "27",
+      "subsection.9.2"
+    ],
+    "sec:near": [
+      "9",
+      "22",
+      "section.9"
+    ],
+    "sec:paths": [
+      "2",
+      "4",
+      "section.2"
+    ],
+    "sec:scale": [
+      "8",
+      "17",
+      "section.8"
+    ],
+    "sec:stability": [
+      "7",
+      "14",
+      "section.7"
+    ],
+    "sec:tests": [
+      "10",
+      "29",
+      "section.10"
+    ],
+    "sec:two": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "sec:twoest": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "sec:twoports": [
+      "9.1",
+      "25",
+      "subsection.9.1"
+    ]
+  },
+  "pdf": "8b6bd70be9ae7e8a4a624cee24c5652f66cc8282c46161583edf4398f53a6b29",
+  "review": {
+    "items": {
+      "70:A_0": {
+        "reason": "The short-end charge A_i at the initial level i=0.",
+        "row": 51
+      },
+      "70:A_h": {
+        "reason": "The charge A_i on a short end at the last level h.",
+        "row": 51
+      },
+      "70:A_{i-1}": {
+        "reason": "The charge A_i at the preceding level in the descending recursion.",
+        "row": 51
+      },
+      "70:B_h": {
+        "reason": "The fixed return B_i evaluated at the final level h, where it is zero.",
+        "row": 51
+      },
+      "70:C^2": {
+        "reason": "The square of the value C=cosh(t).",
+        "row": 11
+      },
+      "70:D_h": {
+        "reason": "The scaled difference D_i evaluated at the final level h.",
+        "row": 59
+      },
+      "70:E^2": {
+        "reason": "The square of the normalized length increment E defined for the level estimates.",
+        "row": 49
+      },
+      "70:F_{i+1}": {
+        "reason": "The same path cost F_i evaluated at the next integer length.",
+        "row": 32
+      },
+      "70:L^2": {
+        "reason": "Ordinary square of the spectral bound L in the stability estimate.",
+        "row": 14
+      },
+      "70:N_h": {
+        "reason": "The binary prefix size N_i is evaluated at the last level i=h.",
+        "row": 20
+      },
+      "70:R^2": {
+        "reason": "The square of the normalized two-class eigenvector coordinate R.",
+        "row": 39
+      },
+      "70:X^2": {
+        "reason": "The square of the scalar X used in the summand estimates, distinct from the earlier vertex class.",
+        "row": 59
+      },
+      "70:\\chi^2": {
+        "reason": "The square of the scale chi multiplying the table defect.",
+        "row": 107
+      },
+      "70:\\eta_1": {
+        "reason": "The increment eta_i at i=1.",
+        "row": 26
+      },
+      "70:\\eta_2": {
+        "reason": "The second increment of the sequence u_i, evaluated at i=2.",
+        "row": 26
+      },
+      "70:\\eta_{a+1}": {
+        "reason": "The increment eta_i evaluated one length above the base length.",
+        "row": 26
+      },
+      "70:\\eta_{a-1}": {
+        "reason": "The increment eta_i evaluated one length below the base length.",
+        "row": 26
+      },
+      "70:\\eta_{a-2}": {
+        "reason": "The increment eta_i evaluated two lengths below a in the last estimate.",
+        "row": 26
+      },
+      "70:\\gamma": {
+        "reason": "The vector with entries gamma_v in the norm estimate for the mixed term.",
+        "row": 111
+      },
+      "70:\\gamma_v^2": {
+        "reason": "Ordinary square of a component of the weighted equation error gamma.",
+        "row": 111
+      },
+      "70:\\kappa_1": {
+        "reason": "The coefficient kappa_i evaluated at the first allowed length.",
+        "row": 35
+      },
+      "70:\\mu_h": {
+        "reason": "This is the last class proportion, for which the definition of mu_i gives an explicit separate formula.",
+        "row": 20
+      },
+      "70:\\mu_{h-1}": {
+        "reason": "The class weight mu_i at the penultimate level i=h-1, used in the definition of ell.",
+        "row": 20
+      },
+      "70:\\theta^2": {
+        "reason": "The square of the fractional part theta, used to scale the small gap.",
+        "row": 5
+      },
+      "70:c_0^2": {
+        "reason": "The square of the mean c_0 of the ratios of test values to assigned values.",
+        "row": 112
+      },
+      "70:d_1": {
+        "reason": "The first increment from x_0 to x_1 in the level recurrence.",
+        "row": 50
+      },
+      "70:d_h^2": {
+        "reason": "The square of the last eigenvector increment d_h.",
+        "row": 50
+      },
+      "70:d_i^2": {
+        "reason": "Ordinary square of the difference d_i between adjacent eigenvector entries.",
+        "row": 50
+      },
+      "70:d_{h-1}": {
+        "reason": "The difference d_i evaluated at the penultimate level h-1.",
+        "row": 50
+      },
+      "70:d_{i+1}": {
+        "reason": "The next consecutive difference in the sequence d_i.",
+        "row": 50
+      },
+      "70:e^2": {
+        "reason": "The square of the increment e equal to eta_a, as used in the price calculation.",
+        "row": 26
+      },
+      "70:f^2": {
+        "reason": "Pointwise square of the positive part after subtracting a median in the cut estimate and Figure 14.",
+        "row": 119
+      },
+      "70:f_i^2": {
+        "reason": "Squared entry of the positive part after subtracting a median, indexed by i.",
+        "row": 119
+      },
+      "70:n_{i-1}": {
+        "reason": "The number n_i of regular vertices evaluated at the preceding level i-1.",
+        "row": 81
+      },
+      "70:u_1": {
+        "reason": "The first value u_i at path length one.",
+        "row": 25
+      },
+      "70:u_2": {
+        "reason": "The function u_i evaluated at path length two.",
+        "row": 25
+      },
+      "70:u_3": {
+        "reason": "The function u_i evaluated at path length three.",
+        "row": 25
+      },
+      "70:u_{a+1}": {
+        "reason": "The path coefficient u_i for a path of length a+1.",
+        "row": 25
+      },
+      "70:v^2": {
+        "reason": "Here v indexes a component before squaring. It is the squared local residual, also written for the restricted operator in the next section.",
+        "row": 71
+      },
+      "70:x^2": {
+        "reason": "Ordinary square of the value x at a class or path end.",
+        "row": 12
+      },
+      "70:x_0": {
+        "reason": "At level zero the coordinate x_i is normalized to one.",
+        "row": 50
+      },
+      "70:x_h": {
+        "reason": "The eigenvector coordinate x_i at the final level h.",
+        "row": 50
+      },
+      "70:x_h^2": {
+        "reason": "The square of the last eigenvector coordinate x_h.",
+        "row": 50
+      },
+      "70:x_i^2": {
+        "reason": "The square of the level coordinate x_i.",
+        "row": 50
+      },
+      "70:x_v^2": {
+        "reason": "Ordinary square of a test vector value at a kernel vertex in the Rayleigh quotient.",
+        "row": 85
+      },
+      "70:x_{h-1}": {
+        "reason": "The eigenvector coordinate x_i at the penultimate level h-1.",
+        "row": 50
+      },
+      "70:x_{h-1}^2": {
+        "reason": "The squared coordinate of the penultimate level.",
+        "row": 50
+      },
+      "70:x_{i-1}": {
+        "reason": "The preceding level value of the eigenvector sequence x_i.",
+        "row": 50
+      },
+      "70:x_{i-1}^2": {
+        "reason": "The square of the level coordinate x_i evaluated at the previous level.",
+        "row": 50
+      },
+      "70:y^2": {
+        "reason": "Ordinary square of the second endpoint value in the path energy.",
+        "row": 12
+      },
+      "70:y_v^2": {
+        "reason": "Ordinary square of the centered ratio at a vertex in the Poincare inequality.",
+        "row": 112
+      },
+      "70:y_w": {
+        "reason": "The centered ratio y_v at the other endpoint w of the same edge.",
+        "row": 112
+      },
+      "70:z^2": {
+        "reason": "The square of z equal to exp(t) in the estimates for hyperbolic functions.",
+        "row": 24
+      },
+      "70:z^a": {
+        "reason": "The base z raised to the integer path length a.",
+        "row": 24
+      },
+      "70:z^{-a}": {
+        "reason": "The reciprocal of the a-th power of z, used to estimate the short path coefficient.",
+        "row": 24
+      }
+    },
+    "source": "c2d082fdb866c9e38797ad30cfb228507eb064e982d66a8155919eff984cf4e8"
+  },
+  "source": "c2d082fdb866c9e38797ad30cfb228507eb064e982d66a8155919eff984cf4e8",
+  "version": "1.0"
+}
