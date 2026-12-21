@@ -1,5 +1,7 @@
 # Minimum spectral radius at nonintegral ratios of order to excess
 
+Zenodo: [10.5281/zenodo.25404271](https://doi.org/10.5281/zenodo.25404271)
+
 Yitzchak Shmalo
 
 [Read the paper](main.pdf) · [LaTeX source](main.tex) · [List of figures](main.pdf#page=34) · [Table of notation](main.pdf#page=35)
